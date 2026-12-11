@@ -637,8 +637,8 @@
     },
     {
       "name": "receipt",
-      "object_hash": "sha256:6aaaaec9d41215ca1996a2eee9c9b8d286f18700480bb2b406ccc4c7af9272de",
-      "preimage_sha256": "d7e638b596ff2264f22f7d1189887028bb0fe5cb49c6b014bc58b1a43f866d31",
+      "object_hash": "sha256:857954b1b31db520daeaea45408550c5dee7445b87e08dfe692cb9bac2661118",
+      "preimage_sha256": "88c5fa2cbbb03179bde3bc04e9401a72903a7cd7e1ace5cd455c6d02a7a7b424",
       "envelope": {
         "protocol": "agentmesh-net",
         "protocol_version": "2.0-draft",
@@ -659,6 +659,11 @@
             "amount_base_units": "250000000",
             "tx_ref": "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
           },
+          "bindings_checked": [
+            "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+            "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f",
+            "sha256:9f5bdba2ba94a27a59eff9969a2cf99573e1a1dc0342e2a39612c4a960da2dd8"
+          ],
           "issued_at": "2026-12-12T12:00:00Z"
         },
         "signer": {
@@ -666,7 +671,7 @@
           "pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
           "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c"
         },
-        "signature": "yPht5TrCy0Ci27gRGv0WYMnCt5vwoFj15lP2UsR0dELf+Aj2qGgiY1aqP8Sr1iVE/EH5Hw886O1+Sw+ZEZs0CQ=="
+        "signature": "OWlBU83eVLgpcA8Z0v8uAX1+jPR9d/SmEOvhV+C7ZHreUdN76S3MOS2Ub76/MdmvzpTQ6hn6E7ggkhC+bF3HCg=="
       }
     }
   ],
@@ -675,7 +680,7 @@
       "name": "valid",
       "description": "A complete, independent, paid and accepted receipt chain.",
       "expect": "valid",
-      "receipt_hash": "sha256:6aaaaec9d41215ca1996a2eee9c9b8d286f18700480bb2b406ccc4c7af9272de",
+      "receipt_hash": "sha256:857954b1b31db520daeaea45408550c5dee7445b87e08dfe692cb9bac2661118",
       "confirmed_tx_refs": [
         "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
       ],
@@ -1184,6 +1189,11 @@
                 "amount_base_units": "250000000",
                 "tx_ref": "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
               },
+              "bindings_checked": [
+                "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+                "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f",
+                "sha256:9f5bdba2ba94a27a59eff9969a2cf99573e1a1dc0342e2a39612c4a960da2dd8"
+              ],
               "issued_at": "2026-12-12T12:00:00Z"
             },
             "signer": {
@@ -1191,7 +1201,7 @@
               "pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
               "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c"
             },
-            "signature": "yPht5TrCy0Ci27gRGv0WYMnCt5vwoFj15lP2UsR0dELf+Aj2qGgiY1aqP8Sr1iVE/EH5Hw886O1+Sw+ZEZs0CQ=="
+            "signature": "OWlBU83eVLgpcA8Z0v8uAX1+jPR9d/SmEOvhV+C7ZHreUdN76S3MOS2Ub76/MdmvzpTQ6hn6E7ggkhC+bF3HCg=="
           }
         ]
       }
@@ -1200,7 +1210,7 @@
       "name": "tampered_after_signing",
       "description": "Receipt amount edited after signing.",
       "expect": "bad_signature",
-      "receipt_hash": "sha256:3b67587dac343cf8e30059630dcfb5ac51225fbdf3f023dbd6aedb8bd80a93f2",
+      "receipt_hash": "sha256:10e8c789305857ad9adc784dd7cb09d4bb304f85e10dfe4ad3bfa0676556b7e5",
       "confirmed_tx_refs": [
         "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
       ],
@@ -1709,6 +1719,11 @@
                 "amount_base_units": "1",
                 "tx_ref": "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
               },
+              "bindings_checked": [
+                "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+                "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f",
+                "sha256:9f5bdba2ba94a27a59eff9969a2cf99573e1a1dc0342e2a39612c4a960da2dd8"
+              ],
               "issued_at": "2026-12-12T12:00:00Z"
             },
             "signer": {
@@ -1716,7 +1731,7 @@
               "pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
               "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c"
             },
-            "signature": "yPht5TrCy0Ci27gRGv0WYMnCt5vwoFj15lP2UsR0dELf+Aj2qGgiY1aqP8Sr1iVE/EH5Hw886O1+Sw+ZEZs0CQ=="
+            "signature": "OWlBU83eVLgpcA8Z0v8uAX1+jPR9d/SmEOvhV+C7ZHreUdN76S3MOS2Ub76/MdmvzpTQ6hn6E7ggkhC+bF3HCg=="
           }
         ]
       }
@@ -1725,7 +1740,7 @@
       "name": "v01_signing_domain",
       "description": "Receipt signed without the 2.0 domain prefix.",
       "expect": "bad_signature",
-      "receipt_hash": "sha256:22be45b097401f82028cba8e9964e428ccbad8092e17762664754226f8048ffe",
+      "receipt_hash": "sha256:1161ce0349238536f00a029398bd8cd38635c8520f9c06430faa850d5fafd68e",
       "confirmed_tx_refs": [
         "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
       ],
@@ -2234,6 +2249,11 @@
                 "amount_base_units": "250000000",
                 "tx_ref": "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
               },
+              "bindings_checked": [
+                "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+                "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f",
+                "sha256:9f5bdba2ba94a27a59eff9969a2cf99573e1a1dc0342e2a39612c4a960da2dd8"
+              ],
               "issued_at": "2026-12-12T12:00:00Z"
             },
             "signer": {
@@ -2241,7 +2261,7 @@
               "pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
               "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c"
             },
-            "signature": "jVb0YlDEa81MxWzZh4zyHtqCzrlHpdg3XJhRsa2QdkM/WfoHlyyREKEeqBmDZDhSLFOvcWNJaOvTQ23zxBAbAQ=="
+            "signature": "6gqzlCd+FRWnQK0oAQbAwveuZOgDXaTIKqYZTUaXiD4ggxOctCUv5cm2RlbhYFYdWwCca/qlJhGtWu8nA/vlDQ=="
           }
         ]
       }
@@ -2250,7 +2270,7 @@
       "name": "rogue_gateway",
       "description": "Receipt signed by a key the network does not list.",
       "expect": "gateway_not_listed",
-      "receipt_hash": "sha256:ead8f027587f6f7bb9111cb7d26e56a9fe4de40fdecf14dac9261d80d1366cec",
+      "receipt_hash": "sha256:234a207a7eb4797c68ac403352a3e5fae1e130b677c55555b918642e58967d89",
       "confirmed_tx_refs": [
         "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
       ],
@@ -2759,6 +2779,11 @@
                 "amount_base_units": "250000000",
                 "tx_ref": "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
               },
+              "bindings_checked": [
+                "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+                "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f",
+                "sha256:9f5bdba2ba94a27a59eff9969a2cf99573e1a1dc0342e2a39612c4a960da2dd8"
+              ],
               "issued_at": "2026-12-12T12:00:00Z"
             },
             "signer": {
@@ -2766,7 +2791,7 @@
               "pubkey": "iNYZCAEPMuhNRnP56f/b+VlVidid/3RIDEIn26CHzrI=",
               "principal_id": "amn:pr:0d325669ecec3f7760b006e0de4e9d7d95293e19"
             },
-            "signature": "dnH4xrVLRjVzGHp7Nz8UDgDvRsFzqILbpqwcauVQnDnpOxkf/zewhHGjFU+dsCOj2ES0V02I5haUtyQ26ackCQ=="
+            "signature": "QjuURxMRSL1Go7AxpZ6KheQGL6HSol4+HXJpMyTHzS0yPOjvM29tNCTSYqwejswvOGys27RiN5iCBI74sXpGAA=="
           }
         ]
       }
@@ -2775,7 +2800,7 @@
       "name": "missing_verifier_signature",
       "description": "The designated verifier never accepted the contract.",
       "expect": "contract_not_active",
-      "receipt_hash": "sha256:6aaaaec9d41215ca1996a2eee9c9b8d286f18700480bb2b406ccc4c7af9272de",
+      "receipt_hash": "sha256:857954b1b31db520daeaea45408550c5dee7445b87e08dfe692cb9bac2661118",
       "confirmed_tx_refs": [
         "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
       ],
@@ -3263,6 +3288,11 @@
                 "amount_base_units": "250000000",
                 "tx_ref": "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
               },
+              "bindings_checked": [
+                "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+                "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f",
+                "sha256:9f5bdba2ba94a27a59eff9969a2cf99573e1a1dc0342e2a39612c4a960da2dd8"
+              ],
               "issued_at": "2026-12-12T12:00:00Z"
             },
             "signer": {
@@ -3270,7 +3300,7 @@
               "pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
               "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c"
             },
-            "signature": "yPht5TrCy0Ci27gRGv0WYMnCt5vwoFj15lP2UsR0dELf+Aj2qGgiY1aqP8Sr1iVE/EH5Hw886O1+Sw+ZEZs0CQ=="
+            "signature": "OWlBU83eVLgpcA8Z0v8uAX1+jPR9d/SmEOvhV+C7ZHreUdN76S3MOS2Ub76/MdmvzpTQ6hn6E7ggkhC+bF3HCg=="
           }
         ]
       }
@@ -3279,7 +3309,7 @@
       "name": "buyer_mandate_too_small",
       "description": "Buyer agent signed a contract above its amount_per_action.",
       "expect": "unauthorized",
-      "receipt_hash": "sha256:974232359b9caf8c00be2c510bb6e6179a8326c76e1d7d213ad12486f2581cbe",
+      "receipt_hash": "sha256:7c01b866695dc0bab4c8313c826748dbfd34b43f05927992f2249f9994c470bf",
       "confirmed_tx_refs": [
         "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
       ],
@@ -3788,6 +3818,11 @@
                 "amount_base_units": "250000000",
                 "tx_ref": "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
               },
+              "bindings_checked": [
+                "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+                "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f",
+                "sha256:9f5bdba2ba94a27a59eff9969a2cf99573e1a1dc0342e2a39612c4a960da2dd8"
+              ],
               "issued_at": "2026-12-12T12:00:00Z"
             },
             "signer": {
@@ -3795,7 +3830,7 @@
               "pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
               "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c"
             },
-            "signature": "6c8UEsugSRplegZzJEIaxVvY59SXfecDtKOwes8BindwuyKjG9Owp3KWf17t0C8nVkOOH69EX2OeWb0wYgj/AA=="
+            "signature": "Z6AWsZdRlzd0toNUdIk3yNOr/PcAdcUI2wCG20sc4R0Bc1UIvUr6oATbwrNXq2/T328z+GuvNGxoWPNA2Xi0Cg=="
           }
         ]
       }
@@ -3804,7 +3839,7 @@
       "name": "buyer_mandate_expired",
       "description": "Buyer agent signed after its mandate expired.",
       "expect": "unauthorized",
-      "receipt_hash": "sha256:b54cbbf012ea23c358c0feb06ac8af3b05a1697ba90840f645e4d397135edf14",
+      "receipt_hash": "sha256:d2dc55d704323ab0cec73b4ae0004a80d1e06a34dff2159ab7afbe47ab4416a8",
       "confirmed_tx_refs": [
         "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
       ],
@@ -4313,6 +4348,11 @@
                 "amount_base_units": "250000000",
                 "tx_ref": "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
               },
+              "bindings_checked": [
+                "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+                "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f",
+                "sha256:9f5bdba2ba94a27a59eff9969a2cf99573e1a1dc0342e2a39612c4a960da2dd8"
+              ],
               "issued_at": "2026-12-12T12:00:00Z"
             },
             "signer": {
@@ -4320,7 +4360,7 @@
               "pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
               "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c"
             },
-            "signature": "oRMAqWeJDmzaijWJQXVq9oqBHbYammKudewtftz3Qetv9EEWJVyqjIdSeaMfw+o+KMEOK53EfaP4x9LZDpDHCg=="
+            "signature": "cI0aog+rrnNT9AUtssdpbRsqfBV/sIc1liLDDYOjsxIgfZAFfJ8k8zX1vAj4NYQ0hgfa7EXXeJUSZK1nrefyAg=="
           }
         ]
       }
@@ -4329,7 +4369,7 @@
       "name": "fee_over_network_cap",
       "description": "Contract fee is above the network's max_fee_bps.",
       "expect": "fee_over_cap",
-      "receipt_hash": "sha256:88ea5206a29f258cbd7cca8595dc6a8bf374827ccdc1c40788b54e302e3279e0",
+      "receipt_hash": "sha256:3cbf3573c6fc4210192349205667c092d8646a77aa40c6b32d2685a4715d31dd",
       "confirmed_tx_refs": [
         "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
       ],
@@ -4838,6 +4878,11 @@
                 "amount_base_units": "250000000",
                 "tx_ref": "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
               },
+              "bindings_checked": [
+                "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+                "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f",
+                "sha256:9f5bdba2ba94a27a59eff9969a2cf99573e1a1dc0342e2a39612c4a960da2dd8"
+              ],
               "issued_at": "2026-12-12T12:00:00Z"
             },
             "signer": {
@@ -4845,7 +4890,7 @@
               "pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
               "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c"
             },
-            "signature": "C33nzO1IgGESE79yBHG6Kbei7qdvppGy5TeAigqzdxGFn2HocLUhLSvB4MjU8WuaTY+y1ZwwgW90NQrYRSF0CA=="
+            "signature": "s1C8mvduUjbJDfh8Nftjs4gtT2U9nN6sqrD/iaF7S6ySf6gwiwYCwSMK3mqRPRw7VtZPqPEsom4VDMduTtSXBw=="
           }
         ]
       }
@@ -4854,7 +4899,7 @@
       "name": "delegated_mandate_wider",
       "description": "Sub-agent mandate allows an action its parent does not.",
       "expect": "unauthorized",
-      "receipt_hash": "sha256:046bf2fd515ca98257b5dd5055603105f18f8db142fc5b114ffa92a12791b026",
+      "receipt_hash": "sha256:aeff49efbb13059fb1019a95afd942bf8422c62ce4013955ea7187b4e2192216",
       "confirmed_tx_refs": [
         "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
       ],
@@ -5364,6 +5409,11 @@
                 "amount_base_units": "250000000",
                 "tx_ref": "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
               },
+              "bindings_checked": [
+                "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+                "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f",
+                "sha256:9f5bdba2ba94a27a59eff9969a2cf99573e1a1dc0342e2a39612c4a960da2dd8"
+              ],
               "issued_at": "2026-12-12T12:00:00Z"
             },
             "signer": {
@@ -5371,7 +5421,7 @@
               "pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
               "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c"
             },
-            "signature": "zI4AnJCMxWijP+ooeVCYmTRPrSIWujfGiW6BN/WxWhyYxro8HFbUVkXByqHsRqRKYgcBTJwp43LXEZ9t9ud6DA=="
+            "signature": "vS5lQpraN+Gd9TrU19z+9RaG/g8WjQUN+rerT2/+2HIxXSD7thatrtnNpjVCNYFzATAlIy17BzgsuFFlUMRGCg=="
           }
         ]
       }
@@ -5380,7 +5430,7 @@
       "name": "subagent_binding_revoked",
       "description": "Delivery signed by a deployment whose binding is revoked.",
       "expect": "unauthorized",
-      "receipt_hash": "sha256:c2e7977d21684b085aa3962f6bc207a8398d209c40f185949d078dee9ee4fc5c",
+      "receipt_hash": "sha256:dbeeedd03d5d47d4fb523694a8aa8fe50afbabbba54a2e0908c81ffd4a45f73f",
       "confirmed_tx_refs": [
         "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
       ],
@@ -5889,6 +5939,11 @@
                 "amount_base_units": "250000000",
                 "tx_ref": "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
               },
+              "bindings_checked": [
+                "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+                "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f",
+                "sha256:f743d041c7d8573131f851f7e0dbe8060c392213443b8bcbd527725e74910bb4"
+              ],
               "issued_at": "2026-12-12T12:00:00Z"
             },
             "signer": {
@@ -5896,7 +5951,3301 @@
               "pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
               "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c"
             },
-            "signature": "UtBpFlCWWCjhekruPYn3o+huygkCTGXb2MbqkHAVQnEiYNRw6FsZW7oAj22BXogJ+8KZPc6Slfw8zzu9QLNrAA=="
+            "signature": "/Fd/UlxoQBlIIXEjOMGPjlkkJ3z3lDNp9lL6M4CJt9BuFxUo3YaHp48JaGKaA9JLG4P5XbKBoeCrwr1NNJ/iAg=="
+          }
+        ]
+      }
+    },
+    {
+      "name": "subagent_revoked_before_delivery",
+      "description": "A newer binding revokes the sub-agent before it signs the delivery.",
+      "expect": "unauthorized",
+      "receipt_hash": "sha256:e7a8ec95aa960c48d768ee83f97f46a03a9ffeb13c565a027799a5ce7264e288",
+      "confirmed_tx_refs": [
+        "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
+      ],
+      "bundle": {
+        "bundle_version": "2.0-draft",
+        "objects": [
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "principal",
+            "object_id": "pr-buyer",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "kind": "organization",
+              "display_name": "Example buyer",
+              "verification_level": "kyb",
+              "attestations": [
+                {
+                  "issuer": "example-kyb-provider",
+                  "type": "kyb",
+                  "ref": "att-buyer"
+                }
+              ],
+              "affiliations": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "rv+dR2WSBhOm+toOrPdSiSfhw+rkulrgjwtV4KTVA4w=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3"
+            },
+            "signature": "q1RT6c7Ilaoh0mBLvC4eMMrX5lOSOyajnjBo5GsnRaOE/93Xar/gVv5y9h0n8U4wd8mJfwlsQ5WCe3F504dcCA=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "principal",
+            "object_id": "pr-provider",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "kind": "organization",
+              "display_name": "Example provider",
+              "verification_level": "kyb",
+              "attestations": [
+                {
+                  "issuer": "example-kyb-provider",
+                  "type": "kyb",
+                  "ref": "att-provider"
+                }
+              ],
+              "affiliations": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "+Ysww1G3cXYlgskFTx7DDDs2vsXladm8PfdaS2408/2+FydxqhkAs/TheCjWMYA63G7VIZMkLZFcv8o9gN62CQ=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "principal",
+            "object_id": "pr-verifier",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff",
+              "kind": "person",
+              "display_name": "Example verifier",
+              "verification_level": "kyc",
+              "attestations": [
+                {
+                  "issuer": "example-kyb-provider",
+                  "type": "kyc",
+                  "ref": "att-verifier"
+                }
+              ],
+              "affiliations": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "p1/ODReOxpKehQ3nih7N4j3Uu1KOwAFfn1fA4xv+aZQ=",
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff"
+            },
+            "signature": "QalfdEirBdTiQnJCsyaUwDFGXV6MR59BE0jT+wUFWqJlNFdGec+LBffmnmbJW/igb+ulidFVVugnGxS1HIgaCQ=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "principal",
+            "object_id": "pr-operator",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd",
+              "kind": "organization",
+              "display_name": "Example operator",
+              "verification_level": "kyb",
+              "attestations": [
+                {
+                  "issuer": "example-kyb-provider",
+                  "type": "kyb",
+                  "ref": "att-operator"
+                }
+              ],
+              "affiliations": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "hH4Ms8GesoT9zQI6IHF5OSHVeO1u7j6dRB6R4x2xk6c=",
+              "principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd"
+            },
+            "signature": "CPdgK3om13cEkscY21HdFROk5JyV3JSpcAf2hS48TY0/B1cOv5b8958Q9vQm8oscxF3uvO8IhqN2c72DePVqAQ=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "network",
+            "object_id": "net-alpha-1",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "network_id": "net:alpha",
+              "operator_principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd",
+              "gateway_keys": [
+                "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw="
+              ],
+              "settlement_assets": [
+                {
+                  "chain_id": "8453",
+                  "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                  "symbol": "USDC"
+                }
+              ],
+              "max_fee_bps": 100
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "hH4Ms8GesoT9zQI6IHF5OSHVeO1u7j6dRB6R4x2xk6c=",
+              "principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd"
+            },
+            "signature": "5v5Mpt+vx7mOr6xKcbk9khZAd9Od8Ztgw0NxqfwhnX8bUTpXhBs6lJJ+rFfVeC/tMJ9iZrC9LMSOM9SBDL1kAg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "binding",
+            "object_id": "bind-buyer-agent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+              "deployment_pubkey": "EicLmgdSWnJ5G0jtggwK4jxHd2nXCYs4YKDy928npw0=",
+              "binding_version": 1,
+              "status": "active",
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-12-01T00:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "rv+dR2WSBhOm+toOrPdSiSfhw+rkulrgjwtV4KTVA4w=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3"
+            },
+            "signature": "4tCGB89PVhPslMGUCUPfT9ZspCBMxaW+r+UvSM0smKa3LM0GMv+vb7INTcSg2PRGh8Fp16MgsiHkjpfoZDpEDA=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "mandate",
+            "object_id": "mandate-buyer-agent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "delegate_deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+              "binding_hash": "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+              "parent_mandate_hash": null,
+              "allowed_actions": [
+                "quote",
+                "sign_contract"
+              ],
+              "budget": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_per_action": "500000000",
+                "budget_total": "2000000000"
+              },
+              "counterparties": null,
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-06-01T00:00:00Z",
+              "max_depth": 0
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "rv+dR2WSBhOm+toOrPdSiSfhw+rkulrgjwtV4KTVA4w=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3"
+            },
+            "signature": "dmHEmz8BQIRL4nZAUptNgeLjd1DgZyYeBVRypfXW60K/ixF1SzSO21MkFi+ZbxugCHd2QVUNFKo3z3WHqHJHDw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "binding",
+            "object_id": "bind-provider-agent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "deployment_id": "amn:dep:d76b7cca2728736896c45e338430fa6f254a66ba",
+              "deployment_pubkey": "rplIZVktwXEwC8oPf+tVmkkaQIE4JV+TScqMng1GZzQ=",
+              "binding_version": 1,
+              "status": "active",
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-12-01T00:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "0hvXH72oVHp+KXnrNJoNEPuZP9lKjzDgCUDMjpb/oRXclevCog1NW08+xdTyUuBNz/2UiigmjM0X3EzE4oaHDg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "mandate",
+            "object_id": "mandate-provider-agent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "delegate_deployment_id": "amn:dep:d76b7cca2728736896c45e338430fa6f254a66ba",
+              "binding_hash": "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f",
+              "parent_mandate_hash": null,
+              "allowed_actions": [
+                "quote",
+                "sign_contract",
+                "deliver",
+                "delegate"
+              ],
+              "budget": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_per_action": "500000000",
+                "budget_total": "2000000000"
+              },
+              "counterparties": null,
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-06-01T00:00:00Z",
+              "max_depth": 1
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "bt26uGZKv6pmUH1ziVgYairV37ttDBPrhYsCkOwlNkkrHMpyAmU+YQcCcQr+xLd0rbycV6SbXRhy2bbxWRzzAw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "binding",
+            "object_id": "bind-provider-subagent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "deployment_id": "amn:dep:885acaf1ad648fb25a6cbddccf5b4a7c14e612b7",
+              "deployment_pubkey": "Ry0q5VHhJVFVNqkhAcILasEMuTNyQRSCrD+mubYROvs=",
+              "binding_version": 1,
+              "status": "active",
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-12-01T00:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "fiwnUHLlmlz6x9i9/2an9+2JhL6uLY/ZELTm6g3P8GDoroszqv7oNtLUVve87cbQeU5c2RYyH7uJxXNpITxHAg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "mandate",
+            "object_id": "mandate-provider-subagent",
+            "created_at": "2026-12-02T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "delegate_deployment_id": "amn:dep:885acaf1ad648fb25a6cbddccf5b4a7c14e612b7",
+              "binding_hash": "sha256:9f5bdba2ba94a27a59eff9969a2cf99573e1a1dc0342e2a39612c4a960da2dd8",
+              "parent_mandate_hash": "sha256:64a5c431af5398248bbaf3cd110cfd2da5d7a8247c3a5c3669d1329f1eedbbac",
+              "allowed_actions": [
+                "deliver"
+              ],
+              "budget": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_per_action": "500000000",
+                "budget_total": "2000000000"
+              },
+              "counterparties": null,
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-06-01T00:00:00Z",
+              "max_depth": 0
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "rplIZVktwXEwC8oPf+tVmkkaQIE4JV+TScqMng1GZzQ=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "deployment_id": "amn:dep:d76b7cca2728736896c45e338430fa6f254a66ba",
+              "mandate_hash": "sha256:64a5c431af5398248bbaf3cd110cfd2da5d7a8247c3a5c3669d1329f1eedbbac"
+            },
+            "signature": "j1CIbb78NBB/lvOglp3Zk3O4YbMoypeO1KwsmD6hPUD4Q6Rt/7PdWC+c2IDiWobZnXyCgc7OVxqQ3PPvIBcICw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "binding",
+            "object_id": "bind-provider-subagent-v2",
+            "created_at": "2026-12-05T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "deployment_id": "amn:dep:885acaf1ad648fb25a6cbddccf5b4a7c14e612b7",
+              "deployment_pubkey": "Ry0q5VHhJVFVNqkhAcILasEMuTNyQRSCrD+mubYROvs=",
+              "binding_version": 2,
+              "status": "revoked",
+              "valid_from": "2026-12-05T00:00:00Z",
+              "expires_at": "2027-12-01T00:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "NmOBEYmizA2/XFT/BaFTYRHdL3Ycofzmr9qaoBQaWkl8fCDMhBPlSoth//wfRT3lz3RgihGsNGhUaNUUdBMtAg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "contract",
+            "object_id": "ct-0001",
+            "created_at": "2026-12-03T00:00:00Z",
+            "payload": {
+              "contract_id": "ct-0001",
+              "buyer_principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "provider_principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "verifier_principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff",
+              "terms": {
+                "title": "Fix failing CI tests in example/repo",
+                "scope": "Make the test suite on branch main pass without disabling tests.",
+                "deliverables": [
+                  "pull request",
+                  "CI run link"
+                ],
+                "acceptance_criteria": "All CI jobs green on the merged commit; no test removed or skipped."
+              },
+              "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+              "payment": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_base_units": "250000000",
+                "fee_bps": 20,
+                "fee_recipient": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd"
+              },
+              "deadlines": {
+                "delivery_due_at": "2026-12-10T00:00:00Z",
+                "review_due_at": "2026-12-13T00:00:00Z"
+              },
+              "split": [
+                {
+                  "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+                  "share_bps": 10000
+                }
+              ],
+              "dispute_policy_id": "named-reviewer-v1"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "EicLmgdSWnJ5G0jtggwK4jxHd2nXCYs4YKDy928npw0=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+              "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff"
+            },
+            "signature": "HnDjAZQBt2iLVBX+YMVw3135zfYJLCy0aR5ieMOUpwyp9M8BREnT73GZdrQMB6NIJILjRHg53CGxbSAjxPdrAw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "contract_signature",
+            "object_id": "sig-buyer",
+            "created_at": "2026-12-03T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "role": "buyer",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+              "declared_relationships": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "EicLmgdSWnJ5G0jtggwK4jxHd2nXCYs4YKDy928npw0=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+              "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff"
+            },
+            "signature": "jfhxcBz5XbuKjDnslnS/RBta3wvOe7ahc1uDNhL2KoevCKRwRFGmZSMcGRztnTZVBqW+g8FBDGK8ZN2bNYqrBA=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "contract_signature",
+            "object_id": "sig-provider",
+            "created_at": "2026-12-03T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "role": "provider",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+              "declared_relationships": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "r5s00aKg7oTYOcolEeKQvdu7rRSvaPqSmrRFe4bSd6JkPg3XM4B4PNwIWQzSld+BSMtBwgnJJe+HqCkkBgGDBw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "contract_signature",
+            "object_id": "sig-verifier",
+            "created_at": "2026-12-03T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "role": "verifier",
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff",
+              "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+              "declared_relationships": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "p1/ODReOxpKehQ3nih7N4j3Uu1KOwAFfn1fA4xv+aZQ=",
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff"
+            },
+            "signature": "A+6858u2bSXV3RXO5R0UwmD87owT7M8tbh/UAX124H2VtYThz4HTJPDFmDe8Fg4bsWqRVGD9i3WYgoxfkuhkDQ=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "delivery",
+            "object_id": "dlv-0001",
+            "created_at": "2026-12-08T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "submitted_at": "2026-12-08T00:00:00Z",
+              "artifacts": [
+                {
+                  "name": "pull request",
+                  "hash_algorithm": "sha256",
+                  "digest": "4de80d71962b58a468c70570c9e11eabca31b9a470e19bdea5b0801181bfb9df",
+                  "size_bytes": 13,
+                  "media_type": "text/x-diff",
+                  "uri": "https://example.invalid/pr/1"
+                }
+              ]
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "Ry0q5VHhJVFVNqkhAcILasEMuTNyQRSCrD+mubYROvs=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "deployment_id": "amn:dep:885acaf1ad648fb25a6cbddccf5b4a7c14e612b7",
+              "mandate_hash": "sha256:ad11e0746bf4005b1d2ce509014709215a9667041cb63ee956a8903c4b0668a4"
+            },
+            "signature": "J9VORuU5lg1SfpJiJaWg0tZjmIHFRkEYa+IyTzCRSwY7j1S5xuCOe/yVyi4AX82GsW3d1oJyB3gR8k0apfmPBg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "verification",
+            "object_id": "ver-0001",
+            "created_at": "2026-12-09T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "delivery_hash": "sha256:b804499c31f915d56136643b3814bdd9a9b86228f926ef3c4f2af2cc63533a9e",
+              "verdict": "accepted",
+              "reasons": "CI green on merged commit",
+              "declared_relationships": [],
+              "checked_at": "2026-12-09T00:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "p1/ODReOxpKehQ3nih7N4j3Uu1KOwAFfn1fA4xv+aZQ=",
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff"
+            },
+            "signature": "SqlJ2phDH/6ZQYo/MGvaYLaoucdCb+gxWoT/6ny9jFIPmLLmPXkDfGj6uJulLcdHJHMmy26yDJ++E1PJrf5HBg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "receipt",
+            "object_id": "rcpt-0001",
+            "created_at": "2026-12-12T12:00:00Z",
+            "payload": {
+              "network_hash": "sha256:7ca61ca97736a82e79601ebb41b3800adf98a3244d814acb49ef094d43a7edce",
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "delivery_hash": "sha256:b804499c31f915d56136643b3814bdd9a9b86228f926ef3c4f2af2cc63533a9e",
+              "verification_hash": "sha256:73fce3ccb699849a6adbaf27321227666582aaee80595adc50ffa8505615b80a",
+              "buyer_principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "provider_principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "payment": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_base_units": "250000000",
+                "tx_ref": "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
+              },
+              "bindings_checked": [
+                "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+                "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f",
+                "sha256:82c19abf3146b453843f038ad9f0347f7055edd67b900eccc1601ab25cf7a15d"
+              ],
+              "issued_at": "2026-12-12T12:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
+              "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c"
+            },
+            "signature": "/ZXiv8qltW0OvPsDPJoaIVjW74gfNCfmiuD3+n9d+eAoQiQkL4tfxg/Ds+IJqBURF7PGbZWgsH2hPM7xdwGeBA=="
+          }
+        ]
+      }
+    },
+    {
+      "name": "subagent_revoked_after_delivery",
+      "description": "The revocation takes effect after the delivery, so the delivery stays valid.",
+      "expect": "valid",
+      "receipt_hash": "sha256:31ea5b793c9b2b3babf76f62bc408533ee3b2e42e99527af687e373f0509469d",
+      "confirmed_tx_refs": [
+        "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
+      ],
+      "bundle": {
+        "bundle_version": "2.0-draft",
+        "objects": [
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "principal",
+            "object_id": "pr-buyer",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "kind": "organization",
+              "display_name": "Example buyer",
+              "verification_level": "kyb",
+              "attestations": [
+                {
+                  "issuer": "example-kyb-provider",
+                  "type": "kyb",
+                  "ref": "att-buyer"
+                }
+              ],
+              "affiliations": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "rv+dR2WSBhOm+toOrPdSiSfhw+rkulrgjwtV4KTVA4w=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3"
+            },
+            "signature": "q1RT6c7Ilaoh0mBLvC4eMMrX5lOSOyajnjBo5GsnRaOE/93Xar/gVv5y9h0n8U4wd8mJfwlsQ5WCe3F504dcCA=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "principal",
+            "object_id": "pr-provider",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "kind": "organization",
+              "display_name": "Example provider",
+              "verification_level": "kyb",
+              "attestations": [
+                {
+                  "issuer": "example-kyb-provider",
+                  "type": "kyb",
+                  "ref": "att-provider"
+                }
+              ],
+              "affiliations": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "+Ysww1G3cXYlgskFTx7DDDs2vsXladm8PfdaS2408/2+FydxqhkAs/TheCjWMYA63G7VIZMkLZFcv8o9gN62CQ=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "principal",
+            "object_id": "pr-verifier",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff",
+              "kind": "person",
+              "display_name": "Example verifier",
+              "verification_level": "kyc",
+              "attestations": [
+                {
+                  "issuer": "example-kyb-provider",
+                  "type": "kyc",
+                  "ref": "att-verifier"
+                }
+              ],
+              "affiliations": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "p1/ODReOxpKehQ3nih7N4j3Uu1KOwAFfn1fA4xv+aZQ=",
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff"
+            },
+            "signature": "QalfdEirBdTiQnJCsyaUwDFGXV6MR59BE0jT+wUFWqJlNFdGec+LBffmnmbJW/igb+ulidFVVugnGxS1HIgaCQ=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "principal",
+            "object_id": "pr-operator",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd",
+              "kind": "organization",
+              "display_name": "Example operator",
+              "verification_level": "kyb",
+              "attestations": [
+                {
+                  "issuer": "example-kyb-provider",
+                  "type": "kyb",
+                  "ref": "att-operator"
+                }
+              ],
+              "affiliations": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "hH4Ms8GesoT9zQI6IHF5OSHVeO1u7j6dRB6R4x2xk6c=",
+              "principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd"
+            },
+            "signature": "CPdgK3om13cEkscY21HdFROk5JyV3JSpcAf2hS48TY0/B1cOv5b8958Q9vQm8oscxF3uvO8IhqN2c72DePVqAQ=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "network",
+            "object_id": "net-alpha-1",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "network_id": "net:alpha",
+              "operator_principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd",
+              "gateway_keys": [
+                "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw="
+              ],
+              "settlement_assets": [
+                {
+                  "chain_id": "8453",
+                  "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                  "symbol": "USDC"
+                }
+              ],
+              "max_fee_bps": 100
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "hH4Ms8GesoT9zQI6IHF5OSHVeO1u7j6dRB6R4x2xk6c=",
+              "principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd"
+            },
+            "signature": "5v5Mpt+vx7mOr6xKcbk9khZAd9Od8Ztgw0NxqfwhnX8bUTpXhBs6lJJ+rFfVeC/tMJ9iZrC9LMSOM9SBDL1kAg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "binding",
+            "object_id": "bind-buyer-agent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+              "deployment_pubkey": "EicLmgdSWnJ5G0jtggwK4jxHd2nXCYs4YKDy928npw0=",
+              "binding_version": 1,
+              "status": "active",
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-12-01T00:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "rv+dR2WSBhOm+toOrPdSiSfhw+rkulrgjwtV4KTVA4w=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3"
+            },
+            "signature": "4tCGB89PVhPslMGUCUPfT9ZspCBMxaW+r+UvSM0smKa3LM0GMv+vb7INTcSg2PRGh8Fp16MgsiHkjpfoZDpEDA=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "mandate",
+            "object_id": "mandate-buyer-agent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "delegate_deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+              "binding_hash": "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+              "parent_mandate_hash": null,
+              "allowed_actions": [
+                "quote",
+                "sign_contract"
+              ],
+              "budget": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_per_action": "500000000",
+                "budget_total": "2000000000"
+              },
+              "counterparties": null,
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-06-01T00:00:00Z",
+              "max_depth": 0
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "rv+dR2WSBhOm+toOrPdSiSfhw+rkulrgjwtV4KTVA4w=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3"
+            },
+            "signature": "dmHEmz8BQIRL4nZAUptNgeLjd1DgZyYeBVRypfXW60K/ixF1SzSO21MkFi+ZbxugCHd2QVUNFKo3z3WHqHJHDw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "binding",
+            "object_id": "bind-provider-agent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "deployment_id": "amn:dep:d76b7cca2728736896c45e338430fa6f254a66ba",
+              "deployment_pubkey": "rplIZVktwXEwC8oPf+tVmkkaQIE4JV+TScqMng1GZzQ=",
+              "binding_version": 1,
+              "status": "active",
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-12-01T00:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "0hvXH72oVHp+KXnrNJoNEPuZP9lKjzDgCUDMjpb/oRXclevCog1NW08+xdTyUuBNz/2UiigmjM0X3EzE4oaHDg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "mandate",
+            "object_id": "mandate-provider-agent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "delegate_deployment_id": "amn:dep:d76b7cca2728736896c45e338430fa6f254a66ba",
+              "binding_hash": "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f",
+              "parent_mandate_hash": null,
+              "allowed_actions": [
+                "quote",
+                "sign_contract",
+                "deliver",
+                "delegate"
+              ],
+              "budget": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_per_action": "500000000",
+                "budget_total": "2000000000"
+              },
+              "counterparties": null,
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-06-01T00:00:00Z",
+              "max_depth": 1
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "bt26uGZKv6pmUH1ziVgYairV37ttDBPrhYsCkOwlNkkrHMpyAmU+YQcCcQr+xLd0rbycV6SbXRhy2bbxWRzzAw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "binding",
+            "object_id": "bind-provider-subagent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "deployment_id": "amn:dep:885acaf1ad648fb25a6cbddccf5b4a7c14e612b7",
+              "deployment_pubkey": "Ry0q5VHhJVFVNqkhAcILasEMuTNyQRSCrD+mubYROvs=",
+              "binding_version": 1,
+              "status": "active",
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-12-01T00:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "fiwnUHLlmlz6x9i9/2an9+2JhL6uLY/ZELTm6g3P8GDoroszqv7oNtLUVve87cbQeU5c2RYyH7uJxXNpITxHAg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "mandate",
+            "object_id": "mandate-provider-subagent",
+            "created_at": "2026-12-02T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "delegate_deployment_id": "amn:dep:885acaf1ad648fb25a6cbddccf5b4a7c14e612b7",
+              "binding_hash": "sha256:9f5bdba2ba94a27a59eff9969a2cf99573e1a1dc0342e2a39612c4a960da2dd8",
+              "parent_mandate_hash": "sha256:64a5c431af5398248bbaf3cd110cfd2da5d7a8247c3a5c3669d1329f1eedbbac",
+              "allowed_actions": [
+                "deliver"
+              ],
+              "budget": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_per_action": "500000000",
+                "budget_total": "2000000000"
+              },
+              "counterparties": null,
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-06-01T00:00:00Z",
+              "max_depth": 0
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "rplIZVktwXEwC8oPf+tVmkkaQIE4JV+TScqMng1GZzQ=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "deployment_id": "amn:dep:d76b7cca2728736896c45e338430fa6f254a66ba",
+              "mandate_hash": "sha256:64a5c431af5398248bbaf3cd110cfd2da5d7a8247c3a5c3669d1329f1eedbbac"
+            },
+            "signature": "j1CIbb78NBB/lvOglp3Zk3O4YbMoypeO1KwsmD6hPUD4Q6Rt/7PdWC+c2IDiWobZnXyCgc7OVxqQ3PPvIBcICw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "binding",
+            "object_id": "bind-provider-subagent-v2",
+            "created_at": "2026-12-09T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "deployment_id": "amn:dep:885acaf1ad648fb25a6cbddccf5b4a7c14e612b7",
+              "deployment_pubkey": "Ry0q5VHhJVFVNqkhAcILasEMuTNyQRSCrD+mubYROvs=",
+              "binding_version": 2,
+              "status": "revoked",
+              "valid_from": "2026-12-09T00:00:00Z",
+              "expires_at": "2027-12-01T00:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "AqhXULE2prqXGcxcumA4WtvdKXW4zr84lDLkgicmQaVf/MZ1HDCw7eRO4bqIot2hkRpllgkCeM1hAbLSnkzQCQ=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "contract",
+            "object_id": "ct-0001",
+            "created_at": "2026-12-03T00:00:00Z",
+            "payload": {
+              "contract_id": "ct-0001",
+              "buyer_principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "provider_principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "verifier_principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff",
+              "terms": {
+                "title": "Fix failing CI tests in example/repo",
+                "scope": "Make the test suite on branch main pass without disabling tests.",
+                "deliverables": [
+                  "pull request",
+                  "CI run link"
+                ],
+                "acceptance_criteria": "All CI jobs green on the merged commit; no test removed or skipped."
+              },
+              "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+              "payment": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_base_units": "250000000",
+                "fee_bps": 20,
+                "fee_recipient": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd"
+              },
+              "deadlines": {
+                "delivery_due_at": "2026-12-10T00:00:00Z",
+                "review_due_at": "2026-12-13T00:00:00Z"
+              },
+              "split": [
+                {
+                  "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+                  "share_bps": 10000
+                }
+              ],
+              "dispute_policy_id": "named-reviewer-v1"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "EicLmgdSWnJ5G0jtggwK4jxHd2nXCYs4YKDy928npw0=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+              "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff"
+            },
+            "signature": "HnDjAZQBt2iLVBX+YMVw3135zfYJLCy0aR5ieMOUpwyp9M8BREnT73GZdrQMB6NIJILjRHg53CGxbSAjxPdrAw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "contract_signature",
+            "object_id": "sig-buyer",
+            "created_at": "2026-12-03T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "role": "buyer",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+              "declared_relationships": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "EicLmgdSWnJ5G0jtggwK4jxHd2nXCYs4YKDy928npw0=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+              "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff"
+            },
+            "signature": "jfhxcBz5XbuKjDnslnS/RBta3wvOe7ahc1uDNhL2KoevCKRwRFGmZSMcGRztnTZVBqW+g8FBDGK8ZN2bNYqrBA=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "contract_signature",
+            "object_id": "sig-provider",
+            "created_at": "2026-12-03T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "role": "provider",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+              "declared_relationships": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "r5s00aKg7oTYOcolEeKQvdu7rRSvaPqSmrRFe4bSd6JkPg3XM4B4PNwIWQzSld+BSMtBwgnJJe+HqCkkBgGDBw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "contract_signature",
+            "object_id": "sig-verifier",
+            "created_at": "2026-12-03T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "role": "verifier",
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff",
+              "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+              "declared_relationships": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "p1/ODReOxpKehQ3nih7N4j3Uu1KOwAFfn1fA4xv+aZQ=",
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff"
+            },
+            "signature": "A+6858u2bSXV3RXO5R0UwmD87owT7M8tbh/UAX124H2VtYThz4HTJPDFmDe8Fg4bsWqRVGD9i3WYgoxfkuhkDQ=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "delivery",
+            "object_id": "dlv-0001",
+            "created_at": "2026-12-08T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "submitted_at": "2026-12-08T00:00:00Z",
+              "artifacts": [
+                {
+                  "name": "pull request",
+                  "hash_algorithm": "sha256",
+                  "digest": "4de80d71962b58a468c70570c9e11eabca31b9a470e19bdea5b0801181bfb9df",
+                  "size_bytes": 13,
+                  "media_type": "text/x-diff",
+                  "uri": "https://example.invalid/pr/1"
+                }
+              ]
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "Ry0q5VHhJVFVNqkhAcILasEMuTNyQRSCrD+mubYROvs=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "deployment_id": "amn:dep:885acaf1ad648fb25a6cbddccf5b4a7c14e612b7",
+              "mandate_hash": "sha256:ad11e0746bf4005b1d2ce509014709215a9667041cb63ee956a8903c4b0668a4"
+            },
+            "signature": "J9VORuU5lg1SfpJiJaWg0tZjmIHFRkEYa+IyTzCRSwY7j1S5xuCOe/yVyi4AX82GsW3d1oJyB3gR8k0apfmPBg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "verification",
+            "object_id": "ver-0001",
+            "created_at": "2026-12-09T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "delivery_hash": "sha256:b804499c31f915d56136643b3814bdd9a9b86228f926ef3c4f2af2cc63533a9e",
+              "verdict": "accepted",
+              "reasons": "CI green on merged commit",
+              "declared_relationships": [],
+              "checked_at": "2026-12-09T00:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "p1/ODReOxpKehQ3nih7N4j3Uu1KOwAFfn1fA4xv+aZQ=",
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff"
+            },
+            "signature": "SqlJ2phDH/6ZQYo/MGvaYLaoucdCb+gxWoT/6ny9jFIPmLLmPXkDfGj6uJulLcdHJHMmy26yDJ++E1PJrf5HBg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "receipt",
+            "object_id": "rcpt-0001",
+            "created_at": "2026-12-12T12:00:00Z",
+            "payload": {
+              "network_hash": "sha256:7ca61ca97736a82e79601ebb41b3800adf98a3244d814acb49ef094d43a7edce",
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "delivery_hash": "sha256:b804499c31f915d56136643b3814bdd9a9b86228f926ef3c4f2af2cc63533a9e",
+              "verification_hash": "sha256:73fce3ccb699849a6adbaf27321227666582aaee80595adc50ffa8505615b80a",
+              "buyer_principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "provider_principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "payment": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_base_units": "250000000",
+                "tx_ref": "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
+              },
+              "bindings_checked": [
+                "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+                "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f",
+                "sha256:1915689a04d131e7369e6bd0591624dad29a0b057ffbc69cda69921647289a44"
+              ],
+              "issued_at": "2026-12-12T12:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
+              "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c"
+            },
+            "signature": "T42iJRDIY/GcK5gnVHNWAOtnNn/WUC3/EyHPT1e1HfonZmx0xlXYglWtWbDgL+pp19S9uGVwwJQ9bcmPB6CmBA=="
+          }
+        ]
+      }
+    },
+    {
+      "name": "subagent_renewed_old_mandate",
+      "description": "A renewed binding withdraws mandates issued under the older version.",
+      "expect": "unauthorized",
+      "receipt_hash": "sha256:cc8035df8366afe7fba24d57fc19843984e4efe22099fd193789c18370bf3f23",
+      "confirmed_tx_refs": [
+        "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
+      ],
+      "bundle": {
+        "bundle_version": "2.0-draft",
+        "objects": [
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "principal",
+            "object_id": "pr-buyer",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "kind": "organization",
+              "display_name": "Example buyer",
+              "verification_level": "kyb",
+              "attestations": [
+                {
+                  "issuer": "example-kyb-provider",
+                  "type": "kyb",
+                  "ref": "att-buyer"
+                }
+              ],
+              "affiliations": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "rv+dR2WSBhOm+toOrPdSiSfhw+rkulrgjwtV4KTVA4w=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3"
+            },
+            "signature": "q1RT6c7Ilaoh0mBLvC4eMMrX5lOSOyajnjBo5GsnRaOE/93Xar/gVv5y9h0n8U4wd8mJfwlsQ5WCe3F504dcCA=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "principal",
+            "object_id": "pr-provider",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "kind": "organization",
+              "display_name": "Example provider",
+              "verification_level": "kyb",
+              "attestations": [
+                {
+                  "issuer": "example-kyb-provider",
+                  "type": "kyb",
+                  "ref": "att-provider"
+                }
+              ],
+              "affiliations": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "+Ysww1G3cXYlgskFTx7DDDs2vsXladm8PfdaS2408/2+FydxqhkAs/TheCjWMYA63G7VIZMkLZFcv8o9gN62CQ=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "principal",
+            "object_id": "pr-verifier",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff",
+              "kind": "person",
+              "display_name": "Example verifier",
+              "verification_level": "kyc",
+              "attestations": [
+                {
+                  "issuer": "example-kyb-provider",
+                  "type": "kyc",
+                  "ref": "att-verifier"
+                }
+              ],
+              "affiliations": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "p1/ODReOxpKehQ3nih7N4j3Uu1KOwAFfn1fA4xv+aZQ=",
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff"
+            },
+            "signature": "QalfdEirBdTiQnJCsyaUwDFGXV6MR59BE0jT+wUFWqJlNFdGec+LBffmnmbJW/igb+ulidFVVugnGxS1HIgaCQ=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "principal",
+            "object_id": "pr-operator",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd",
+              "kind": "organization",
+              "display_name": "Example operator",
+              "verification_level": "kyb",
+              "attestations": [
+                {
+                  "issuer": "example-kyb-provider",
+                  "type": "kyb",
+                  "ref": "att-operator"
+                }
+              ],
+              "affiliations": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "hH4Ms8GesoT9zQI6IHF5OSHVeO1u7j6dRB6R4x2xk6c=",
+              "principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd"
+            },
+            "signature": "CPdgK3om13cEkscY21HdFROk5JyV3JSpcAf2hS48TY0/B1cOv5b8958Q9vQm8oscxF3uvO8IhqN2c72DePVqAQ=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "network",
+            "object_id": "net-alpha-1",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "network_id": "net:alpha",
+              "operator_principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd",
+              "gateway_keys": [
+                "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw="
+              ],
+              "settlement_assets": [
+                {
+                  "chain_id": "8453",
+                  "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                  "symbol": "USDC"
+                }
+              ],
+              "max_fee_bps": 100
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "hH4Ms8GesoT9zQI6IHF5OSHVeO1u7j6dRB6R4x2xk6c=",
+              "principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd"
+            },
+            "signature": "5v5Mpt+vx7mOr6xKcbk9khZAd9Od8Ztgw0NxqfwhnX8bUTpXhBs6lJJ+rFfVeC/tMJ9iZrC9LMSOM9SBDL1kAg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "binding",
+            "object_id": "bind-buyer-agent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+              "deployment_pubkey": "EicLmgdSWnJ5G0jtggwK4jxHd2nXCYs4YKDy928npw0=",
+              "binding_version": 1,
+              "status": "active",
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-12-01T00:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "rv+dR2WSBhOm+toOrPdSiSfhw+rkulrgjwtV4KTVA4w=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3"
+            },
+            "signature": "4tCGB89PVhPslMGUCUPfT9ZspCBMxaW+r+UvSM0smKa3LM0GMv+vb7INTcSg2PRGh8Fp16MgsiHkjpfoZDpEDA=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "mandate",
+            "object_id": "mandate-buyer-agent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "delegate_deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+              "binding_hash": "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+              "parent_mandate_hash": null,
+              "allowed_actions": [
+                "quote",
+                "sign_contract"
+              ],
+              "budget": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_per_action": "500000000",
+                "budget_total": "2000000000"
+              },
+              "counterparties": null,
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-06-01T00:00:00Z",
+              "max_depth": 0
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "rv+dR2WSBhOm+toOrPdSiSfhw+rkulrgjwtV4KTVA4w=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3"
+            },
+            "signature": "dmHEmz8BQIRL4nZAUptNgeLjd1DgZyYeBVRypfXW60K/ixF1SzSO21MkFi+ZbxugCHd2QVUNFKo3z3WHqHJHDw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "binding",
+            "object_id": "bind-provider-agent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "deployment_id": "amn:dep:d76b7cca2728736896c45e338430fa6f254a66ba",
+              "deployment_pubkey": "rplIZVktwXEwC8oPf+tVmkkaQIE4JV+TScqMng1GZzQ=",
+              "binding_version": 1,
+              "status": "active",
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-12-01T00:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "0hvXH72oVHp+KXnrNJoNEPuZP9lKjzDgCUDMjpb/oRXclevCog1NW08+xdTyUuBNz/2UiigmjM0X3EzE4oaHDg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "mandate",
+            "object_id": "mandate-provider-agent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "delegate_deployment_id": "amn:dep:d76b7cca2728736896c45e338430fa6f254a66ba",
+              "binding_hash": "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f",
+              "parent_mandate_hash": null,
+              "allowed_actions": [
+                "quote",
+                "sign_contract",
+                "deliver",
+                "delegate"
+              ],
+              "budget": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_per_action": "500000000",
+                "budget_total": "2000000000"
+              },
+              "counterparties": null,
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-06-01T00:00:00Z",
+              "max_depth": 1
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "bt26uGZKv6pmUH1ziVgYairV37ttDBPrhYsCkOwlNkkrHMpyAmU+YQcCcQr+xLd0rbycV6SbXRhy2bbxWRzzAw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "binding",
+            "object_id": "bind-provider-subagent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "deployment_id": "amn:dep:885acaf1ad648fb25a6cbddccf5b4a7c14e612b7",
+              "deployment_pubkey": "Ry0q5VHhJVFVNqkhAcILasEMuTNyQRSCrD+mubYROvs=",
+              "binding_version": 1,
+              "status": "active",
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-12-01T00:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "fiwnUHLlmlz6x9i9/2an9+2JhL6uLY/ZELTm6g3P8GDoroszqv7oNtLUVve87cbQeU5c2RYyH7uJxXNpITxHAg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "mandate",
+            "object_id": "mandate-provider-subagent",
+            "created_at": "2026-12-02T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "delegate_deployment_id": "amn:dep:885acaf1ad648fb25a6cbddccf5b4a7c14e612b7",
+              "binding_hash": "sha256:9f5bdba2ba94a27a59eff9969a2cf99573e1a1dc0342e2a39612c4a960da2dd8",
+              "parent_mandate_hash": "sha256:64a5c431af5398248bbaf3cd110cfd2da5d7a8247c3a5c3669d1329f1eedbbac",
+              "allowed_actions": [
+                "deliver"
+              ],
+              "budget": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_per_action": "500000000",
+                "budget_total": "2000000000"
+              },
+              "counterparties": null,
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-06-01T00:00:00Z",
+              "max_depth": 0
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "rplIZVktwXEwC8oPf+tVmkkaQIE4JV+TScqMng1GZzQ=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "deployment_id": "amn:dep:d76b7cca2728736896c45e338430fa6f254a66ba",
+              "mandate_hash": "sha256:64a5c431af5398248bbaf3cd110cfd2da5d7a8247c3a5c3669d1329f1eedbbac"
+            },
+            "signature": "j1CIbb78NBB/lvOglp3Zk3O4YbMoypeO1KwsmD6hPUD4Q6Rt/7PdWC+c2IDiWobZnXyCgc7OVxqQ3PPvIBcICw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "binding",
+            "object_id": "bind-provider-subagent-v2",
+            "created_at": "2026-12-05T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "deployment_id": "amn:dep:885acaf1ad648fb25a6cbddccf5b4a7c14e612b7",
+              "deployment_pubkey": "Ry0q5VHhJVFVNqkhAcILasEMuTNyQRSCrD+mubYROvs=",
+              "binding_version": 2,
+              "status": "active",
+              "valid_from": "2026-12-05T00:00:00Z",
+              "expires_at": "2027-12-01T00:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "qN+8kvl2MZQ3x43PN/cZRblWrcEMrV99zYg4HWLMRBb9+FO15L6kTAnSoVEaVChIL9Y/jZtztmW0xaJGTsEcBQ=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "contract",
+            "object_id": "ct-0001",
+            "created_at": "2026-12-03T00:00:00Z",
+            "payload": {
+              "contract_id": "ct-0001",
+              "buyer_principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "provider_principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "verifier_principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff",
+              "terms": {
+                "title": "Fix failing CI tests in example/repo",
+                "scope": "Make the test suite on branch main pass without disabling tests.",
+                "deliverables": [
+                  "pull request",
+                  "CI run link"
+                ],
+                "acceptance_criteria": "All CI jobs green on the merged commit; no test removed or skipped."
+              },
+              "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+              "payment": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_base_units": "250000000",
+                "fee_bps": 20,
+                "fee_recipient": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd"
+              },
+              "deadlines": {
+                "delivery_due_at": "2026-12-10T00:00:00Z",
+                "review_due_at": "2026-12-13T00:00:00Z"
+              },
+              "split": [
+                {
+                  "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+                  "share_bps": 10000
+                }
+              ],
+              "dispute_policy_id": "named-reviewer-v1"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "EicLmgdSWnJ5G0jtggwK4jxHd2nXCYs4YKDy928npw0=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+              "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff"
+            },
+            "signature": "HnDjAZQBt2iLVBX+YMVw3135zfYJLCy0aR5ieMOUpwyp9M8BREnT73GZdrQMB6NIJILjRHg53CGxbSAjxPdrAw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "contract_signature",
+            "object_id": "sig-buyer",
+            "created_at": "2026-12-03T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "role": "buyer",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+              "declared_relationships": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "EicLmgdSWnJ5G0jtggwK4jxHd2nXCYs4YKDy928npw0=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+              "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff"
+            },
+            "signature": "jfhxcBz5XbuKjDnslnS/RBta3wvOe7ahc1uDNhL2KoevCKRwRFGmZSMcGRztnTZVBqW+g8FBDGK8ZN2bNYqrBA=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "contract_signature",
+            "object_id": "sig-provider",
+            "created_at": "2026-12-03T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "role": "provider",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+              "declared_relationships": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "r5s00aKg7oTYOcolEeKQvdu7rRSvaPqSmrRFe4bSd6JkPg3XM4B4PNwIWQzSld+BSMtBwgnJJe+HqCkkBgGDBw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "contract_signature",
+            "object_id": "sig-verifier",
+            "created_at": "2026-12-03T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "role": "verifier",
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff",
+              "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+              "declared_relationships": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "p1/ODReOxpKehQ3nih7N4j3Uu1KOwAFfn1fA4xv+aZQ=",
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff"
+            },
+            "signature": "A+6858u2bSXV3RXO5R0UwmD87owT7M8tbh/UAX124H2VtYThz4HTJPDFmDe8Fg4bsWqRVGD9i3WYgoxfkuhkDQ=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "delivery",
+            "object_id": "dlv-0001",
+            "created_at": "2026-12-08T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "submitted_at": "2026-12-08T00:00:00Z",
+              "artifacts": [
+                {
+                  "name": "pull request",
+                  "hash_algorithm": "sha256",
+                  "digest": "4de80d71962b58a468c70570c9e11eabca31b9a470e19bdea5b0801181bfb9df",
+                  "size_bytes": 13,
+                  "media_type": "text/x-diff",
+                  "uri": "https://example.invalid/pr/1"
+                }
+              ]
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "Ry0q5VHhJVFVNqkhAcILasEMuTNyQRSCrD+mubYROvs=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "deployment_id": "amn:dep:885acaf1ad648fb25a6cbddccf5b4a7c14e612b7",
+              "mandate_hash": "sha256:ad11e0746bf4005b1d2ce509014709215a9667041cb63ee956a8903c4b0668a4"
+            },
+            "signature": "J9VORuU5lg1SfpJiJaWg0tZjmIHFRkEYa+IyTzCRSwY7j1S5xuCOe/yVyi4AX82GsW3d1oJyB3gR8k0apfmPBg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "verification",
+            "object_id": "ver-0001",
+            "created_at": "2026-12-09T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "delivery_hash": "sha256:b804499c31f915d56136643b3814bdd9a9b86228f926ef3c4f2af2cc63533a9e",
+              "verdict": "accepted",
+              "reasons": "CI green on merged commit",
+              "declared_relationships": [],
+              "checked_at": "2026-12-09T00:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "p1/ODReOxpKehQ3nih7N4j3Uu1KOwAFfn1fA4xv+aZQ=",
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff"
+            },
+            "signature": "SqlJ2phDH/6ZQYo/MGvaYLaoucdCb+gxWoT/6ny9jFIPmLLmPXkDfGj6uJulLcdHJHMmy26yDJ++E1PJrf5HBg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "receipt",
+            "object_id": "rcpt-0001",
+            "created_at": "2026-12-12T12:00:00Z",
+            "payload": {
+              "network_hash": "sha256:7ca61ca97736a82e79601ebb41b3800adf98a3244d814acb49ef094d43a7edce",
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "delivery_hash": "sha256:b804499c31f915d56136643b3814bdd9a9b86228f926ef3c4f2af2cc63533a9e",
+              "verification_hash": "sha256:73fce3ccb699849a6adbaf27321227666582aaee80595adc50ffa8505615b80a",
+              "buyer_principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "provider_principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "payment": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_base_units": "250000000",
+                "tx_ref": "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
+              },
+              "bindings_checked": [
+                "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+                "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f",
+                "sha256:ebd5f49bde28624775c3780c4e8caee4e20762ebb6d46b52bd22926e39e361de"
+              ],
+              "issued_at": "2026-12-12T12:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
+              "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c"
+            },
+            "signature": "1cKcvrTY2QRDeK2LccDp8xouSYytXMcmxs2gb9t4KJkMmeQgPvO9a9e+vivb2UT9Kk2v4z+/B6ANc5xq1IMLAA=="
+          }
+        ]
+      }
+    },
+    {
+      "name": "parent_revoked_cascades",
+      "description": "Revoking the delegating agent withdraws the sub-agent's delegated mandate.",
+      "expect": "unauthorized",
+      "receipt_hash": "sha256:0710d9a061498ef92f7c8140980e4c7f4af89bc78913038bb19d81e1dfa824a3",
+      "confirmed_tx_refs": [
+        "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
+      ],
+      "bundle": {
+        "bundle_version": "2.0-draft",
+        "objects": [
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "principal",
+            "object_id": "pr-buyer",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "kind": "organization",
+              "display_name": "Example buyer",
+              "verification_level": "kyb",
+              "attestations": [
+                {
+                  "issuer": "example-kyb-provider",
+                  "type": "kyb",
+                  "ref": "att-buyer"
+                }
+              ],
+              "affiliations": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "rv+dR2WSBhOm+toOrPdSiSfhw+rkulrgjwtV4KTVA4w=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3"
+            },
+            "signature": "q1RT6c7Ilaoh0mBLvC4eMMrX5lOSOyajnjBo5GsnRaOE/93Xar/gVv5y9h0n8U4wd8mJfwlsQ5WCe3F504dcCA=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "principal",
+            "object_id": "pr-provider",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "kind": "organization",
+              "display_name": "Example provider",
+              "verification_level": "kyb",
+              "attestations": [
+                {
+                  "issuer": "example-kyb-provider",
+                  "type": "kyb",
+                  "ref": "att-provider"
+                }
+              ],
+              "affiliations": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "+Ysww1G3cXYlgskFTx7DDDs2vsXladm8PfdaS2408/2+FydxqhkAs/TheCjWMYA63G7VIZMkLZFcv8o9gN62CQ=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "principal",
+            "object_id": "pr-verifier",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff",
+              "kind": "person",
+              "display_name": "Example verifier",
+              "verification_level": "kyc",
+              "attestations": [
+                {
+                  "issuer": "example-kyb-provider",
+                  "type": "kyc",
+                  "ref": "att-verifier"
+                }
+              ],
+              "affiliations": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "p1/ODReOxpKehQ3nih7N4j3Uu1KOwAFfn1fA4xv+aZQ=",
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff"
+            },
+            "signature": "QalfdEirBdTiQnJCsyaUwDFGXV6MR59BE0jT+wUFWqJlNFdGec+LBffmnmbJW/igb+ulidFVVugnGxS1HIgaCQ=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "principal",
+            "object_id": "pr-operator",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd",
+              "kind": "organization",
+              "display_name": "Example operator",
+              "verification_level": "kyb",
+              "attestations": [
+                {
+                  "issuer": "example-kyb-provider",
+                  "type": "kyb",
+                  "ref": "att-operator"
+                }
+              ],
+              "affiliations": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "hH4Ms8GesoT9zQI6IHF5OSHVeO1u7j6dRB6R4x2xk6c=",
+              "principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd"
+            },
+            "signature": "CPdgK3om13cEkscY21HdFROk5JyV3JSpcAf2hS48TY0/B1cOv5b8958Q9vQm8oscxF3uvO8IhqN2c72DePVqAQ=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "network",
+            "object_id": "net-alpha-1",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "network_id": "net:alpha",
+              "operator_principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd",
+              "gateway_keys": [
+                "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw="
+              ],
+              "settlement_assets": [
+                {
+                  "chain_id": "8453",
+                  "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                  "symbol": "USDC"
+                }
+              ],
+              "max_fee_bps": 100
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "hH4Ms8GesoT9zQI6IHF5OSHVeO1u7j6dRB6R4x2xk6c=",
+              "principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd"
+            },
+            "signature": "5v5Mpt+vx7mOr6xKcbk9khZAd9Od8Ztgw0NxqfwhnX8bUTpXhBs6lJJ+rFfVeC/tMJ9iZrC9LMSOM9SBDL1kAg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "binding",
+            "object_id": "bind-buyer-agent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+              "deployment_pubkey": "EicLmgdSWnJ5G0jtggwK4jxHd2nXCYs4YKDy928npw0=",
+              "binding_version": 1,
+              "status": "active",
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-12-01T00:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "rv+dR2WSBhOm+toOrPdSiSfhw+rkulrgjwtV4KTVA4w=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3"
+            },
+            "signature": "4tCGB89PVhPslMGUCUPfT9ZspCBMxaW+r+UvSM0smKa3LM0GMv+vb7INTcSg2PRGh8Fp16MgsiHkjpfoZDpEDA=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "mandate",
+            "object_id": "mandate-buyer-agent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "delegate_deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+              "binding_hash": "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+              "parent_mandate_hash": null,
+              "allowed_actions": [
+                "quote",
+                "sign_contract"
+              ],
+              "budget": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_per_action": "500000000",
+                "budget_total": "2000000000"
+              },
+              "counterparties": null,
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-06-01T00:00:00Z",
+              "max_depth": 0
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "rv+dR2WSBhOm+toOrPdSiSfhw+rkulrgjwtV4KTVA4w=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3"
+            },
+            "signature": "dmHEmz8BQIRL4nZAUptNgeLjd1DgZyYeBVRypfXW60K/ixF1SzSO21MkFi+ZbxugCHd2QVUNFKo3z3WHqHJHDw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "binding",
+            "object_id": "bind-provider-agent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "deployment_id": "amn:dep:d76b7cca2728736896c45e338430fa6f254a66ba",
+              "deployment_pubkey": "rplIZVktwXEwC8oPf+tVmkkaQIE4JV+TScqMng1GZzQ=",
+              "binding_version": 1,
+              "status": "active",
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-12-01T00:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "0hvXH72oVHp+KXnrNJoNEPuZP9lKjzDgCUDMjpb/oRXclevCog1NW08+xdTyUuBNz/2UiigmjM0X3EzE4oaHDg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "mandate",
+            "object_id": "mandate-provider-agent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "delegate_deployment_id": "amn:dep:d76b7cca2728736896c45e338430fa6f254a66ba",
+              "binding_hash": "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f",
+              "parent_mandate_hash": null,
+              "allowed_actions": [
+                "quote",
+                "sign_contract",
+                "deliver",
+                "delegate"
+              ],
+              "budget": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_per_action": "500000000",
+                "budget_total": "2000000000"
+              },
+              "counterparties": null,
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-06-01T00:00:00Z",
+              "max_depth": 1
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "bt26uGZKv6pmUH1ziVgYairV37ttDBPrhYsCkOwlNkkrHMpyAmU+YQcCcQr+xLd0rbycV6SbXRhy2bbxWRzzAw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "binding",
+            "object_id": "bind-provider-subagent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "deployment_id": "amn:dep:885acaf1ad648fb25a6cbddccf5b4a7c14e612b7",
+              "deployment_pubkey": "Ry0q5VHhJVFVNqkhAcILasEMuTNyQRSCrD+mubYROvs=",
+              "binding_version": 1,
+              "status": "active",
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-12-01T00:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "fiwnUHLlmlz6x9i9/2an9+2JhL6uLY/ZELTm6g3P8GDoroszqv7oNtLUVve87cbQeU5c2RYyH7uJxXNpITxHAg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "mandate",
+            "object_id": "mandate-provider-subagent",
+            "created_at": "2026-12-02T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "delegate_deployment_id": "amn:dep:885acaf1ad648fb25a6cbddccf5b4a7c14e612b7",
+              "binding_hash": "sha256:9f5bdba2ba94a27a59eff9969a2cf99573e1a1dc0342e2a39612c4a960da2dd8",
+              "parent_mandate_hash": "sha256:64a5c431af5398248bbaf3cd110cfd2da5d7a8247c3a5c3669d1329f1eedbbac",
+              "allowed_actions": [
+                "deliver"
+              ],
+              "budget": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_per_action": "500000000",
+                "budget_total": "2000000000"
+              },
+              "counterparties": null,
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-06-01T00:00:00Z",
+              "max_depth": 0
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "rplIZVktwXEwC8oPf+tVmkkaQIE4JV+TScqMng1GZzQ=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "deployment_id": "amn:dep:d76b7cca2728736896c45e338430fa6f254a66ba",
+              "mandate_hash": "sha256:64a5c431af5398248bbaf3cd110cfd2da5d7a8247c3a5c3669d1329f1eedbbac"
+            },
+            "signature": "j1CIbb78NBB/lvOglp3Zk3O4YbMoypeO1KwsmD6hPUD4Q6Rt/7PdWC+c2IDiWobZnXyCgc7OVxqQ3PPvIBcICw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "binding",
+            "object_id": "bind-provider-agent-v2",
+            "created_at": "2026-12-05T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "deployment_id": "amn:dep:d76b7cca2728736896c45e338430fa6f254a66ba",
+              "deployment_pubkey": "rplIZVktwXEwC8oPf+tVmkkaQIE4JV+TScqMng1GZzQ=",
+              "binding_version": 2,
+              "status": "revoked",
+              "valid_from": "2026-12-05T00:00:00Z",
+              "expires_at": "2027-12-01T00:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "29e78v4JZiC2rI1UnMeNlGYqWvCr/tDKJoI7/Xzd0rZcIxhsOEgrwZvtHoOmwQcMn8PuXmSyk/IJfe25wZSKAg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "contract",
+            "object_id": "ct-0001",
+            "created_at": "2026-12-03T00:00:00Z",
+            "payload": {
+              "contract_id": "ct-0001",
+              "buyer_principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "provider_principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "verifier_principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff",
+              "terms": {
+                "title": "Fix failing CI tests in example/repo",
+                "scope": "Make the test suite on branch main pass without disabling tests.",
+                "deliverables": [
+                  "pull request",
+                  "CI run link"
+                ],
+                "acceptance_criteria": "All CI jobs green on the merged commit; no test removed or skipped."
+              },
+              "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+              "payment": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_base_units": "250000000",
+                "fee_bps": 20,
+                "fee_recipient": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd"
+              },
+              "deadlines": {
+                "delivery_due_at": "2026-12-10T00:00:00Z",
+                "review_due_at": "2026-12-13T00:00:00Z"
+              },
+              "split": [
+                {
+                  "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+                  "share_bps": 10000
+                }
+              ],
+              "dispute_policy_id": "named-reviewer-v1"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "EicLmgdSWnJ5G0jtggwK4jxHd2nXCYs4YKDy928npw0=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+              "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff"
+            },
+            "signature": "HnDjAZQBt2iLVBX+YMVw3135zfYJLCy0aR5ieMOUpwyp9M8BREnT73GZdrQMB6NIJILjRHg53CGxbSAjxPdrAw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "contract_signature",
+            "object_id": "sig-buyer",
+            "created_at": "2026-12-03T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "role": "buyer",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+              "declared_relationships": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "EicLmgdSWnJ5G0jtggwK4jxHd2nXCYs4YKDy928npw0=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+              "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff"
+            },
+            "signature": "jfhxcBz5XbuKjDnslnS/RBta3wvOe7ahc1uDNhL2KoevCKRwRFGmZSMcGRztnTZVBqW+g8FBDGK8ZN2bNYqrBA=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "contract_signature",
+            "object_id": "sig-provider",
+            "created_at": "2026-12-03T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "role": "provider",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+              "declared_relationships": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "r5s00aKg7oTYOcolEeKQvdu7rRSvaPqSmrRFe4bSd6JkPg3XM4B4PNwIWQzSld+BSMtBwgnJJe+HqCkkBgGDBw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "contract_signature",
+            "object_id": "sig-verifier",
+            "created_at": "2026-12-03T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "role": "verifier",
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff",
+              "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+              "declared_relationships": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "p1/ODReOxpKehQ3nih7N4j3Uu1KOwAFfn1fA4xv+aZQ=",
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff"
+            },
+            "signature": "A+6858u2bSXV3RXO5R0UwmD87owT7M8tbh/UAX124H2VtYThz4HTJPDFmDe8Fg4bsWqRVGD9i3WYgoxfkuhkDQ=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "delivery",
+            "object_id": "dlv-0001",
+            "created_at": "2026-12-08T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "submitted_at": "2026-12-08T00:00:00Z",
+              "artifacts": [
+                {
+                  "name": "pull request",
+                  "hash_algorithm": "sha256",
+                  "digest": "4de80d71962b58a468c70570c9e11eabca31b9a470e19bdea5b0801181bfb9df",
+                  "size_bytes": 13,
+                  "media_type": "text/x-diff",
+                  "uri": "https://example.invalid/pr/1"
+                }
+              ]
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "Ry0q5VHhJVFVNqkhAcILasEMuTNyQRSCrD+mubYROvs=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "deployment_id": "amn:dep:885acaf1ad648fb25a6cbddccf5b4a7c14e612b7",
+              "mandate_hash": "sha256:ad11e0746bf4005b1d2ce509014709215a9667041cb63ee956a8903c4b0668a4"
+            },
+            "signature": "J9VORuU5lg1SfpJiJaWg0tZjmIHFRkEYa+IyTzCRSwY7j1S5xuCOe/yVyi4AX82GsW3d1oJyB3gR8k0apfmPBg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "verification",
+            "object_id": "ver-0001",
+            "created_at": "2026-12-09T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "delivery_hash": "sha256:b804499c31f915d56136643b3814bdd9a9b86228f926ef3c4f2af2cc63533a9e",
+              "verdict": "accepted",
+              "reasons": "CI green on merged commit",
+              "declared_relationships": [],
+              "checked_at": "2026-12-09T00:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "p1/ODReOxpKehQ3nih7N4j3Uu1KOwAFfn1fA4xv+aZQ=",
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff"
+            },
+            "signature": "SqlJ2phDH/6ZQYo/MGvaYLaoucdCb+gxWoT/6ny9jFIPmLLmPXkDfGj6uJulLcdHJHMmy26yDJ++E1PJrf5HBg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "receipt",
+            "object_id": "rcpt-0001",
+            "created_at": "2026-12-12T12:00:00Z",
+            "payload": {
+              "network_hash": "sha256:7ca61ca97736a82e79601ebb41b3800adf98a3244d814acb49ef094d43a7edce",
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "delivery_hash": "sha256:b804499c31f915d56136643b3814bdd9a9b86228f926ef3c4f2af2cc63533a9e",
+              "verification_hash": "sha256:73fce3ccb699849a6adbaf27321227666582aaee80595adc50ffa8505615b80a",
+              "buyer_principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "provider_principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "payment": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_base_units": "250000000",
+                "tx_ref": "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
+              },
+              "bindings_checked": [
+                "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+                "sha256:ef60fc1d873330ffd16b5ea18099c74bcc344d6a77544425904cee64082f7e6d",
+                "sha256:9f5bdba2ba94a27a59eff9969a2cf99573e1a1dc0342e2a39612c4a960da2dd8"
+              ],
+              "issued_at": "2026-12-12T12:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
+              "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c"
+            },
+            "signature": "o4BtTVHAN39MZlzpzrMcguaJh4BnhtXiFpnm6sq9NvjCVap3pSrzGAa2jqr5KhcNFQqHKkhcgifhTqN/mnNvAA=="
+          }
+        ]
+      }
+    },
+    {
+      "name": "status_not_checked",
+      "description": "The receipt does not name a checked binding for the sub-agent.",
+      "expect": "status_unchecked",
+      "receipt_hash": "sha256:3aa7f631b70cb88e57f9f2553f56d5c3d348ef559423ebca83b2f1647f9e286c",
+      "confirmed_tx_refs": [
+        "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
+      ],
+      "bundle": {
+        "bundle_version": "2.0-draft",
+        "objects": [
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "principal",
+            "object_id": "pr-buyer",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "kind": "organization",
+              "display_name": "Example buyer",
+              "verification_level": "kyb",
+              "attestations": [
+                {
+                  "issuer": "example-kyb-provider",
+                  "type": "kyb",
+                  "ref": "att-buyer"
+                }
+              ],
+              "affiliations": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "rv+dR2WSBhOm+toOrPdSiSfhw+rkulrgjwtV4KTVA4w=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3"
+            },
+            "signature": "q1RT6c7Ilaoh0mBLvC4eMMrX5lOSOyajnjBo5GsnRaOE/93Xar/gVv5y9h0n8U4wd8mJfwlsQ5WCe3F504dcCA=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "principal",
+            "object_id": "pr-provider",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "kind": "organization",
+              "display_name": "Example provider",
+              "verification_level": "kyb",
+              "attestations": [
+                {
+                  "issuer": "example-kyb-provider",
+                  "type": "kyb",
+                  "ref": "att-provider"
+                }
+              ],
+              "affiliations": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "+Ysww1G3cXYlgskFTx7DDDs2vsXladm8PfdaS2408/2+FydxqhkAs/TheCjWMYA63G7VIZMkLZFcv8o9gN62CQ=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "principal",
+            "object_id": "pr-verifier",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff",
+              "kind": "person",
+              "display_name": "Example verifier",
+              "verification_level": "kyc",
+              "attestations": [
+                {
+                  "issuer": "example-kyb-provider",
+                  "type": "kyc",
+                  "ref": "att-verifier"
+                }
+              ],
+              "affiliations": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "p1/ODReOxpKehQ3nih7N4j3Uu1KOwAFfn1fA4xv+aZQ=",
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff"
+            },
+            "signature": "QalfdEirBdTiQnJCsyaUwDFGXV6MR59BE0jT+wUFWqJlNFdGec+LBffmnmbJW/igb+ulidFVVugnGxS1HIgaCQ=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "principal",
+            "object_id": "pr-operator",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd",
+              "kind": "organization",
+              "display_name": "Example operator",
+              "verification_level": "kyb",
+              "attestations": [
+                {
+                  "issuer": "example-kyb-provider",
+                  "type": "kyb",
+                  "ref": "att-operator"
+                }
+              ],
+              "affiliations": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "hH4Ms8GesoT9zQI6IHF5OSHVeO1u7j6dRB6R4x2xk6c=",
+              "principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd"
+            },
+            "signature": "CPdgK3om13cEkscY21HdFROk5JyV3JSpcAf2hS48TY0/B1cOv5b8958Q9vQm8oscxF3uvO8IhqN2c72DePVqAQ=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "network",
+            "object_id": "net-alpha-1",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "network_id": "net:alpha",
+              "operator_principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd",
+              "gateway_keys": [
+                "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw="
+              ],
+              "settlement_assets": [
+                {
+                  "chain_id": "8453",
+                  "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                  "symbol": "USDC"
+                }
+              ],
+              "max_fee_bps": 100
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "hH4Ms8GesoT9zQI6IHF5OSHVeO1u7j6dRB6R4x2xk6c=",
+              "principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd"
+            },
+            "signature": "5v5Mpt+vx7mOr6xKcbk9khZAd9Od8Ztgw0NxqfwhnX8bUTpXhBs6lJJ+rFfVeC/tMJ9iZrC9LMSOM9SBDL1kAg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "binding",
+            "object_id": "bind-buyer-agent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+              "deployment_pubkey": "EicLmgdSWnJ5G0jtggwK4jxHd2nXCYs4YKDy928npw0=",
+              "binding_version": 1,
+              "status": "active",
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-12-01T00:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "rv+dR2WSBhOm+toOrPdSiSfhw+rkulrgjwtV4KTVA4w=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3"
+            },
+            "signature": "4tCGB89PVhPslMGUCUPfT9ZspCBMxaW+r+UvSM0smKa3LM0GMv+vb7INTcSg2PRGh8Fp16MgsiHkjpfoZDpEDA=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "mandate",
+            "object_id": "mandate-buyer-agent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "delegate_deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+              "binding_hash": "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+              "parent_mandate_hash": null,
+              "allowed_actions": [
+                "quote",
+                "sign_contract"
+              ],
+              "budget": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_per_action": "500000000",
+                "budget_total": "2000000000"
+              },
+              "counterparties": null,
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-06-01T00:00:00Z",
+              "max_depth": 0
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "rv+dR2WSBhOm+toOrPdSiSfhw+rkulrgjwtV4KTVA4w=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3"
+            },
+            "signature": "dmHEmz8BQIRL4nZAUptNgeLjd1DgZyYeBVRypfXW60K/ixF1SzSO21MkFi+ZbxugCHd2QVUNFKo3z3WHqHJHDw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "binding",
+            "object_id": "bind-provider-agent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "deployment_id": "amn:dep:d76b7cca2728736896c45e338430fa6f254a66ba",
+              "deployment_pubkey": "rplIZVktwXEwC8oPf+tVmkkaQIE4JV+TScqMng1GZzQ=",
+              "binding_version": 1,
+              "status": "active",
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-12-01T00:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "0hvXH72oVHp+KXnrNJoNEPuZP9lKjzDgCUDMjpb/oRXclevCog1NW08+xdTyUuBNz/2UiigmjM0X3EzE4oaHDg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "mandate",
+            "object_id": "mandate-provider-agent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "delegate_deployment_id": "amn:dep:d76b7cca2728736896c45e338430fa6f254a66ba",
+              "binding_hash": "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f",
+              "parent_mandate_hash": null,
+              "allowed_actions": [
+                "quote",
+                "sign_contract",
+                "deliver",
+                "delegate"
+              ],
+              "budget": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_per_action": "500000000",
+                "budget_total": "2000000000"
+              },
+              "counterparties": null,
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-06-01T00:00:00Z",
+              "max_depth": 1
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "bt26uGZKv6pmUH1ziVgYairV37ttDBPrhYsCkOwlNkkrHMpyAmU+YQcCcQr+xLd0rbycV6SbXRhy2bbxWRzzAw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "binding",
+            "object_id": "bind-provider-subagent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "deployment_id": "amn:dep:885acaf1ad648fb25a6cbddccf5b4a7c14e612b7",
+              "deployment_pubkey": "Ry0q5VHhJVFVNqkhAcILasEMuTNyQRSCrD+mubYROvs=",
+              "binding_version": 1,
+              "status": "active",
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-12-01T00:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "fiwnUHLlmlz6x9i9/2an9+2JhL6uLY/ZELTm6g3P8GDoroszqv7oNtLUVve87cbQeU5c2RYyH7uJxXNpITxHAg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "mandate",
+            "object_id": "mandate-provider-subagent",
+            "created_at": "2026-12-02T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "delegate_deployment_id": "amn:dep:885acaf1ad648fb25a6cbddccf5b4a7c14e612b7",
+              "binding_hash": "sha256:9f5bdba2ba94a27a59eff9969a2cf99573e1a1dc0342e2a39612c4a960da2dd8",
+              "parent_mandate_hash": "sha256:64a5c431af5398248bbaf3cd110cfd2da5d7a8247c3a5c3669d1329f1eedbbac",
+              "allowed_actions": [
+                "deliver"
+              ],
+              "budget": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_per_action": "500000000",
+                "budget_total": "2000000000"
+              },
+              "counterparties": null,
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-06-01T00:00:00Z",
+              "max_depth": 0
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "rplIZVktwXEwC8oPf+tVmkkaQIE4JV+TScqMng1GZzQ=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "deployment_id": "amn:dep:d76b7cca2728736896c45e338430fa6f254a66ba",
+              "mandate_hash": "sha256:64a5c431af5398248bbaf3cd110cfd2da5d7a8247c3a5c3669d1329f1eedbbac"
+            },
+            "signature": "j1CIbb78NBB/lvOglp3Zk3O4YbMoypeO1KwsmD6hPUD4Q6Rt/7PdWC+c2IDiWobZnXyCgc7OVxqQ3PPvIBcICw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "contract",
+            "object_id": "ct-0001",
+            "created_at": "2026-12-03T00:00:00Z",
+            "payload": {
+              "contract_id": "ct-0001",
+              "buyer_principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "provider_principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "verifier_principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff",
+              "terms": {
+                "title": "Fix failing CI tests in example/repo",
+                "scope": "Make the test suite on branch main pass without disabling tests.",
+                "deliverables": [
+                  "pull request",
+                  "CI run link"
+                ],
+                "acceptance_criteria": "All CI jobs green on the merged commit; no test removed or skipped."
+              },
+              "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+              "payment": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_base_units": "250000000",
+                "fee_bps": 20,
+                "fee_recipient": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd"
+              },
+              "deadlines": {
+                "delivery_due_at": "2026-12-10T00:00:00Z",
+                "review_due_at": "2026-12-13T00:00:00Z"
+              },
+              "split": [
+                {
+                  "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+                  "share_bps": 10000
+                }
+              ],
+              "dispute_policy_id": "named-reviewer-v1"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "EicLmgdSWnJ5G0jtggwK4jxHd2nXCYs4YKDy928npw0=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+              "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff"
+            },
+            "signature": "HnDjAZQBt2iLVBX+YMVw3135zfYJLCy0aR5ieMOUpwyp9M8BREnT73GZdrQMB6NIJILjRHg53CGxbSAjxPdrAw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "contract_signature",
+            "object_id": "sig-buyer",
+            "created_at": "2026-12-03T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "role": "buyer",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+              "declared_relationships": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "EicLmgdSWnJ5G0jtggwK4jxHd2nXCYs4YKDy928npw0=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+              "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff"
+            },
+            "signature": "jfhxcBz5XbuKjDnslnS/RBta3wvOe7ahc1uDNhL2KoevCKRwRFGmZSMcGRztnTZVBqW+g8FBDGK8ZN2bNYqrBA=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "contract_signature",
+            "object_id": "sig-provider",
+            "created_at": "2026-12-03T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "role": "provider",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+              "declared_relationships": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "r5s00aKg7oTYOcolEeKQvdu7rRSvaPqSmrRFe4bSd6JkPg3XM4B4PNwIWQzSld+BSMtBwgnJJe+HqCkkBgGDBw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "contract_signature",
+            "object_id": "sig-verifier",
+            "created_at": "2026-12-03T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "role": "verifier",
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff",
+              "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+              "declared_relationships": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "p1/ODReOxpKehQ3nih7N4j3Uu1KOwAFfn1fA4xv+aZQ=",
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff"
+            },
+            "signature": "A+6858u2bSXV3RXO5R0UwmD87owT7M8tbh/UAX124H2VtYThz4HTJPDFmDe8Fg4bsWqRVGD9i3WYgoxfkuhkDQ=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "delivery",
+            "object_id": "dlv-0001",
+            "created_at": "2026-12-08T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "submitted_at": "2026-12-08T00:00:00Z",
+              "artifacts": [
+                {
+                  "name": "pull request",
+                  "hash_algorithm": "sha256",
+                  "digest": "4de80d71962b58a468c70570c9e11eabca31b9a470e19bdea5b0801181bfb9df",
+                  "size_bytes": 13,
+                  "media_type": "text/x-diff",
+                  "uri": "https://example.invalid/pr/1"
+                }
+              ]
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "Ry0q5VHhJVFVNqkhAcILasEMuTNyQRSCrD+mubYROvs=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "deployment_id": "amn:dep:885acaf1ad648fb25a6cbddccf5b4a7c14e612b7",
+              "mandate_hash": "sha256:ad11e0746bf4005b1d2ce509014709215a9667041cb63ee956a8903c4b0668a4"
+            },
+            "signature": "J9VORuU5lg1SfpJiJaWg0tZjmIHFRkEYa+IyTzCRSwY7j1S5xuCOe/yVyi4AX82GsW3d1oJyB3gR8k0apfmPBg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "verification",
+            "object_id": "ver-0001",
+            "created_at": "2026-12-09T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "delivery_hash": "sha256:b804499c31f915d56136643b3814bdd9a9b86228f926ef3c4f2af2cc63533a9e",
+              "verdict": "accepted",
+              "reasons": "CI green on merged commit",
+              "declared_relationships": [],
+              "checked_at": "2026-12-09T00:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "p1/ODReOxpKehQ3nih7N4j3Uu1KOwAFfn1fA4xv+aZQ=",
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff"
+            },
+            "signature": "SqlJ2phDH/6ZQYo/MGvaYLaoucdCb+gxWoT/6ny9jFIPmLLmPXkDfGj6uJulLcdHJHMmy26yDJ++E1PJrf5HBg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "receipt",
+            "object_id": "rcpt-0001",
+            "created_at": "2026-12-12T12:00:00Z",
+            "payload": {
+              "network_hash": "sha256:7ca61ca97736a82e79601ebb41b3800adf98a3244d814acb49ef094d43a7edce",
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "delivery_hash": "sha256:b804499c31f915d56136643b3814bdd9a9b86228f926ef3c4f2af2cc63533a9e",
+              "verification_hash": "sha256:73fce3ccb699849a6adbaf27321227666582aaee80595adc50ffa8505615b80a",
+              "buyer_principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "provider_principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "payment": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_base_units": "250000000",
+                "tx_ref": "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
+              },
+              "bindings_checked": [
+                "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+                "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f"
+              ],
+              "issued_at": "2026-12-12T12:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
+              "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c"
+            },
+            "signature": "bXYeZfkL6dAvK9y0aAdDJEfGb9EBqAJANOrqihdsuuCW+2qmXiJFVuh9ghx5F8OzcFW9pbgcBmUDGTRiDMgdCw=="
+          }
+        ]
+      }
+    },
+    {
+      "name": "status_checked_stale",
+      "description": "The receipt names an older binding than the newest one in the bundle.",
+      "expect": "status_unchecked",
+      "receipt_hash": "sha256:857954b1b31db520daeaea45408550c5dee7445b87e08dfe692cb9bac2661118",
+      "confirmed_tx_refs": [
+        "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
+      ],
+      "bundle": {
+        "bundle_version": "2.0-draft",
+        "objects": [
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "principal",
+            "object_id": "pr-buyer",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "kind": "organization",
+              "display_name": "Example buyer",
+              "verification_level": "kyb",
+              "attestations": [
+                {
+                  "issuer": "example-kyb-provider",
+                  "type": "kyb",
+                  "ref": "att-buyer"
+                }
+              ],
+              "affiliations": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "rv+dR2WSBhOm+toOrPdSiSfhw+rkulrgjwtV4KTVA4w=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3"
+            },
+            "signature": "q1RT6c7Ilaoh0mBLvC4eMMrX5lOSOyajnjBo5GsnRaOE/93Xar/gVv5y9h0n8U4wd8mJfwlsQ5WCe3F504dcCA=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "principal",
+            "object_id": "pr-provider",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "kind": "organization",
+              "display_name": "Example provider",
+              "verification_level": "kyb",
+              "attestations": [
+                {
+                  "issuer": "example-kyb-provider",
+                  "type": "kyb",
+                  "ref": "att-provider"
+                }
+              ],
+              "affiliations": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "+Ysww1G3cXYlgskFTx7DDDs2vsXladm8PfdaS2408/2+FydxqhkAs/TheCjWMYA63G7VIZMkLZFcv8o9gN62CQ=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "principal",
+            "object_id": "pr-verifier",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff",
+              "kind": "person",
+              "display_name": "Example verifier",
+              "verification_level": "kyc",
+              "attestations": [
+                {
+                  "issuer": "example-kyb-provider",
+                  "type": "kyc",
+                  "ref": "att-verifier"
+                }
+              ],
+              "affiliations": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "p1/ODReOxpKehQ3nih7N4j3Uu1KOwAFfn1fA4xv+aZQ=",
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff"
+            },
+            "signature": "QalfdEirBdTiQnJCsyaUwDFGXV6MR59BE0jT+wUFWqJlNFdGec+LBffmnmbJW/igb+ulidFVVugnGxS1HIgaCQ=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "principal",
+            "object_id": "pr-operator",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd",
+              "kind": "organization",
+              "display_name": "Example operator",
+              "verification_level": "kyb",
+              "attestations": [
+                {
+                  "issuer": "example-kyb-provider",
+                  "type": "kyb",
+                  "ref": "att-operator"
+                }
+              ],
+              "affiliations": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "hH4Ms8GesoT9zQI6IHF5OSHVeO1u7j6dRB6R4x2xk6c=",
+              "principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd"
+            },
+            "signature": "CPdgK3om13cEkscY21HdFROk5JyV3JSpcAf2hS48TY0/B1cOv5b8958Q9vQm8oscxF3uvO8IhqN2c72DePVqAQ=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "network",
+            "object_id": "net-alpha-1",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "network_id": "net:alpha",
+              "operator_principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd",
+              "gateway_keys": [
+                "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw="
+              ],
+              "settlement_assets": [
+                {
+                  "chain_id": "8453",
+                  "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                  "symbol": "USDC"
+                }
+              ],
+              "max_fee_bps": 100
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "hH4Ms8GesoT9zQI6IHF5OSHVeO1u7j6dRB6R4x2xk6c=",
+              "principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd"
+            },
+            "signature": "5v5Mpt+vx7mOr6xKcbk9khZAd9Od8Ztgw0NxqfwhnX8bUTpXhBs6lJJ+rFfVeC/tMJ9iZrC9LMSOM9SBDL1kAg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "binding",
+            "object_id": "bind-buyer-agent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+              "deployment_pubkey": "EicLmgdSWnJ5G0jtggwK4jxHd2nXCYs4YKDy928npw0=",
+              "binding_version": 1,
+              "status": "active",
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-12-01T00:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "rv+dR2WSBhOm+toOrPdSiSfhw+rkulrgjwtV4KTVA4w=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3"
+            },
+            "signature": "4tCGB89PVhPslMGUCUPfT9ZspCBMxaW+r+UvSM0smKa3LM0GMv+vb7INTcSg2PRGh8Fp16MgsiHkjpfoZDpEDA=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "mandate",
+            "object_id": "mandate-buyer-agent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "delegate_deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+              "binding_hash": "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+              "parent_mandate_hash": null,
+              "allowed_actions": [
+                "quote",
+                "sign_contract"
+              ],
+              "budget": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_per_action": "500000000",
+                "budget_total": "2000000000"
+              },
+              "counterparties": null,
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-06-01T00:00:00Z",
+              "max_depth": 0
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "rv+dR2WSBhOm+toOrPdSiSfhw+rkulrgjwtV4KTVA4w=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3"
+            },
+            "signature": "dmHEmz8BQIRL4nZAUptNgeLjd1DgZyYeBVRypfXW60K/ixF1SzSO21MkFi+ZbxugCHd2QVUNFKo3z3WHqHJHDw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "binding",
+            "object_id": "bind-provider-agent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "deployment_id": "amn:dep:d76b7cca2728736896c45e338430fa6f254a66ba",
+              "deployment_pubkey": "rplIZVktwXEwC8oPf+tVmkkaQIE4JV+TScqMng1GZzQ=",
+              "binding_version": 1,
+              "status": "active",
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-12-01T00:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "0hvXH72oVHp+KXnrNJoNEPuZP9lKjzDgCUDMjpb/oRXclevCog1NW08+xdTyUuBNz/2UiigmjM0X3EzE4oaHDg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "mandate",
+            "object_id": "mandate-provider-agent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "delegate_deployment_id": "amn:dep:d76b7cca2728736896c45e338430fa6f254a66ba",
+              "binding_hash": "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f",
+              "parent_mandate_hash": null,
+              "allowed_actions": [
+                "quote",
+                "sign_contract",
+                "deliver",
+                "delegate"
+              ],
+              "budget": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_per_action": "500000000",
+                "budget_total": "2000000000"
+              },
+              "counterparties": null,
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-06-01T00:00:00Z",
+              "max_depth": 1
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "bt26uGZKv6pmUH1ziVgYairV37ttDBPrhYsCkOwlNkkrHMpyAmU+YQcCcQr+xLd0rbycV6SbXRhy2bbxWRzzAw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "binding",
+            "object_id": "bind-provider-subagent",
+            "created_at": "2026-12-01T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "deployment_id": "amn:dep:885acaf1ad648fb25a6cbddccf5b4a7c14e612b7",
+              "deployment_pubkey": "Ry0q5VHhJVFVNqkhAcILasEMuTNyQRSCrD+mubYROvs=",
+              "binding_version": 1,
+              "status": "active",
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-12-01T00:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "fiwnUHLlmlz6x9i9/2an9+2JhL6uLY/ZELTm6g3P8GDoroszqv7oNtLUVve87cbQeU5c2RYyH7uJxXNpITxHAg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "mandate",
+            "object_id": "mandate-provider-subagent",
+            "created_at": "2026-12-02T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "delegate_deployment_id": "amn:dep:885acaf1ad648fb25a6cbddccf5b4a7c14e612b7",
+              "binding_hash": "sha256:9f5bdba2ba94a27a59eff9969a2cf99573e1a1dc0342e2a39612c4a960da2dd8",
+              "parent_mandate_hash": "sha256:64a5c431af5398248bbaf3cd110cfd2da5d7a8247c3a5c3669d1329f1eedbbac",
+              "allowed_actions": [
+                "deliver"
+              ],
+              "budget": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_per_action": "500000000",
+                "budget_total": "2000000000"
+              },
+              "counterparties": null,
+              "valid_from": "2026-12-01T00:00:00Z",
+              "expires_at": "2027-06-01T00:00:00Z",
+              "max_depth": 0
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "rplIZVktwXEwC8oPf+tVmkkaQIE4JV+TScqMng1GZzQ=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "deployment_id": "amn:dep:d76b7cca2728736896c45e338430fa6f254a66ba",
+              "mandate_hash": "sha256:64a5c431af5398248bbaf3cd110cfd2da5d7a8247c3a5c3669d1329f1eedbbac"
+            },
+            "signature": "j1CIbb78NBB/lvOglp3Zk3O4YbMoypeO1KwsmD6hPUD4Q6Rt/7PdWC+c2IDiWobZnXyCgc7OVxqQ3PPvIBcICw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "binding",
+            "object_id": "bind-provider-subagent-v2",
+            "created_at": "2026-12-09T00:00:00Z",
+            "payload": {
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "deployment_id": "amn:dep:885acaf1ad648fb25a6cbddccf5b4a7c14e612b7",
+              "deployment_pubkey": "Ry0q5VHhJVFVNqkhAcILasEMuTNyQRSCrD+mubYROvs=",
+              "binding_version": 2,
+              "status": "revoked",
+              "valid_from": "2026-12-09T00:00:00Z",
+              "expires_at": "2027-12-01T00:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "AqhXULE2prqXGcxcumA4WtvdKXW4zr84lDLkgicmQaVf/MZ1HDCw7eRO4bqIot2hkRpllgkCeM1hAbLSnkzQCQ=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "contract",
+            "object_id": "ct-0001",
+            "created_at": "2026-12-03T00:00:00Z",
+            "payload": {
+              "contract_id": "ct-0001",
+              "buyer_principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "provider_principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "verifier_principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff",
+              "terms": {
+                "title": "Fix failing CI tests in example/repo",
+                "scope": "Make the test suite on branch main pass without disabling tests.",
+                "deliverables": [
+                  "pull request",
+                  "CI run link"
+                ],
+                "acceptance_criteria": "All CI jobs green on the merged commit; no test removed or skipped."
+              },
+              "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+              "payment": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_base_units": "250000000",
+                "fee_bps": 20,
+                "fee_recipient": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd"
+              },
+              "deadlines": {
+                "delivery_due_at": "2026-12-10T00:00:00Z",
+                "review_due_at": "2026-12-13T00:00:00Z"
+              },
+              "split": [
+                {
+                  "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+                  "share_bps": 10000
+                }
+              ],
+              "dispute_policy_id": "named-reviewer-v1"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "EicLmgdSWnJ5G0jtggwK4jxHd2nXCYs4YKDy928npw0=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+              "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff"
+            },
+            "signature": "HnDjAZQBt2iLVBX+YMVw3135zfYJLCy0aR5ieMOUpwyp9M8BREnT73GZdrQMB6NIJILjRHg53CGxbSAjxPdrAw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "contract_signature",
+            "object_id": "sig-buyer",
+            "created_at": "2026-12-03T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "role": "buyer",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+              "declared_relationships": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "EicLmgdSWnJ5G0jtggwK4jxHd2nXCYs4YKDy928npw0=",
+              "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+              "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff"
+            },
+            "signature": "jfhxcBz5XbuKjDnslnS/RBta3wvOe7ahc1uDNhL2KoevCKRwRFGmZSMcGRztnTZVBqW+g8FBDGK8ZN2bNYqrBA=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "contract_signature",
+            "object_id": "sig-provider",
+            "created_at": "2026-12-03T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "role": "provider",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+              "declared_relationships": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "4Gx05F9df0mZw2Vayi2Ibk7YysB26mLfEZ73d/+UZt8=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd"
+            },
+            "signature": "r5s00aKg7oTYOcolEeKQvdu7rRSvaPqSmrRFe4bSd6JkPg3XM4B4PNwIWQzSld+BSMtBwgnJJe+HqCkkBgGDBw=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "contract_signature",
+            "object_id": "sig-verifier",
+            "created_at": "2026-12-03T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "role": "verifier",
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff",
+              "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+              "declared_relationships": []
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "p1/ODReOxpKehQ3nih7N4j3Uu1KOwAFfn1fA4xv+aZQ=",
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff"
+            },
+            "signature": "A+6858u2bSXV3RXO5R0UwmD87owT7M8tbh/UAX124H2VtYThz4HTJPDFmDe8Fg4bsWqRVGD9i3WYgoxfkuhkDQ=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "delivery",
+            "object_id": "dlv-0001",
+            "created_at": "2026-12-08T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "submitted_at": "2026-12-08T00:00:00Z",
+              "artifacts": [
+                {
+                  "name": "pull request",
+                  "hash_algorithm": "sha256",
+                  "digest": "4de80d71962b58a468c70570c9e11eabca31b9a470e19bdea5b0801181bfb9df",
+                  "size_bytes": 13,
+                  "media_type": "text/x-diff",
+                  "uri": "https://example.invalid/pr/1"
+                }
+              ]
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "Ry0q5VHhJVFVNqkhAcILasEMuTNyQRSCrD+mubYROvs=",
+              "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "deployment_id": "amn:dep:885acaf1ad648fb25a6cbddccf5b4a7c14e612b7",
+              "mandate_hash": "sha256:ad11e0746bf4005b1d2ce509014709215a9667041cb63ee956a8903c4b0668a4"
+            },
+            "signature": "J9VORuU5lg1SfpJiJaWg0tZjmIHFRkEYa+IyTzCRSwY7j1S5xuCOe/yVyi4AX82GsW3d1oJyB3gR8k0apfmPBg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "verification",
+            "object_id": "ver-0001",
+            "created_at": "2026-12-09T00:00:00Z",
+            "payload": {
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "delivery_hash": "sha256:b804499c31f915d56136643b3814bdd9a9b86228f926ef3c4f2af2cc63533a9e",
+              "verdict": "accepted",
+              "reasons": "CI green on merged commit",
+              "declared_relationships": [],
+              "checked_at": "2026-12-09T00:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "p1/ODReOxpKehQ3nih7N4j3Uu1KOwAFfn1fA4xv+aZQ=",
+              "principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff"
+            },
+            "signature": "SqlJ2phDH/6ZQYo/MGvaYLaoucdCb+gxWoT/6ny9jFIPmLLmPXkDfGj6uJulLcdHJHMmy26yDJ++E1PJrf5HBg=="
+          },
+          {
+            "protocol": "agentmesh-net",
+            "protocol_version": "2.0-draft",
+            "network_id": "net:alpha",
+            "object_type": "receipt",
+            "object_id": "rcpt-0001",
+            "created_at": "2026-12-12T12:00:00Z",
+            "payload": {
+              "network_hash": "sha256:7ca61ca97736a82e79601ebb41b3800adf98a3244d814acb49ef094d43a7edce",
+              "contract_hash": "sha256:eafdf824ea6974d416b73070cbe53ab1747198b9cac98b36b89311916ddd0285",
+              "delivery_hash": "sha256:b804499c31f915d56136643b3814bdd9a9b86228f926ef3c4f2af2cc63533a9e",
+              "verification_hash": "sha256:73fce3ccb699849a6adbaf27321227666582aaee80595adc50ffa8505615b80a",
+              "buyer_principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+              "provider_principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+              "payment": {
+                "chain_id": "8453",
+                "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                "amount_base_units": "250000000",
+                "tx_ref": "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
+              },
+              "bindings_checked": [
+                "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+                "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f",
+                "sha256:9f5bdba2ba94a27a59eff9969a2cf99573e1a1dc0342e2a39612c4a960da2dd8"
+              ],
+              "issued_at": "2026-12-12T12:00:00Z"
+            },
+            "signer": {
+              "algo": "ed25519",
+              "pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
+              "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c"
+            },
+            "signature": "OWlBU83eVLgpcA8Z0v8uAX1+jPR9d/SmEOvhV+C7ZHreUdN76S3MOS2Ub76/MdmvzpTQ6hn6E7ggkhC+bF3HCg=="
           }
         ]
       }
@@ -5905,7 +9254,7 @@
       "name": "late_delivery",
       "description": "Delivery submitted after delivery_due_at.",
       "expect": "late_delivery",
-      "receipt_hash": "sha256:a1b099e1a959c418284685457963e51e4e810d7339037802cc5d27974b1290ea",
+      "receipt_hash": "sha256:241acf40575b00fac6b905bf802ee393231d2e7cd58854d622c5ec519e619e5c",
       "confirmed_tx_refs": [
         "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
       ],
@@ -6414,6 +9763,11 @@
                 "amount_base_units": "250000000",
                 "tx_ref": "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
               },
+              "bindings_checked": [
+                "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+                "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f",
+                "sha256:9f5bdba2ba94a27a59eff9969a2cf99573e1a1dc0342e2a39612c4a960da2dd8"
+              ],
               "issued_at": "2026-12-12T12:00:00Z"
             },
             "signer": {
@@ -6421,7 +9775,7 @@
               "pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
               "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c"
             },
-            "signature": "2hV8lw2UTmd0fg4wbBKrcEY3/Ob35EwE4NRoXf6TF3RjxNhfbMnxtIj/lhG3h2uNa6ufmBMI7c5yJpRGfvjaDw=="
+            "signature": "Ne6LXtU7P8abzTiNWd1Kb9Vol8kMpW5lAEVygXEghQci1oVyzeful8a5UpWAczHWcmNLBckFJKSVN7mgBOK7Bw=="
           }
         ]
       }
@@ -6430,7 +9784,7 @@
       "name": "verification_by_wrong_party",
       "description": "Verification signed by the buyer, who is not the designated verifier.",
       "expect": "unauthorized",
-      "receipt_hash": "sha256:70ded7b663301d7a3edbef6705ecd92d69540b0bf418cf0186f469365163fedc",
+      "receipt_hash": "sha256:2f9eeb737c0949cc387fabdb439d923c17a2d01ce77fe5e029f495cb042a05e0",
       "confirmed_tx_refs": [
         "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
       ],
@@ -6939,6 +10293,11 @@
                 "amount_base_units": "250000000",
                 "tx_ref": "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
               },
+              "bindings_checked": [
+                "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+                "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f",
+                "sha256:9f5bdba2ba94a27a59eff9969a2cf99573e1a1dc0342e2a39612c4a960da2dd8"
+              ],
               "issued_at": "2026-12-12T12:00:00Z"
             },
             "signer": {
@@ -6946,7 +10305,7 @@
               "pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
               "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c"
             },
-            "signature": "GFJWlcy9e5MTtQIEY0dm0pweX7HUyj8X7fSdd5WJP7yIia73zzVIHP21MXyzhS4eCmfkxkO3hisypgmuEtzeAg=="
+            "signature": "QL7z38kCvXVdjgJW2qOoTOjHfa58X1BIzgMO2FBrtGlTVp5T+ZFTjDXpkAdrwcSXXca/evkvNhqEGtF330g0CA=="
           }
         ]
       }
@@ -6955,7 +10314,7 @@
       "name": "verdict_rejected",
       "description": "The verifier rejected the delivery.",
       "expect": "not_accepted",
-      "receipt_hash": "sha256:7a2bd007df14af6aad80b7f1f0337171a0eb758248aa0d00dc8a3ceb4bb6c650",
+      "receipt_hash": "sha256:35289f05dce4158f1fb61343bb9f93e098289811451fb859a06f2c2584c00b55",
       "confirmed_tx_refs": [
         "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
       ],
@@ -7464,6 +10823,11 @@
                 "amount_base_units": "250000000",
                 "tx_ref": "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
               },
+              "bindings_checked": [
+                "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+                "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f",
+                "sha256:9f5bdba2ba94a27a59eff9969a2cf99573e1a1dc0342e2a39612c4a960da2dd8"
+              ],
               "issued_at": "2026-12-12T12:00:00Z"
             },
             "signer": {
@@ -7471,7 +10835,7 @@
               "pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
               "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c"
             },
-            "signature": "r6ZtTQDYYRRGfGuIAz8iQYjk0PPLNGMXtIJWWYjxdW7MiIl3obttPY3bjt2bKOgCx2xT4nVVANM7/Yk9fnr1Dw=="
+            "signature": "C0j4ARpxcELM8NaPIv9LOK1rwOqbbdKN+UJOBFRTt5WMb00M3w+jVppIE6B/94Ov0dvsnpsWIeSyh1Djly/ZDg=="
           }
         ]
       }
@@ -7480,7 +10844,7 @@
       "name": "paid_less_than_contract",
       "description": "Receipt payment amount differs from the contract.",
       "expect": "payment_mismatch",
-      "receipt_hash": "sha256:ae38bda61535fe5ea22df68a147ac636cc129fef84503e8c9a140a577621ad42",
+      "receipt_hash": "sha256:c03f488238845306867ab9ad742069582e79de0d0c346abfded8e3f6c3eafcf9",
       "confirmed_tx_refs": [
         "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
       ],
@@ -7989,6 +11353,11 @@
                 "amount_base_units": "240000000",
                 "tx_ref": "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
               },
+              "bindings_checked": [
+                "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+                "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f",
+                "sha256:9f5bdba2ba94a27a59eff9969a2cf99573e1a1dc0342e2a39612c4a960da2dd8"
+              ],
               "issued_at": "2026-12-12T12:00:00Z"
             },
             "signer": {
@@ -7996,7 +11365,7 @@
               "pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
               "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c"
             },
-            "signature": "mzGMEtOjnsmqPBJOm23b4KJ2crw0fgntsV6J9dUP+KWbDX1KAyCKdMeyQWJccwZimKUJ9D7tUl25mMTGMcbiAw=="
+            "signature": "GWuJ41OYcfViRtoWAu3fBKnJl2WEfQKTzYjreKN/mnkABD23hNUfz94Fbi++beKYrjixMgW233fpoUtMqiyOAQ=="
           }
         ]
       }
@@ -8005,7 +11374,7 @@
       "name": "payment_unconfirmed",
       "description": "The payment checker does not confirm tx_ref.",
       "expect": "payment_mismatch",
-      "receipt_hash": "sha256:6aaaaec9d41215ca1996a2eee9c9b8d286f18700480bb2b406ccc4c7af9272de",
+      "receipt_hash": "sha256:857954b1b31db520daeaea45408550c5dee7445b87e08dfe692cb9bac2661118",
       "confirmed_tx_refs": [],
       "bundle": {
         "bundle_version": "2.0-draft",
@@ -8512,6 +11881,11 @@
                 "amount_base_units": "250000000",
                 "tx_ref": "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
               },
+              "bindings_checked": [
+                "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+                "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f",
+                "sha256:9f5bdba2ba94a27a59eff9969a2cf99573e1a1dc0342e2a39612c4a960da2dd8"
+              ],
               "issued_at": "2026-12-12T12:00:00Z"
             },
             "signer": {
@@ -8519,7 +11893,7 @@
               "pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
               "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c"
             },
-            "signature": "yPht5TrCy0Ci27gRGv0WYMnCt5vwoFj15lP2UsR0dELf+Aj2qGgiY1aqP8Sr1iVE/EH5Hw886O1+Sw+ZEZs0CQ=="
+            "signature": "OWlBU83eVLgpcA8Z0v8uAX1+jPR9d/SmEOvhV+C7ZHreUdN76S3MOS2Ub76/MdmvzpTQ6hn6E7ggkhC+bF3HCg=="
           }
         ]
       }
@@ -8528,7 +11902,7 @@
       "name": "affiliated_parties",
       "description": "Provider lists the buyer among its affiliations.",
       "expect": "not_independent",
-      "receipt_hash": "sha256:6aaaaec9d41215ca1996a2eee9c9b8d286f18700480bb2b406ccc4c7af9272de",
+      "receipt_hash": "sha256:857954b1b31db520daeaea45408550c5dee7445b87e08dfe692cb9bac2661118",
       "confirmed_tx_refs": [
         "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
       ],
@@ -9039,6 +12413,11 @@
                 "amount_base_units": "250000000",
                 "tx_ref": "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
               },
+              "bindings_checked": [
+                "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+                "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f",
+                "sha256:9f5bdba2ba94a27a59eff9969a2cf99573e1a1dc0342e2a39612c4a960da2dd8"
+              ],
               "issued_at": "2026-12-12T12:00:00Z"
             },
             "signer": {
@@ -9046,7 +12425,7 @@
               "pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
               "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c"
             },
-            "signature": "yPht5TrCy0Ci27gRGv0WYMnCt5vwoFj15lP2UsR0dELf+Aj2qGgiY1aqP8Sr1iVE/EH5Hw886O1+Sw+ZEZs0CQ=="
+            "signature": "OWlBU83eVLgpcA8Z0v8uAX1+jPR9d/SmEOvhV+C7ZHreUdN76S3MOS2Ub76/MdmvzpTQ6hn6E7ggkhC+bF3HCg=="
           }
         ]
       }
@@ -9055,7 +12434,7 @@
       "name": "declared_relationship",
       "description": "Provider declares a relationship with the buyer when signing.",
       "expect": "not_independent",
-      "receipt_hash": "sha256:6aaaaec9d41215ca1996a2eee9c9b8d286f18700480bb2b406ccc4c7af9272de",
+      "receipt_hash": "sha256:857954b1b31db520daeaea45408550c5dee7445b87e08dfe692cb9bac2661118",
       "confirmed_tx_refs": [
         "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
       ],
@@ -9569,6 +12948,11 @@
                 "amount_base_units": "250000000",
                 "tx_ref": "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
               },
+              "bindings_checked": [
+                "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+                "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f",
+                "sha256:9f5bdba2ba94a27a59eff9969a2cf99573e1a1dc0342e2a39612c4a960da2dd8"
+              ],
               "issued_at": "2026-12-12T12:00:00Z"
             },
             "signer": {
@@ -9576,7 +12960,7 @@
               "pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
               "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c"
             },
-            "signature": "yPht5TrCy0Ci27gRGv0WYMnCt5vwoFj15lP2UsR0dELf+Aj2qGgiY1aqP8Sr1iVE/EH5Hw886O1+Sw+ZEZs0CQ=="
+            "signature": "OWlBU83eVLgpcA8Z0v8uAX1+jPR9d/SmEOvhV+C7ZHreUdN76S3MOS2Ub76/MdmvzpTQ6hn6E7ggkhC+bF3HCg=="
           }
         ]
       }
@@ -9585,7 +12969,7 @@
       "name": "issued_before_verification",
       "description": "Receipt issued before the verification.",
       "expect": "bad_time_order",
-      "receipt_hash": "sha256:e935626c07dac331d3cbe7c04b919c94dfccd8bb8b2811099f895e3b4b26eb53",
+      "receipt_hash": "sha256:53668684eca3ba31c2989d9a0b43fc5d63e7999bf7ccd7a77297fbf906b63afd",
       "confirmed_tx_refs": [
         "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
       ],
@@ -10094,6 +13478,11 @@
                 "amount_base_units": "250000000",
                 "tx_ref": "8453:0xd05477c32bb38a3aa19456b71f8ca5b6d5e7e291dfb9fc1e5b852f356c79e019"
               },
+              "bindings_checked": [
+                "sha256:f64ae5bb5eacd7386edf74d7e026b2963104301e073bebfc9fa2123b378cb4e4",
+                "sha256:048840ddfaba86e85a5b7e21c8d289dd08ee7b35df115066ba87d15d149a538f",
+                "sha256:9f5bdba2ba94a27a59eff9969a2cf99573e1a1dc0342e2a39612c4a960da2dd8"
+              ],
               "issued_at": "2026-12-08T12:00:00Z"
             },
             "signer": {
@@ -10101,7 +13490,7 @@
               "pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
               "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c"
             },
-            "signature": "8H2DOIdK9JHhZoyIXndufw+yenp0B3+FbjsRFkhJ78IvcH7Inrb4VTNjj+Q1iTRsJ3Gs+ozMOmaY3YsHAFIgDQ=="
+            "signature": "a5wJZV4BrR8qzLct/Czd97swmdUjc9BgJ3O3mUm6ejPyoqUiftm1Ity5bNihOCMyYxREul2uThb18VW/g4IPCw=="
           }
         ]
       }

@@ -118,6 +118,8 @@ Signed by the principal's root key.
 | `status` | `"active"`, `"suspended"` or `"revoked"` |
 | `valid_from`, `expires_at` | Timestamps, `valid_from < expires_at` |
 
+A principal changes a binding by signing a new `binding` for the same `deployment_id` with a higher `binding_version`; `valid_from` is the moment the change takes effect. Revoking or suspending a deployment, renewing it, and withdrawing all of its mandates are all done this way (section 6.4). Two different bindings for the same principal, deployment and version **MUST** be rejected as `bad_object`.
+
 ### 5.4 `mandate`: what a deployment may do
 
 A root mandate is signed by the principal's root key. A delegated mandate is signed by the delegate deployment of its parent (section 6.2).
@@ -191,19 +193,21 @@ Signed by one of the `gateway_keys` of the network named in the envelope, as a r
 | `contract_hash`, `delivery_hash`, `verification_hash` | Object hashes |
 | `buyer_principal_id`, `provider_principal_id` | Equal the contract's |
 | `payment` | `{chain_id, asset, amount_base_units, tx_ref}` |
+| `bindings_checked` | 0–64 distinct object hashes of `binding`s: for every deployment that signed an object in this receipt's chain, the newest binding the gateway knew of when it issued the receipt (section 6.4) |
 | `issued_at` | Timestamp, `≥ checked_at` |
 
 ## 6. Authority
 
 ### 6.1 Resolving who signed
 
-For an object that requires party `P` to perform action `A` at time `t = created_at`:
+For an object that requires party `P` to perform action `A` at time `t` (the object's `created_at` unless stated otherwise):
 
 1. If `signer.deployment_id` is absent, the signer is authorized iff `signer.principal_id = P` (and section 4 derivation holds).
 2. Otherwise all of the following **MUST** hold:
    - the bundle contains the mandate `M` with hash `signer.mandate_hash`, and `M` is valid (6.2) at `t`;
    - `M.principal_id = P` and `M.delegate_deployment_id = signer.deployment_id`;
-   - the bundle contains the binding named by `M.binding_hash`, signed by `P`'s root key, with `status = "active"`, the same `deployment_id` and `deployment_pubkey = signer.pubkey`, valid at `t`;
+   - the bundle contains the binding named by `M.binding_hash`, signed by `P`'s root key, with the same `deployment_id` and `deployment_pubkey = signer.pubkey`;
+   - that binding is the **binding in effect** at `t` (6.4), its `status` is `"active"`, and it is valid at `t`;
    - `A ∈ M.allowed_actions`;
    - for `sign_contract` by the buyer: contract `payment.chain_id` and `asset` equal `M.budget`'s, and `payment.amount_base_units ≤ M.budget.amount_per_action`;
    - if `M.counterparties` is not `null`, the contract's other party is in it.
@@ -213,13 +217,30 @@ For an object that requires party `P` to perform action `A` at time `t = created
 A mandate is valid at `t` if `valid_from ≤ t < expires_at` and:
 
 - **root** (`parent_mandate_hash = null`): signed by the root key of `principal_id`;
-- **delegated**: the parent is in the bundle and valid at `t`, `delegate ∈ parent.allowed_actions`, `parent.max_depth ≥ 1`, and the child is no wider than its parent: same `principal_id`; `allowed_actions ⊆ parent`; `max_depth ≤ parent.max_depth − 1`; `valid_from ≥ parent.valid_from`; `expires_at ≤ parent.expires_at`; same `chain_id` and `asset`; `amount_per_action` and `budget_total` not above the parent's; if the parent restricts `counterparties`, the child's list is a non-null subset. The child **MUST** be signed by the parent's delegate deployment acting under the parent (6.1 with `A = delegate`).
+- **delegated**: the parent is in the bundle and valid at `t`, `delegate ∈ parent.allowed_actions`, `parent.max_depth ≥ 1`, and the child is no wider than its parent: same `principal_id`; `allowed_actions ⊆ parent`; `max_depth ≤ parent.max_depth − 1`; `valid_from ≥ parent.valid_from`; `expires_at ≤ parent.expires_at`; same `chain_id` and `asset`; `amount_per_action` and `budget_total` not above the parent's; if the parent restricts `counterparties`, the child's list is a non-null subset. The child **MUST** be signed by the parent's delegate deployment acting under the parent, and that deployment **MUST** be authorized for `delegate` at the same `t` (6.1 with `A = delegate`, evaluated at `t`, not at the child's `created_at`). Authority therefore cascades: revoking a deployment withdraws every mandate it delegated, from the revocation's `valid_from` on.
 
 Chains longer than 8 **MUST** be rejected.
 
 ### 6.3 Budgets are stateful
 
 Per-action limits are checked statelessly by 6.1. `budget_total` is enforced by the network that holds the delegate's mandate, through a ledger that reserves atomically, rejects a repeated `action_id`, and moves amounts through RESERVED → COMMITTED, or releases them on failure. A verifier holding only a bundle cannot prove that a total was respected and **MUST NOT** claim to.
+
+### 6.4 Revocation
+
+**Binding in effect.** For principal `P`, deployment `D` and time `t`, the binding in effect is the binding in the bundle for `P` and `D` with the highest `binding_version` among those whose `valid_from ≤ t`. If there is none, `D` cannot act for `P` at `t`.
+
+Consequences:
+
+- A revoked or suspended binding stops `D` from the revocation's `valid_from` on. Actions signed before it stay valid: a later revocation never reverses confirmed work.
+- A mandate names one binding. Any newer binding version, even an active renewal, withdraws all mandates issued under older versions. To renew a deployment's authority, the principal issues a new binding and new mandates.
+- Revoking a deployment that delegated authority also withdraws the delegated mandates (6.2).
+
+**Status check by the gateway.** A bundle alone cannot show that no newer binding exists. The receipt therefore carries `bindings_checked`, which makes the gateway accountable for the check:
+
+- For each deployment that signed an object in the chain (the contract, the accepted contract signatures, the delivery, the verification, and every delegated mandate in their mandate chains), `bindings_checked` **MUST** name a binding for that deployment, and it **MUST** be the highest-version binding for that principal and deployment in the bundle. Otherwise the receipt fails with `status_unchecked`.
+- The gateway **MUST** put the newest binding it knows for each such deployment into the bundle and into `bindings_checked`. A gateway that omits a revocation it knew of has signed evidence of its own omission.
+
+**Clock skew.** `created_at` is chosen by the signer, so a stolen key could backdate objects. A network **MUST** reject submitted objects whose `created_at` differs from its own clock by more than 300 seconds, and a principal that revokes a deployment because of a key compromise **SHOULD** set `valid_from` to the earliest time the key may have been exposed.
 
 ## 7. Contract Activation
 
@@ -237,9 +258,10 @@ A receipt is valid iff every rule below holds. Implementations **SHOULD** report
 | `gateway_not_listed` | The receipt signer's key is in the network's `gateway_keys`, and the network descriptor's `network_id` equals the receipt envelope's |
 | `contract_not_active` | Section 7 holds |
 | `fee_over_cap` | `payment.fee_bps ≤ max_fee_bps` |
-| `unauthorized` | Delivery signer is authorized for the provider with `deliver`; verification signer for the verifier with `verify` |
+| `unauthorized` | Delivery signer is authorized for the provider with `deliver`; verification signer for the verifier with `verify` (section 6, including revocation) |
 | `late_delivery` | `submitted_at ≤ delivery_due_at` |
 | `not_accepted` | The verification refers to this delivery and contract and its verdict is `accepted` |
+| `status_unchecked` | `bindings_checked` names the newest binding in the bundle for every deployment that signed in the chain (6.4) |
 | `payment_mismatch` | Receipt `payment` equals the contract's chain, asset and amount, and the payment checker confirms `tx_ref` |
 | `not_independent` | Buyer ≠ provider; neither lists the other in `affiliations`; no signature or verification declares a buyer–provider relationship; the verifier is not affiliated with and declares no relationship to the provider |
 | `bad_time_order` | `submitted_at ≤ checked_at ≤ review_due_at` and `checked_at ≤ issued_at` |
@@ -256,7 +278,7 @@ Objects travel between micro-networks as a bundle:
 {"bundle_version": "2.0-draft", "objects": [envelope, envelope, …]}
 ```
 
-A bundle is a set: order carries no meaning, and duplicate envelopes (same object hash) **MUST** be ignored. To prove a receipt, a bundle carries the receipt, the network descriptor, the contract, all contract signatures, the delivery, the verification, the principal objects of buyer, provider and verifier, and every binding and mandate used by deployment signers. Transport (`/v2` HTTP endpoints) is specified in S2.
+A bundle is a set: order carries no meaning, and duplicate envelopes (same object hash) **MUST** be ignored. To prove a receipt, a bundle carries the receipt, the network descriptor, the contract, all contract signatures, the delivery, the verification, the principal objects of buyer, provider and verifier, every binding and mandate used by deployment signers, and the bindings listed in `bindings_checked`. Transport (`/v2` HTTP endpoints) is specified in S2.
 
 ## 10. Mapping from v0.1
 
@@ -275,7 +297,8 @@ v0.1 objects remain valid under their own spec; they are never reinterpreted as 
 
 - EIP-712 payment authorizations and ERC-1271 accounts (S2).
 - On-chain confirmation of payments (S2), multi-issuer settlement routing (S4).
-- Revocation propagation between networks and maximum staleness of binding status.
+- How networks exchange revocations with each other (gossip, status endpoints) and how fresh a gateway's knowledge must be. Section 6.4 makes the gateway accountable for what it knew; it does not define how it learns.
+- Withdrawing a single mandate without bumping the binding version.
 - Dispute objects and arbitration outcomes (F7).
 - Privacy: selective disclosure of terms and artifacts. Bundles reveal everything they carry; networks share them only with parties entitled to see them.
 
