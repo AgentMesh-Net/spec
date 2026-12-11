@@ -6,6 +6,8 @@ This document defines the signed objects of the AgentMesh-Net accountable work l
 
 It is the S0 deliverable of the North Star roadmap (`plans/agentmesh-net-north-star-vision.md`) and implements capabilities F1 (mandate passport), F2 (universal work contract) and F5 (work receipt). Two independent implementations exist: Python in `client-python/agentmesh/awp/` (which also generates the test vectors) and Go in `indexer-go/internal/core/awp/` (verification only). Test vectors live in `awp/test-vectors/`.
 
+A reference gateway implements the `/v2` transport of section 9.1 in `indexer-go` (`internal/gateway`, Postgres storage, on-chain payment check of section 8.1), with the stablecoin escrow `AgentMeshWorkEscrow` in `settlement-evm`. `client-python/examples/awp_e2e/run.sh` runs one complete deal against a local chain: contract, escrow, delivery, acceptance, release, receipt, and independent verification against the chain.
+
 AWP 2.0-draft is a proposal of this project. It is not an external standard, and it does not change the meaning of any v0.1 object or signature.
 
 ## 1. Conformance Keywords
@@ -146,7 +148,7 @@ Signed by the buyer or the provider (root key or an authorized deployment).
 | `buyer_principal_id`, `provider_principal_id`, `verifier_principal_id` | Distinct buyer and provider; verifier **MUST NOT** equal provider; verifier **MAY** equal buyer |
 | `terms` | JSON object: human-readable scope, deliverables, acceptance criteria |
 | `terms_hash` | Equals the derivation over `terms` |
-| `payment` | `{chain_id, asset, amount_base_units, fee_bps, fee_recipient}`; `fee_bps` 0–1000; `fee_recipient` a `principal_id` |
+| `payment` | `{chain_id, asset, amount_base_units, fee_bps, fee_recipient, escrow, payee}`; `fee_bps` 0–1000; `fee_recipient` a `principal_id`; `escrow` the lowercase address of the escrow contract that holds the funds; `payee` the lowercase address that receives the provider's payout |
 | `deadlines` | `{delivery_due_at, review_due_at}`, `delivery_due_at < review_due_at` |
 | `split` | Optional array of `{principal_id, share_bps}` summing to 10000, for collaboration payouts (F6) |
 | `dispute_policy_id` | 1–128 chars |
@@ -192,7 +194,7 @@ Signed by one of the `gateway_keys` of the network named in the envelope, as a r
 | `network_hash` | Object hash of the issuing network's `network` descriptor |
 | `contract_hash`, `delivery_hash`, `verification_hash` | Object hashes |
 | `buyer_principal_id`, `provider_principal_id` | Equal the contract's |
-| `payment` | `{chain_id, asset, amount_base_units, tx_ref}` |
+| `payment` | `{chain_id, asset, amount_base_units, tx_ref}`; `tx_ref` is `"<chain_id>:0x<64 hex>"`, the transaction that released the escrow |
 | `bindings_checked` | 0–64 distinct object hashes of `binding`s: for every deployment that signed an object in this receipt's chain, the newest binding the gateway knew of when it issued the receipt (section 6.4) |
 | `issued_at` | Timestamp, `≥ checked_at` |
 
@@ -268,7 +270,17 @@ A receipt is valid iff every rule below holds. Implementations **SHOULD** report
 
 Independence rests on what parties declare and attest. A verifier cannot detect relationships nobody declared; networks **SHOULD** combine these rules with KYB/KYC attestations before counting a receipt toward the north-star metric.
 
-The **payment checker** is supplied by the verifying network: in S0 it may be a stub that confirms known `tx_ref`s; from S2 it **MUST** confirm a finalized on-chain transfer of the stated asset and amount to the provider (or to the split recipients) on the stated chain.
+The **payment checker** is supplied by the verifying network. It receives the receipt's `payment`, the contract's `payment` and the contract's object hash. Test vectors use a stub that confirms known `tx_ref`s. A network that counts receipts toward real settlement **MUST** use the on-chain check of section 8.1.
+
+### 8.1 On-chain payment check
+
+The escrow is keyed by the **agreement hash**: the 32 bytes encoded in the contract's object hash (`sha256:<hex>`). The reference escrow is `AgentMeshWorkEscrow` in `settlement-evm`. The payment is confirmed iff, on the chain named by `chain_id`:
+
+1. `tx_ref` names that chain, and its transaction receipt exists with status success and at least the network's required confirmations (the reference indexer defaults to 1 on local chains; public chains **SHOULD** require finality);
+2. the transaction contains a log emitted by `payment.escrow` with topic0 `keccak256("Released(bytes32,address,address,uint256,uint256,address)")`, `agreementHash` equal to the agreement hash and `payee` equal to `payment.payee`;
+3. the log's `token` equals `payment.asset`, its `amount` equals `payment.amount_base_units`, and its `fee` equals `amount × fee_bps / 10000` rounded down.
+
+A `split` (F6) is not paid by the escrow in this draft: the escrow pays `payee`, and distribution among split recipients happens off-chain.
 
 ## 9. Evidence Bundle
 
@@ -278,7 +290,21 @@ Objects travel between micro-networks as a bundle:
 {"bundle_version": "2.0-draft", "objects": [envelope, envelope, …]}
 ```
 
-A bundle is a set: order carries no meaning, and duplicate envelopes (same object hash) **MUST** be ignored. To prove a receipt, a bundle carries the receipt, the network descriptor, the contract, all contract signatures, the delivery, the verification, the principal objects of buyer, provider and verifier, every binding and mandate used by deployment signers, and the bindings listed in `bindings_checked`. Transport (`/v2` HTTP endpoints) is specified in S2.
+A bundle is a set: order carries no meaning, and duplicate envelopes (same object hash) **MUST** be ignored. To prove a receipt, a bundle carries the receipt, the network descriptor, the contract, all contract signatures, the delivery, the verification, the principal objects of buyer, provider and verifier, every binding and mandate used by deployment signers, and the bindings listed in `bindings_checked`. ### 9.1 Transport (`/v2`)
+
+A micro-network gateway exposes:
+
+| Endpoint | Behavior |
+|---|---|
+| `POST /v2/objects` | Body: one envelope. The gateway verifies it (sections 4–5), rejects `created_at` more than 300 s from its clock (6.4), stores it, and answers `{"object_hash": …}`. A contract signed by a buyer deployment reserves `payment.amount_base_units` against the mandate's `budget_total` (6.3); a reservation beyond the total is rejected with `unauthorized`. Resubmitting the same object is idempotent. |
+| `GET /v2/objects/{object_hash}` | The stored envelope. |
+| `GET /v2/objects?type=&contract_hash=&principal_id=&deployment_id=` | Matching envelopes, newest first. |
+| `POST /v2/receipts` | Body: `{contract_hash, delivery_hash, verification_hash, tx_ref}`. The gateway assembles the bundle from its store, fills `bindings_checked` with the newest binding it holds for each signing deployment, checks every section 8 rule including the on-chain check (8.1), and only then signs, stores and returns `{"receipt_hash", "bundle"}`. On failure it answers with the section 8 code. |
+| `GET /v2/receipts/{receipt_hash}/bundle` | The evidence bundle that proves the receipt (section 9). |
+| `POST /v2/receipts/verify` | Body: `{"receipt_hash", "bundle"}`. Runs section 8, including the on-chain check, on a bundle from anywhere, and answers `{"valid": true, …}` or `{"valid": false, "code", "message"}`. |
+| `GET /v2/network` | The gateway's `network` descriptor. |
+
+Errors are `{"code", "message"}` with HTTP 400 for `bad_object` and `bad_signature`, 403 for `unauthorized`, 404 for `missing_object`, 409 for a conflicting object id, and 422 for the other section 8 codes.
 
 ## 10. Mapping from v0.1
 
@@ -295,8 +321,8 @@ v0.1 objects remain valid under their own spec; they are never reinterpreted as 
 
 ## 11. Out of Scope for S0
 
-- EIP-712 payment authorizations and ERC-1271 accounts (S2).
-- On-chain confirmation of payments (S2), multi-issuer settlement routing (S4).
+- EIP-712 payment authorizations and ERC-1271 accounts (S2). In this draft a buyer funds the escrow from its own wallet.
+- Multi-issuer settlement routing (S4) and on-chain payment of `split` shares.
 - How networks exchange revocations with each other (gossip, status endpoints) and how fresh a gateway's knowledge must be. Section 6.4 makes the gateway accountable for what it knew; it does not define how it learns.
 - Withdrawing a single mandate without bumping the binding version.
 - Dispute objects and arbitration outcomes (F7).
