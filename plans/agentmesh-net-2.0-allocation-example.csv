@@ -1,0 +1,9 @@
+﻿economic_use,amount_assumed,accounting_scope,notes,evidence_status
+模型与工具,180,主承约方内部用途,实际购买者支付上游，不假设模型厂商接受稳定币,illustrative_allocation_not_a_fixed_fee_schedule
+专业执行者,430,主承约方内部用途,按合同交付，金额不是纯利润,illustrative_allocation_not_a_fixed_fee_schedule
+主承约方编排与交付,290,主承约方内部用途,覆盖自身劳动、研发、售后、风险与剩余收益,illustrative_allocation_not_a_fixed_fee_schedule
+独立验收,40,外部项目费用,真实检查费用，不依验收通过与否单边激励,illustrative_allocation_not_a_fixed_fee_schedule
+获客与客户服务渠道,30,外部项目费用,有归因、有限期，不是多层无限佣金,illustrative_allocation_not_a_fixed_fee_schedule
+基础节点,10,外部项目费用,实际证据、结算、运行服务,illustrative_allocation_not_a_fixed_fee_schedule
+核心平台服务,20,外部项目费用,平台收入仍需扣自身成本,illustrative_allocation_not_a_fixed_fee_schedule
+TOTAL,1000,sum_of_leaf_uses,不要把主承约方900再加到内部拆分上重复计算,illustrative

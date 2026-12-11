@@ -1,0 +1,6 @@
+﻿scenario,order_value,support_minutes,infra_cost_per_order,platform_loss_rate,support_hourly_cost,break_even_take_rate,vs_onchain_20bps,vs_onchain_cap_100bps,evidence_status
+中客单_可控支持,1000,10,1,0.002,24,0.7000%,不足,足够,illustrative_assumptions_not_observed_data
+小客单_有支持,100,5,1,0.002,24,3.2000%,不足,不足,illustrative_assumptions_not_observed_data
+高争议压力,1000,60,1,0.01,24,3.5000%,不足,不足,illustrative_assumptions_not_observed_data
+大项目_里程碑,10000,90,3,0.005,24,0.8900%,不足,足够,illustrative_assumptions_not_observed_data
+微调用_x402,0.01,0,0.001,0.0,24,10.0000%,不足,不足,illustrative_assumptions_not_observed_data
