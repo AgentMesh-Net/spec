@@ -6,7 +6,7 @@ This document defines the signed objects of the AgentMesh-Net accountable work l
 
 It is the S0 deliverable of the North Star roadmap (`plans/agentmesh-net-north-star-vision.md`) and implements capabilities F1 (mandate passport), F2 (universal work contract) and F5 (work receipt). Two independent implementations exist: Python in `client-python/agentmesh/awp/` (which also generates the test vectors) and Go in `indexer-go/internal/core/awp/` (verification only). Test vectors live in `awp/test-vectors/`.
 
-A reference gateway implements the `/v2` transport of section 9.1 in `indexer-go` (`internal/gateway`, Postgres storage, on-chain payment check of section 8.1), with the stablecoin escrow `AgentMeshWorkEscrow` in `settlement-evm`. `client-python/examples/awp_e2e/run.sh` runs one complete deal against a local chain: contract, escrow, delivery, acceptance, release, receipt, and independent verification against the chain.
+A reference gateway implements the `/v2` transport of section 9.1 in `indexer-go` (`internal/gateway`, Postgres storage, on-chain payment check of section 8.1, budget ledger of 6.3, audit log of 9.2), with the stablecoin escrow `AgentMeshWorkEscrow` in `settlement-evm`. `client-python/examples/awp_e2e/run.sh` runs one complete deal against a local chain: contract, escrow, delivery, acceptance, release, receipt, and independent verification against the chain.
 
 AWP 2.0-draft is a proposal of this project. It is not an external standard, and it does not change the meaning of any v0.1 object or signature.
 
@@ -227,6 +227,13 @@ Chains longer than 8 **MUST** be rejected.
 
 Per-action limits are checked statelessly by 6.1. `budget_total` is enforced by the network that holds the delegate's mandate, through a ledger that reserves atomically, rejects a repeated `action_id`, and moves amounts through RESERVED → COMMITTED, or releases them on failure. A verifier holding only a bundle cannot prove that a total was respected and **MUST NOT** claim to.
 
+A reservation leaves RESERVED in exactly one of two ways. It becomes COMMITTED when the network issues a receipt for the contract. It becomes RELEASED when the network has established that the contract can no longer be paid out, for one of two reasons:
+
+- **refunded**: a transaction on the contract's chain, with the network's required confirmations, contains a log emitted by `payment.escrow` with topic0 `keccak256("Refunded(bytes32,address,address,uint256)")`, `agreementHash` equal to the contract's agreement hash (8.1), and `token` and `amount` equal to the contract's `asset` and `amount_base_units`;
+- **lapsed**: the network's clock is more than 300 seconds past `deadlines.review_due_at`, the network holds no `verification` with verdict `accepted` for the contract, and the escrow has never been funded for the agreement hash.
+
+After a lapse no receipt can ever be issued for the contract: a new verification would need `checked_at ≤ review_due_at` within 300 seconds of the network's clock (6.4). A network **MUST NOT** release a COMMITTED reservation, or any reservation of a contract it has issued a receipt for.
+
 ### 6.4 Revocation
 
 **Binding in effect.** For principal `P`, deployment `D` and time `t`, the binding in effect is the binding in the bundle for `P` and `D` with the highest `binding_version` among those whose `valid_from ≤ t`. If there is none, `D` cannot act for `P` at `t`.
@@ -243,6 +250,8 @@ Consequences:
 - The gateway **MUST** put the newest binding it knows for each such deployment into the bundle and into `bindings_checked`. A gateway that omits a revocation it knew of has signed evidence of its own omission.
 
 **Clock skew.** `created_at` is chosen by the signer, so a stolen key could backdate objects. A network **MUST** reject submitted objects whose `created_at` differs from its own clock by more than 300 seconds, and a principal that revokes a deployment because of a key compromise **SHOULD** set `valid_from` to the earliest time the key may have been exposed.
+
+The same bound applies to the time fields that deadlines are judged by: a network **MUST** reject a `delivery` whose `submitted_at`, or a `verification` whose `checked_at`, differs from its own clock by more than 300 seconds. Otherwise a signer could meet `delivery_due_at` or `review_due_at` by writing an earlier time into the payload. Deadlines are therefore judged by the network's clock, not the signer's.
 
 ## 7. Contract Activation
 
@@ -290,21 +299,76 @@ Objects travel between micro-networks as a bundle:
 {"bundle_version": "2.0-draft", "objects": [envelope, envelope, …]}
 ```
 
-A bundle is a set: order carries no meaning, and duplicate envelopes (same object hash) **MUST** be ignored. To prove a receipt, a bundle carries the receipt, the network descriptor, the contract, all contract signatures, the delivery, the verification, the principal objects of buyer, provider and verifier, every binding and mandate used by deployment signers, and the bindings listed in `bindings_checked`. ### 9.1 Transport (`/v2`)
+A bundle is a set: order carries no meaning, and duplicate envelopes (same object hash) **MUST** be ignored. To prove a receipt, a bundle carries the receipt, the network descriptor, the contract, all contract signatures, the delivery, the verification, the principal objects of buyer, provider and verifier, every binding and mandate used by deployment signers, and the bindings listed in `bindings_checked`.
+
+### 9.1 Transport (`/v2`)
 
 A micro-network gateway exposes:
 
 | Endpoint | Behavior |
 |---|---|
-| `POST /v2/objects` | Body: one envelope. The gateway verifies it (sections 4–5), rejects `created_at` more than 300 s from its clock (6.4), stores it, and answers `{"object_hash": …}`. A contract signed by a buyer deployment reserves `payment.amount_base_units` against the mandate's `budget_total` (6.3); a reservation beyond the total is rejected with `unauthorized`. Resubmitting the same object is idempotent. |
+| `POST /v2/objects` | Body: one envelope. The gateway verifies it (sections 4–5), rejects `created_at`, a delivery's `submitted_at` or a verification's `checked_at` more than 300 s from its clock (6.4), stores it, and answers `{"object_hash": …}`. A contract signed by a buyer deployment reserves `payment.amount_base_units` against the mandate's `budget_total` (6.3); a reservation beyond the total is rejected with `unauthorized`. Resubmitting the same object is idempotent. |
 | `GET /v2/objects/{object_hash}` | The stored envelope. |
 | `GET /v2/objects?type=&contract_hash=&principal_id=&deployment_id=` | Matching envelopes, newest first. |
 | `POST /v2/receipts` | Body: `{contract_hash, delivery_hash, verification_hash, tx_ref}`. The gateway assembles the bundle from its store, fills `bindings_checked` with the newest binding it holds for each signing deployment, checks every section 8 rule including the on-chain check (8.1), and only then signs, stores and returns `{"receipt_hash", "bundle"}`. On failure it answers with the section 8 code. |
 | `GET /v2/receipts/{receipt_hash}/bundle` | The evidence bundle that proves the receipt (section 9). |
 | `POST /v2/receipts/verify` | Body: `{"receipt_hash", "bundle"}`. Runs section 8, including the on-chain check, on a bundle from anywhere, and answers `{"valid": true, …}` or `{"valid": false, "code", "message"}`. |
 | `GET /v2/network` | The gateway's `network` descriptor. |
+| `POST /v2/budget/releases` | Body: `{contract_hash, tx_ref?}`. With `tx_ref` the gateway checks the refund on chain, without it the lapse conditions (6.3). It moves every RESERVED reservation of the contract to RELEASED and answers `{contract_hash, reason: "refunded" \| "lapsed", released: [{mandate_hash, amount_base_units}]}`; releasing again answers an empty `released`. A contract that has a receipt, or that is neither refunded nor lapsed, is refused with `release_refused`; a `tx_ref` that does not show the refund is refused with `payment_mismatch`. |
+| `GET /v2/audit/events?after=&limit=&event=&contract_hash=&principal_id=` | Audit events (9.2) with `seq > after`, oldest first, at most 500 per page. |
+| `GET /v2/audit/head` | The signed head of the audit log (9.2). |
 
-Errors are `{"code", "message"}` with HTTP 400 for `bad_object` and `bad_signature`, 403 for `unauthorized`, 404 for `missing_object`, 409 for a conflicting object id, and 422 for the other section 8 codes.
+Errors are `{"code", "message"}` with HTTP 400 for `bad_object` and `bad_signature`, 403 for `unauthorized`, 404 for `missing_object`, 409 for a conflicting object id and for `release_refused`, and 422 for the other section 8 codes.
+
+### 9.2 Audit Log
+
+A gateway keeps an append-only, hash-chained log of what it did: which objects it admitted, which it refused and why, how budgets moved, and which receipts it issued or refused. The members of a micro-network, and any auditor they appoint, can check it afterwards without trusting the gateway's database.
+
+An audit event has exactly these fields. A field that does not apply is `null`; apart from `detail`, a string field is never empty, so every event has one spelling:
+
+| Field | Rule |
+|---|---|
+| `network_id` | The gateway's network |
+| `seq` | Integer: 1 for the first event, then +1 per event |
+| `prev_hash` | `event_hash` of the event with `seq − 1`; for `seq` 1, `"sha256:"` followed by 64 zeros |
+| `recorded_at` | Timestamp from the gateway's clock |
+| `event` | One of the types below |
+| `object_hash`, `object_type` | The object concerned |
+| `contract_hash` | The contract concerned |
+| `principal_id`, `deployment_id` | For object events, the object's signer; for budget events, the agent whose mandate holds the budget |
+| `mandate_hash`, `amount_base_units` | Budget events: the mandate and the amount moved (a decimal string) |
+| `code` | For refusals, the error code |
+| `detail` | String of at most 1000 chars, may be empty: a refusal's message, a release's reason |
+
+`event_hash = "sha256:" + lowercase_hex(SHA-256(JCS(event)))`, computed over exactly the fields above.
+
+| Event | Appended when |
+|---|---|
+| `object_admitted` | An object is stored for the first time (including the gateway's own `network` descriptor) |
+| `object_refused` | A submitted object whose signature verifies is refused; `code` says why |
+| `budget_reserved`, `budget_committed`, `budget_released` | The budget ledger moves (6.3); for a release, `detail` starts with the reason |
+| `receipt_issued` | The gateway signs and stores a receipt; `object_hash` is the receipt |
+| `receipt_refused` | A receipt request for a contract the gateway holds fails; `code` says why |
+
+A gateway **MUST** append events in the same transaction as the state change they describe, so the log and the state never disagree. It logs a refused object only if the envelope's signature verifies, so every refusal is attributable to a key and unsigned noise cannot fill the log. It keeps the refused envelope as evidence and serves it with the event as the field `evidence`, which is outside the hash; a verifier **MUST** check that its object hash equals the event's `object_hash`.
+
+The **head** is the gateway's signed commitment to the log so far:
+
+```json
+{"network_id": "net:example", "seq": 42, "event_hash": "sha256:…", "signed_at": "2026-12-11T00:00:00Z",
+ "gateway_pubkey": "base64 32 bytes", "signature": "base64 64 bytes"}
+```
+
+```
+preimage  = UTF8("AMN/2.0-draft/audit-head\n") || JCS(head without "signature")
+signature = Ed25519.Sign(gateway_private_key, preimage)
+```
+
+`gateway_pubkey` **MUST** be one of the network descriptor's `gateway_keys`. An empty log has `seq` 0 and the zero hash as `event_hash`.
+
+To verify a log, fetch the head, then every event from `seq` 1 to the head's `seq`, and check: the network descriptor and the head signature; that the events are contiguous, each `prev_hash` names the previous event and each `event_hash` is correct; that the head names the last event; and that every `evidence` matches its `object_hash`. A filtered listing (by contract, principal or event type) is a view and cannot be verified on its own.
+
+A head is a commitment to every event before it. An auditor who keeps the heads it has seen can later prove that a gateway rewrote or dropped history, because the new log will not reproduce an old head. The log proves what the gateway recorded; it cannot prove that the gateway recorded everything. A party that keeps the gateway's answers to its own submissions can check that they appear. Who may read the log is a deployment decision; in island mode, only the micro-network's members.
 
 ## 10. Mapping from v0.1
 
@@ -325,9 +389,10 @@ v0.1 objects remain valid under their own spec; they are never reinterpreted as 
 - Multi-issuer settlement routing (S4) and on-chain payment of `split` shares.
 - How networks exchange revocations with each other (gossip, status endpoints) and how fresh a gateway's knowledge must be. Section 6.4 makes the gateway accountable for what it knew; it does not define how it learns.
 - Withdrawing a single mandate without bumping the binding version.
-- Dispute objects and arbitration outcomes (F7).
+- Dispute objects and arbitration outcomes (F7). Until they exist, a contract whose delivery was accepted but never paid keeps its budget reserved (6.3), and the escrow's `refundAfter` is the only automatic way out.
+- Organization members and roles. An organization's people act today as deployments it binds and mandates; roles such as signer or budget approver are not yet objects of their own.
 - Privacy: selective disclosure of terms and artifacts. Bundles reveal everything they carry; networks share them only with parties entitled to see them.
 
 ## 12. Test Vectors
 
-`awp/test-vectors/awp-2.0-draft-vectors.json` contains keys derived from fixed seeds (`seed = SHA-256(UTF8("amn-test-vector:" + name))`, used as the Ed25519 private seed), every object of one complete valid receipt chain with its preimage and object hash, and negative cases, each a full bundle with the expected result code. Regenerate them with `python -m agentmesh.awp.vectors <path>` from `client-python`; the Python test suite checks that the file is byte-identical to a fresh run and that every case gives its expected result. An independent Go verifier in `indexer-go/internal/core/awp/` checks the same file: identical preimages, object hashes and identifiers, byte-identical Ed25519 signatures when re-signing from the seeds, and the expected result for every case.
+`awp/test-vectors/awp-2.0-draft-vectors.json` contains keys derived from fixed seeds (`seed = SHA-256(UTF8("amn-test-vector:" + name))`, used as the Ed25519 private seed), every object of one complete valid receipt chain with its preimage and object hash, negative cases, each a full bundle with the expected result code, and an audit log (9.2) of that chain's gateway with its signed head and negative audit cases. Regenerate them with `python -m agentmesh.awp.vectors <path>` from `client-python`; the Python test suite checks that the file is byte-identical to a fresh run and that every case gives its expected result. An independent Go verifier in `indexer-go/internal/core/awp/` checks the same file: identical preimages, object hashes and identifiers, byte-identical Ed25519 signatures when re-signing from the seeds, and the expected result for every case.

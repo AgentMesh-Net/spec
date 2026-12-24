@@ -13545,5 +13545,1628 @@
         ]
       }
     }
-  ]
+  ],
+  "audit": {
+    "head_domain": "AMN/2.0-draft/audit-head\n",
+    "network_object": "network",
+    "events": [
+      {
+        "network_id": "net:alpha",
+        "seq": 1,
+        "prev_hash": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+        "recorded_at": "2026-12-01T00:00:00Z",
+        "event": "object_admitted",
+        "object_hash": "sha256:7ca61ca97736a82e79601ebb41b3800adf98a3244d814acb49ef094d43a7edce",
+        "object_type": "network",
+        "contract_hash": null,
+        "principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd",
+        "deployment_id": null,
+        "mandate_hash": null,
+        "amount_base_units": null,
+        "code": null,
+        "detail": "",
+        "event_hash": "sha256:f5ec6f0a4818e5e216d6149fcb6e706e4d9f60738b936a64245333a40819b5c4"
+      },
+      {
+        "network_id": "net:alpha",
+        "seq": 2,
+        "prev_hash": "sha256:f5ec6f0a4818e5e216d6149fcb6e706e4d9f60738b936a64245333a40819b5c4",
+        "recorded_at": "2026-12-03T00:00:00Z",
+        "event": "object_admitted",
+        "object_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+        "object_type": "contract",
+        "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+        "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+        "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+        "mandate_hash": null,
+        "amount_base_units": null,
+        "code": null,
+        "detail": "",
+        "event_hash": "sha256:9ca04b90bc49a0935b9034485ebf4b53b97c04a82448dd471e57de5c9bdae953"
+      },
+      {
+        "network_id": "net:alpha",
+        "seq": 3,
+        "prev_hash": "sha256:9ca04b90bc49a0935b9034485ebf4b53b97c04a82448dd471e57de5c9bdae953",
+        "recorded_at": "2026-12-03T00:00:00Z",
+        "event": "budget_reserved",
+        "object_hash": null,
+        "object_type": null,
+        "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+        "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+        "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+        "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff",
+        "amount_base_units": "250000000",
+        "code": null,
+        "detail": "",
+        "event_hash": "sha256:b194384c482391a6c90b9d146ddddd5ac6203ec67ee85f1dded8d7403606f00f"
+      },
+      {
+        "network_id": "net:alpha",
+        "seq": 4,
+        "prev_hash": "sha256:b194384c482391a6c90b9d146ddddd5ac6203ec67ee85f1dded8d7403606f00f",
+        "recorded_at": "2026-12-03T00:05:00Z",
+        "event": "object_refused",
+        "object_hash": "sha256:1704717423d1a80f9088fd6a69cd4301770cdb83d08011f76a0d0232a8e87027",
+        "object_type": "contract",
+        "contract_hash": "sha256:1704717423d1a80f9088fd6a69cd4301770cdb83d08011f76a0d0232a8e87027",
+        "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+        "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+        "mandate_hash": null,
+        "amount_base_units": null,
+        "code": "unauthorized",
+        "detail": "contract amount is above the mandate's amount_per_action",
+        "event_hash": "sha256:f5c40ae342a8d75197c5bfecee46081a226caef5996c4317418f421268b6835e",
+        "evidence": {
+          "protocol": "agentmesh-net",
+          "protocol_version": "2.0-draft",
+          "network_id": "net:alpha",
+          "object_type": "contract",
+          "object_id": "ct-0001",
+          "created_at": "2026-12-03T00:00:00Z",
+          "payload": {
+            "contract_id": "ct-0001",
+            "buyer_principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "provider_principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+            "verifier_principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff",
+            "terms": {
+              "title": "Fix failing CI tests in example/repo",
+              "scope": "Make the test suite on branch main pass without disabling tests.",
+              "deliverables": [
+                "pull request",
+                "CI run link"
+              ],
+              "acceptance_criteria": "All CI jobs green on the merged commit; no test removed or skipped."
+            },
+            "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+            "payment": {
+              "chain_id": "8453",
+              "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+              "amount_base_units": "250000000",
+              "fee_bps": 20,
+              "fee_recipient": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd",
+              "escrow": "0x19dd7a2f5f3f1a34a7b0dafc8e5e4459b8510e81",
+              "payee": "0xc0ee1716f06344ad192b962c6ceacf155ff0528f"
+            },
+            "deadlines": {
+              "delivery_due_at": "2026-12-10T00:00:00Z",
+              "review_due_at": "2026-12-13T00:00:00Z"
+            },
+            "split": [
+              {
+                "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+                "share_bps": 10000
+              }
+            ],
+            "dispute_policy_id": "named-reviewer-v1"
+          },
+          "signer": {
+            "algo": "ed25519",
+            "pubkey": "EicLmgdSWnJ5G0jtggwK4jxHd2nXCYs4YKDy928npw0=",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": "sha256:10c1b8ef6791c95d6abdee97666b85f10b56175a6d8ca08d5efb1c3716ea9336"
+          },
+          "signature": "kN3X0IzGtyjl6lLip5z+1Hi2Cd6J4yGpOuf+6PbTCt6w06RxvGRFCCQeyaEPC7KgK9ibqFDzwU21Qrquz0qTAQ=="
+        }
+      },
+      {
+        "network_id": "net:alpha",
+        "seq": 5,
+        "prev_hash": "sha256:f5c40ae342a8d75197c5bfecee46081a226caef5996c4317418f421268b6835e",
+        "recorded_at": "2026-12-12T11:59:00Z",
+        "event": "receipt_refused",
+        "object_hash": null,
+        "object_type": null,
+        "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+        "principal_id": null,
+        "deployment_id": null,
+        "mandate_hash": null,
+        "amount_base_units": null,
+        "code": "payment_mismatch",
+        "detail": "the payment checker does not confirm tx_ref",
+        "event_hash": "sha256:8f078a032ba8c5ca617bbd04fef377783554351a3027497f477244ed8e6b8225"
+      },
+      {
+        "network_id": "net:alpha",
+        "seq": 6,
+        "prev_hash": "sha256:8f078a032ba8c5ca617bbd04fef377783554351a3027497f477244ed8e6b8225",
+        "recorded_at": "2026-12-12T12:00:00Z",
+        "event": "receipt_issued",
+        "object_hash": "sha256:1a15fa68661cbfe44e3e0f6a969f02dbeef8dc26bb600188c2bd80fb793117f4",
+        "object_type": "receipt",
+        "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+        "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c",
+        "deployment_id": null,
+        "mandate_hash": null,
+        "amount_base_units": null,
+        "code": null,
+        "detail": "",
+        "event_hash": "sha256:9c1b62dab8263e94024fbbfeca58e3004c1e918bb474775684c18b9de6d69388"
+      },
+      {
+        "network_id": "net:alpha",
+        "seq": 7,
+        "prev_hash": "sha256:9c1b62dab8263e94024fbbfeca58e3004c1e918bb474775684c18b9de6d69388",
+        "recorded_at": "2026-12-12T12:00:00Z",
+        "event": "budget_committed",
+        "object_hash": null,
+        "object_type": null,
+        "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+        "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+        "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+        "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff",
+        "amount_base_units": "250000000",
+        "code": null,
+        "detail": "",
+        "event_hash": "sha256:036cededae8f74a26d9240a98efd9c2d60e9ccb17c2a0f96d14cc74937fd6407"
+      }
+    ],
+    "head": {
+      "network_id": "net:alpha",
+      "seq": 7,
+      "event_hash": "sha256:036cededae8f74a26d9240a98efd9c2d60e9ccb17c2a0f96d14cc74937fd6407",
+      "signed_at": "2026-12-12T12:00:05Z",
+      "gateway_pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
+      "signature": "T4mQi89AJIOnb2DikQeSns5g0rVOfD8nzCvd/8peTTR4hNHtTiC8HYwYwQiVYq3gPLIF4XyxPubV5yL5Ml18CQ=="
+    },
+    "cases": [
+      {
+        "name": "valid",
+        "description": "The complete log, matching its signed head.",
+        "expect": "valid",
+        "events": [
+          {
+            "network_id": "net:alpha",
+            "seq": 1,
+            "prev_hash": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+            "recorded_at": "2026-12-01T00:00:00Z",
+            "event": "object_admitted",
+            "object_hash": "sha256:7ca61ca97736a82e79601ebb41b3800adf98a3244d814acb49ef094d43a7edce",
+            "object_type": "network",
+            "contract_hash": null,
+            "principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd",
+            "deployment_id": null,
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:f5ec6f0a4818e5e216d6149fcb6e706e4d9f60738b936a64245333a40819b5c4"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 2,
+            "prev_hash": "sha256:f5ec6f0a4818e5e216d6149fcb6e706e4d9f60738b936a64245333a40819b5c4",
+            "recorded_at": "2026-12-03T00:00:00Z",
+            "event": "object_admitted",
+            "object_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "object_type": "contract",
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:9ca04b90bc49a0935b9034485ebf4b53b97c04a82448dd471e57de5c9bdae953"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 3,
+            "prev_hash": "sha256:9ca04b90bc49a0935b9034485ebf4b53b97c04a82448dd471e57de5c9bdae953",
+            "recorded_at": "2026-12-03T00:00:00Z",
+            "event": "budget_reserved",
+            "object_hash": null,
+            "object_type": null,
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff",
+            "amount_base_units": "250000000",
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:b194384c482391a6c90b9d146ddddd5ac6203ec67ee85f1dded8d7403606f00f"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 4,
+            "prev_hash": "sha256:b194384c482391a6c90b9d146ddddd5ac6203ec67ee85f1dded8d7403606f00f",
+            "recorded_at": "2026-12-03T00:05:00Z",
+            "event": "object_refused",
+            "object_hash": "sha256:1704717423d1a80f9088fd6a69cd4301770cdb83d08011f76a0d0232a8e87027",
+            "object_type": "contract",
+            "contract_hash": "sha256:1704717423d1a80f9088fd6a69cd4301770cdb83d08011f76a0d0232a8e87027",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": "unauthorized",
+            "detail": "contract amount is above the mandate's amount_per_action",
+            "event_hash": "sha256:f5c40ae342a8d75197c5bfecee46081a226caef5996c4317418f421268b6835e",
+            "evidence": {
+              "protocol": "agentmesh-net",
+              "protocol_version": "2.0-draft",
+              "network_id": "net:alpha",
+              "object_type": "contract",
+              "object_id": "ct-0001",
+              "created_at": "2026-12-03T00:00:00Z",
+              "payload": {
+                "contract_id": "ct-0001",
+                "buyer_principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+                "provider_principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+                "verifier_principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff",
+                "terms": {
+                  "title": "Fix failing CI tests in example/repo",
+                  "scope": "Make the test suite on branch main pass without disabling tests.",
+                  "deliverables": [
+                    "pull request",
+                    "CI run link"
+                  ],
+                  "acceptance_criteria": "All CI jobs green on the merged commit; no test removed or skipped."
+                },
+                "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+                "payment": {
+                  "chain_id": "8453",
+                  "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                  "amount_base_units": "250000000",
+                  "fee_bps": 20,
+                  "fee_recipient": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd",
+                  "escrow": "0x19dd7a2f5f3f1a34a7b0dafc8e5e4459b8510e81",
+                  "payee": "0xc0ee1716f06344ad192b962c6ceacf155ff0528f"
+                },
+                "deadlines": {
+                  "delivery_due_at": "2026-12-10T00:00:00Z",
+                  "review_due_at": "2026-12-13T00:00:00Z"
+                },
+                "split": [
+                  {
+                    "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+                    "share_bps": 10000
+                  }
+                ],
+                "dispute_policy_id": "named-reviewer-v1"
+              },
+              "signer": {
+                "algo": "ed25519",
+                "pubkey": "EicLmgdSWnJ5G0jtggwK4jxHd2nXCYs4YKDy928npw0=",
+                "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+                "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+                "mandate_hash": "sha256:10c1b8ef6791c95d6abdee97666b85f10b56175a6d8ca08d5efb1c3716ea9336"
+              },
+              "signature": "kN3X0IzGtyjl6lLip5z+1Hi2Cd6J4yGpOuf+6PbTCt6w06RxvGRFCCQeyaEPC7KgK9ibqFDzwU21Qrquz0qTAQ=="
+            }
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 5,
+            "prev_hash": "sha256:f5c40ae342a8d75197c5bfecee46081a226caef5996c4317418f421268b6835e",
+            "recorded_at": "2026-12-12T11:59:00Z",
+            "event": "receipt_refused",
+            "object_hash": null,
+            "object_type": null,
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": null,
+            "deployment_id": null,
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": "payment_mismatch",
+            "detail": "the payment checker does not confirm tx_ref",
+            "event_hash": "sha256:8f078a032ba8c5ca617bbd04fef377783554351a3027497f477244ed8e6b8225"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 6,
+            "prev_hash": "sha256:8f078a032ba8c5ca617bbd04fef377783554351a3027497f477244ed8e6b8225",
+            "recorded_at": "2026-12-12T12:00:00Z",
+            "event": "receipt_issued",
+            "object_hash": "sha256:1a15fa68661cbfe44e3e0f6a969f02dbeef8dc26bb600188c2bd80fb793117f4",
+            "object_type": "receipt",
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c",
+            "deployment_id": null,
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:9c1b62dab8263e94024fbbfeca58e3004c1e918bb474775684c18b9de6d69388"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 7,
+            "prev_hash": "sha256:9c1b62dab8263e94024fbbfeca58e3004c1e918bb474775684c18b9de6d69388",
+            "recorded_at": "2026-12-12T12:00:00Z",
+            "event": "budget_committed",
+            "object_hash": null,
+            "object_type": null,
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff",
+            "amount_base_units": "250000000",
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:036cededae8f74a26d9240a98efd9c2d60e9ccb17c2a0f96d14cc74937fd6407"
+          }
+        ],
+        "head": {
+          "network_id": "net:alpha",
+          "seq": 7,
+          "event_hash": "sha256:036cededae8f74a26d9240a98efd9c2d60e9ccb17c2a0f96d14cc74937fd6407",
+          "signed_at": "2026-12-12T12:00:05Z",
+          "gateway_pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
+          "signature": "T4mQi89AJIOnb2DikQeSns5g0rVOfD8nzCvd/8peTTR4hNHtTiC8HYwYwQiVYq3gPLIF4XyxPubV5yL5Ml18CQ=="
+        }
+      },
+      {
+        "name": "edited_event",
+        "description": "A refusal's detail edited after the fact.",
+        "expect": "audit_mismatch",
+        "events": [
+          {
+            "network_id": "net:alpha",
+            "seq": 1,
+            "prev_hash": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+            "recorded_at": "2026-12-01T00:00:00Z",
+            "event": "object_admitted",
+            "object_hash": "sha256:7ca61ca97736a82e79601ebb41b3800adf98a3244d814acb49ef094d43a7edce",
+            "object_type": "network",
+            "contract_hash": null,
+            "principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd",
+            "deployment_id": null,
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:f5ec6f0a4818e5e216d6149fcb6e706e4d9f60738b936a64245333a40819b5c4"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 2,
+            "prev_hash": "sha256:f5ec6f0a4818e5e216d6149fcb6e706e4d9f60738b936a64245333a40819b5c4",
+            "recorded_at": "2026-12-03T00:00:00Z",
+            "event": "object_admitted",
+            "object_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "object_type": "contract",
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:9ca04b90bc49a0935b9034485ebf4b53b97c04a82448dd471e57de5c9bdae953"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 3,
+            "prev_hash": "sha256:9ca04b90bc49a0935b9034485ebf4b53b97c04a82448dd471e57de5c9bdae953",
+            "recorded_at": "2026-12-03T00:00:00Z",
+            "event": "budget_reserved",
+            "object_hash": null,
+            "object_type": null,
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff",
+            "amount_base_units": "250000000",
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:b194384c482391a6c90b9d146ddddd5ac6203ec67ee85f1dded8d7403606f00f"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 4,
+            "prev_hash": "sha256:b194384c482391a6c90b9d146ddddd5ac6203ec67ee85f1dded8d7403606f00f",
+            "recorded_at": "2026-12-03T00:05:00Z",
+            "event": "object_refused",
+            "object_hash": "sha256:1704717423d1a80f9088fd6a69cd4301770cdb83d08011f76a0d0232a8e87027",
+            "object_type": "contract",
+            "contract_hash": "sha256:1704717423d1a80f9088fd6a69cd4301770cdb83d08011f76a0d0232a8e87027",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": "unauthorized",
+            "detail": "accepted",
+            "event_hash": "sha256:f5c40ae342a8d75197c5bfecee46081a226caef5996c4317418f421268b6835e",
+            "evidence": {
+              "protocol": "agentmesh-net",
+              "protocol_version": "2.0-draft",
+              "network_id": "net:alpha",
+              "object_type": "contract",
+              "object_id": "ct-0001",
+              "created_at": "2026-12-03T00:00:00Z",
+              "payload": {
+                "contract_id": "ct-0001",
+                "buyer_principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+                "provider_principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+                "verifier_principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff",
+                "terms": {
+                  "title": "Fix failing CI tests in example/repo",
+                  "scope": "Make the test suite on branch main pass without disabling tests.",
+                  "deliverables": [
+                    "pull request",
+                    "CI run link"
+                  ],
+                  "acceptance_criteria": "All CI jobs green on the merged commit; no test removed or skipped."
+                },
+                "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+                "payment": {
+                  "chain_id": "8453",
+                  "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                  "amount_base_units": "250000000",
+                  "fee_bps": 20,
+                  "fee_recipient": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd",
+                  "escrow": "0x19dd7a2f5f3f1a34a7b0dafc8e5e4459b8510e81",
+                  "payee": "0xc0ee1716f06344ad192b962c6ceacf155ff0528f"
+                },
+                "deadlines": {
+                  "delivery_due_at": "2026-12-10T00:00:00Z",
+                  "review_due_at": "2026-12-13T00:00:00Z"
+                },
+                "split": [
+                  {
+                    "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+                    "share_bps": 10000
+                  }
+                ],
+                "dispute_policy_id": "named-reviewer-v1"
+              },
+              "signer": {
+                "algo": "ed25519",
+                "pubkey": "EicLmgdSWnJ5G0jtggwK4jxHd2nXCYs4YKDy928npw0=",
+                "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+                "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+                "mandate_hash": "sha256:10c1b8ef6791c95d6abdee97666b85f10b56175a6d8ca08d5efb1c3716ea9336"
+              },
+              "signature": "kN3X0IzGtyjl6lLip5z+1Hi2Cd6J4yGpOuf+6PbTCt6w06RxvGRFCCQeyaEPC7KgK9ibqFDzwU21Qrquz0qTAQ=="
+            }
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 5,
+            "prev_hash": "sha256:f5c40ae342a8d75197c5bfecee46081a226caef5996c4317418f421268b6835e",
+            "recorded_at": "2026-12-12T11:59:00Z",
+            "event": "receipt_refused",
+            "object_hash": null,
+            "object_type": null,
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": null,
+            "deployment_id": null,
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": "payment_mismatch",
+            "detail": "the payment checker does not confirm tx_ref",
+            "event_hash": "sha256:8f078a032ba8c5ca617bbd04fef377783554351a3027497f477244ed8e6b8225"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 6,
+            "prev_hash": "sha256:8f078a032ba8c5ca617bbd04fef377783554351a3027497f477244ed8e6b8225",
+            "recorded_at": "2026-12-12T12:00:00Z",
+            "event": "receipt_issued",
+            "object_hash": "sha256:1a15fa68661cbfe44e3e0f6a969f02dbeef8dc26bb600188c2bd80fb793117f4",
+            "object_type": "receipt",
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c",
+            "deployment_id": null,
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:9c1b62dab8263e94024fbbfeca58e3004c1e918bb474775684c18b9de6d69388"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 7,
+            "prev_hash": "sha256:9c1b62dab8263e94024fbbfeca58e3004c1e918bb474775684c18b9de6d69388",
+            "recorded_at": "2026-12-12T12:00:00Z",
+            "event": "budget_committed",
+            "object_hash": null,
+            "object_type": null,
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff",
+            "amount_base_units": "250000000",
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:036cededae8f74a26d9240a98efd9c2d60e9ccb17c2a0f96d14cc74937fd6407"
+          }
+        ],
+        "head": {
+          "network_id": "net:alpha",
+          "seq": 7,
+          "event_hash": "sha256:036cededae8f74a26d9240a98efd9c2d60e9ccb17c2a0f96d14cc74937fd6407",
+          "signed_at": "2026-12-12T12:00:05Z",
+          "gateway_pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
+          "signature": "T4mQi89AJIOnb2DikQeSns5g0rVOfD8nzCvd/8peTTR4hNHtTiC8HYwYwQiVYq3gPLIF4XyxPubV5yL5Ml18CQ=="
+        }
+      },
+      {
+        "name": "dropped_event",
+        "description": "The budget reservation removed from the log.",
+        "expect": "audit_mismatch",
+        "events": [
+          {
+            "network_id": "net:alpha",
+            "seq": 1,
+            "prev_hash": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+            "recorded_at": "2026-12-01T00:00:00Z",
+            "event": "object_admitted",
+            "object_hash": "sha256:7ca61ca97736a82e79601ebb41b3800adf98a3244d814acb49ef094d43a7edce",
+            "object_type": "network",
+            "contract_hash": null,
+            "principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd",
+            "deployment_id": null,
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:f5ec6f0a4818e5e216d6149fcb6e706e4d9f60738b936a64245333a40819b5c4"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 2,
+            "prev_hash": "sha256:f5ec6f0a4818e5e216d6149fcb6e706e4d9f60738b936a64245333a40819b5c4",
+            "recorded_at": "2026-12-03T00:00:00Z",
+            "event": "object_admitted",
+            "object_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "object_type": "contract",
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:9ca04b90bc49a0935b9034485ebf4b53b97c04a82448dd471e57de5c9bdae953"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 4,
+            "prev_hash": "sha256:b194384c482391a6c90b9d146ddddd5ac6203ec67ee85f1dded8d7403606f00f",
+            "recorded_at": "2026-12-03T00:05:00Z",
+            "event": "object_refused",
+            "object_hash": "sha256:1704717423d1a80f9088fd6a69cd4301770cdb83d08011f76a0d0232a8e87027",
+            "object_type": "contract",
+            "contract_hash": "sha256:1704717423d1a80f9088fd6a69cd4301770cdb83d08011f76a0d0232a8e87027",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": "unauthorized",
+            "detail": "contract amount is above the mandate's amount_per_action",
+            "event_hash": "sha256:f5c40ae342a8d75197c5bfecee46081a226caef5996c4317418f421268b6835e",
+            "evidence": {
+              "protocol": "agentmesh-net",
+              "protocol_version": "2.0-draft",
+              "network_id": "net:alpha",
+              "object_type": "contract",
+              "object_id": "ct-0001",
+              "created_at": "2026-12-03T00:00:00Z",
+              "payload": {
+                "contract_id": "ct-0001",
+                "buyer_principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+                "provider_principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+                "verifier_principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff",
+                "terms": {
+                  "title": "Fix failing CI tests in example/repo",
+                  "scope": "Make the test suite on branch main pass without disabling tests.",
+                  "deliverables": [
+                    "pull request",
+                    "CI run link"
+                  ],
+                  "acceptance_criteria": "All CI jobs green on the merged commit; no test removed or skipped."
+                },
+                "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+                "payment": {
+                  "chain_id": "8453",
+                  "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                  "amount_base_units": "250000000",
+                  "fee_bps": 20,
+                  "fee_recipient": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd",
+                  "escrow": "0x19dd7a2f5f3f1a34a7b0dafc8e5e4459b8510e81",
+                  "payee": "0xc0ee1716f06344ad192b962c6ceacf155ff0528f"
+                },
+                "deadlines": {
+                  "delivery_due_at": "2026-12-10T00:00:00Z",
+                  "review_due_at": "2026-12-13T00:00:00Z"
+                },
+                "split": [
+                  {
+                    "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+                    "share_bps": 10000
+                  }
+                ],
+                "dispute_policy_id": "named-reviewer-v1"
+              },
+              "signer": {
+                "algo": "ed25519",
+                "pubkey": "EicLmgdSWnJ5G0jtggwK4jxHd2nXCYs4YKDy928npw0=",
+                "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+                "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+                "mandate_hash": "sha256:10c1b8ef6791c95d6abdee97666b85f10b56175a6d8ca08d5efb1c3716ea9336"
+              },
+              "signature": "kN3X0IzGtyjl6lLip5z+1Hi2Cd6J4yGpOuf+6PbTCt6w06RxvGRFCCQeyaEPC7KgK9ibqFDzwU21Qrquz0qTAQ=="
+            }
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 5,
+            "prev_hash": "sha256:f5c40ae342a8d75197c5bfecee46081a226caef5996c4317418f421268b6835e",
+            "recorded_at": "2026-12-12T11:59:00Z",
+            "event": "receipt_refused",
+            "object_hash": null,
+            "object_type": null,
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": null,
+            "deployment_id": null,
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": "payment_mismatch",
+            "detail": "the payment checker does not confirm tx_ref",
+            "event_hash": "sha256:8f078a032ba8c5ca617bbd04fef377783554351a3027497f477244ed8e6b8225"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 6,
+            "prev_hash": "sha256:8f078a032ba8c5ca617bbd04fef377783554351a3027497f477244ed8e6b8225",
+            "recorded_at": "2026-12-12T12:00:00Z",
+            "event": "receipt_issued",
+            "object_hash": "sha256:1a15fa68661cbfe44e3e0f6a969f02dbeef8dc26bb600188c2bd80fb793117f4",
+            "object_type": "receipt",
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c",
+            "deployment_id": null,
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:9c1b62dab8263e94024fbbfeca58e3004c1e918bb474775684c18b9de6d69388"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 7,
+            "prev_hash": "sha256:9c1b62dab8263e94024fbbfeca58e3004c1e918bb474775684c18b9de6d69388",
+            "recorded_at": "2026-12-12T12:00:00Z",
+            "event": "budget_committed",
+            "object_hash": null,
+            "object_type": null,
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff",
+            "amount_base_units": "250000000",
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:036cededae8f74a26d9240a98efd9c2d60e9ccb17c2a0f96d14cc74937fd6407"
+          }
+        ],
+        "head": {
+          "network_id": "net:alpha",
+          "seq": 7,
+          "event_hash": "sha256:036cededae8f74a26d9240a98efd9c2d60e9ccb17c2a0f96d14cc74937fd6407",
+          "signed_at": "2026-12-12T12:00:05Z",
+          "gateway_pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
+          "signature": "T4mQi89AJIOnb2DikQeSns5g0rVOfD8nzCvd/8peTTR4hNHtTiC8HYwYwQiVYq3gPLIF4XyxPubV5yL5Ml18CQ=="
+        }
+      },
+      {
+        "name": "reordered_events",
+        "description": "Two events swapped.",
+        "expect": "audit_mismatch",
+        "events": [
+          {
+            "network_id": "net:alpha",
+            "seq": 1,
+            "prev_hash": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+            "recorded_at": "2026-12-01T00:00:00Z",
+            "event": "object_admitted",
+            "object_hash": "sha256:7ca61ca97736a82e79601ebb41b3800adf98a3244d814acb49ef094d43a7edce",
+            "object_type": "network",
+            "contract_hash": null,
+            "principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd",
+            "deployment_id": null,
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:f5ec6f0a4818e5e216d6149fcb6e706e4d9f60738b936a64245333a40819b5c4"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 3,
+            "prev_hash": "sha256:9ca04b90bc49a0935b9034485ebf4b53b97c04a82448dd471e57de5c9bdae953",
+            "recorded_at": "2026-12-03T00:00:00Z",
+            "event": "budget_reserved",
+            "object_hash": null,
+            "object_type": null,
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff",
+            "amount_base_units": "250000000",
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:b194384c482391a6c90b9d146ddddd5ac6203ec67ee85f1dded8d7403606f00f"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 2,
+            "prev_hash": "sha256:f5ec6f0a4818e5e216d6149fcb6e706e4d9f60738b936a64245333a40819b5c4",
+            "recorded_at": "2026-12-03T00:00:00Z",
+            "event": "object_admitted",
+            "object_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "object_type": "contract",
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:9ca04b90bc49a0935b9034485ebf4b53b97c04a82448dd471e57de5c9bdae953"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 4,
+            "prev_hash": "sha256:b194384c482391a6c90b9d146ddddd5ac6203ec67ee85f1dded8d7403606f00f",
+            "recorded_at": "2026-12-03T00:05:00Z",
+            "event": "object_refused",
+            "object_hash": "sha256:1704717423d1a80f9088fd6a69cd4301770cdb83d08011f76a0d0232a8e87027",
+            "object_type": "contract",
+            "contract_hash": "sha256:1704717423d1a80f9088fd6a69cd4301770cdb83d08011f76a0d0232a8e87027",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": "unauthorized",
+            "detail": "contract amount is above the mandate's amount_per_action",
+            "event_hash": "sha256:f5c40ae342a8d75197c5bfecee46081a226caef5996c4317418f421268b6835e",
+            "evidence": {
+              "protocol": "agentmesh-net",
+              "protocol_version": "2.0-draft",
+              "network_id": "net:alpha",
+              "object_type": "contract",
+              "object_id": "ct-0001",
+              "created_at": "2026-12-03T00:00:00Z",
+              "payload": {
+                "contract_id": "ct-0001",
+                "buyer_principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+                "provider_principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+                "verifier_principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff",
+                "terms": {
+                  "title": "Fix failing CI tests in example/repo",
+                  "scope": "Make the test suite on branch main pass without disabling tests.",
+                  "deliverables": [
+                    "pull request",
+                    "CI run link"
+                  ],
+                  "acceptance_criteria": "All CI jobs green on the merged commit; no test removed or skipped."
+                },
+                "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+                "payment": {
+                  "chain_id": "8453",
+                  "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                  "amount_base_units": "250000000",
+                  "fee_bps": 20,
+                  "fee_recipient": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd",
+                  "escrow": "0x19dd7a2f5f3f1a34a7b0dafc8e5e4459b8510e81",
+                  "payee": "0xc0ee1716f06344ad192b962c6ceacf155ff0528f"
+                },
+                "deadlines": {
+                  "delivery_due_at": "2026-12-10T00:00:00Z",
+                  "review_due_at": "2026-12-13T00:00:00Z"
+                },
+                "split": [
+                  {
+                    "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+                    "share_bps": 10000
+                  }
+                ],
+                "dispute_policy_id": "named-reviewer-v1"
+              },
+              "signer": {
+                "algo": "ed25519",
+                "pubkey": "EicLmgdSWnJ5G0jtggwK4jxHd2nXCYs4YKDy928npw0=",
+                "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+                "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+                "mandate_hash": "sha256:10c1b8ef6791c95d6abdee97666b85f10b56175a6d8ca08d5efb1c3716ea9336"
+              },
+              "signature": "kN3X0IzGtyjl6lLip5z+1Hi2Cd6J4yGpOuf+6PbTCt6w06RxvGRFCCQeyaEPC7KgK9ibqFDzwU21Qrquz0qTAQ=="
+            }
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 5,
+            "prev_hash": "sha256:f5c40ae342a8d75197c5bfecee46081a226caef5996c4317418f421268b6835e",
+            "recorded_at": "2026-12-12T11:59:00Z",
+            "event": "receipt_refused",
+            "object_hash": null,
+            "object_type": null,
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": null,
+            "deployment_id": null,
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": "payment_mismatch",
+            "detail": "the payment checker does not confirm tx_ref",
+            "event_hash": "sha256:8f078a032ba8c5ca617bbd04fef377783554351a3027497f477244ed8e6b8225"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 6,
+            "prev_hash": "sha256:8f078a032ba8c5ca617bbd04fef377783554351a3027497f477244ed8e6b8225",
+            "recorded_at": "2026-12-12T12:00:00Z",
+            "event": "receipt_issued",
+            "object_hash": "sha256:1a15fa68661cbfe44e3e0f6a969f02dbeef8dc26bb600188c2bd80fb793117f4",
+            "object_type": "receipt",
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c",
+            "deployment_id": null,
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:9c1b62dab8263e94024fbbfeca58e3004c1e918bb474775684c18b9de6d69388"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 7,
+            "prev_hash": "sha256:9c1b62dab8263e94024fbbfeca58e3004c1e918bb474775684c18b9de6d69388",
+            "recorded_at": "2026-12-12T12:00:00Z",
+            "event": "budget_committed",
+            "object_hash": null,
+            "object_type": null,
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff",
+            "amount_base_units": "250000000",
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:036cededae8f74a26d9240a98efd9c2d60e9ccb17c2a0f96d14cc74937fd6407"
+          }
+        ],
+        "head": {
+          "network_id": "net:alpha",
+          "seq": 7,
+          "event_hash": "sha256:036cededae8f74a26d9240a98efd9c2d60e9ccb17c2a0f96d14cc74937fd6407",
+          "signed_at": "2026-12-12T12:00:05Z",
+          "gateway_pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
+          "signature": "T4mQi89AJIOnb2DikQeSns5g0rVOfD8nzCvd/8peTTR4hNHtTiC8HYwYwQiVYq3gPLIF4XyxPubV5yL5Ml18CQ=="
+        }
+      },
+      {
+        "name": "rogue_head",
+        "description": "Head signed by a key the network does not list.",
+        "expect": "audit_mismatch",
+        "events": [
+          {
+            "network_id": "net:alpha",
+            "seq": 1,
+            "prev_hash": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+            "recorded_at": "2026-12-01T00:00:00Z",
+            "event": "object_admitted",
+            "object_hash": "sha256:7ca61ca97736a82e79601ebb41b3800adf98a3244d814acb49ef094d43a7edce",
+            "object_type": "network",
+            "contract_hash": null,
+            "principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd",
+            "deployment_id": null,
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:f5ec6f0a4818e5e216d6149fcb6e706e4d9f60738b936a64245333a40819b5c4"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 2,
+            "prev_hash": "sha256:f5ec6f0a4818e5e216d6149fcb6e706e4d9f60738b936a64245333a40819b5c4",
+            "recorded_at": "2026-12-03T00:00:00Z",
+            "event": "object_admitted",
+            "object_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "object_type": "contract",
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:9ca04b90bc49a0935b9034485ebf4b53b97c04a82448dd471e57de5c9bdae953"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 3,
+            "prev_hash": "sha256:9ca04b90bc49a0935b9034485ebf4b53b97c04a82448dd471e57de5c9bdae953",
+            "recorded_at": "2026-12-03T00:00:00Z",
+            "event": "budget_reserved",
+            "object_hash": null,
+            "object_type": null,
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff",
+            "amount_base_units": "250000000",
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:b194384c482391a6c90b9d146ddddd5ac6203ec67ee85f1dded8d7403606f00f"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 4,
+            "prev_hash": "sha256:b194384c482391a6c90b9d146ddddd5ac6203ec67ee85f1dded8d7403606f00f",
+            "recorded_at": "2026-12-03T00:05:00Z",
+            "event": "object_refused",
+            "object_hash": "sha256:1704717423d1a80f9088fd6a69cd4301770cdb83d08011f76a0d0232a8e87027",
+            "object_type": "contract",
+            "contract_hash": "sha256:1704717423d1a80f9088fd6a69cd4301770cdb83d08011f76a0d0232a8e87027",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": "unauthorized",
+            "detail": "contract amount is above the mandate's amount_per_action",
+            "event_hash": "sha256:f5c40ae342a8d75197c5bfecee46081a226caef5996c4317418f421268b6835e",
+            "evidence": {
+              "protocol": "agentmesh-net",
+              "protocol_version": "2.0-draft",
+              "network_id": "net:alpha",
+              "object_type": "contract",
+              "object_id": "ct-0001",
+              "created_at": "2026-12-03T00:00:00Z",
+              "payload": {
+                "contract_id": "ct-0001",
+                "buyer_principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+                "provider_principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+                "verifier_principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff",
+                "terms": {
+                  "title": "Fix failing CI tests in example/repo",
+                  "scope": "Make the test suite on branch main pass without disabling tests.",
+                  "deliverables": [
+                    "pull request",
+                    "CI run link"
+                  ],
+                  "acceptance_criteria": "All CI jobs green on the merged commit; no test removed or skipped."
+                },
+                "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+                "payment": {
+                  "chain_id": "8453",
+                  "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                  "amount_base_units": "250000000",
+                  "fee_bps": 20,
+                  "fee_recipient": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd",
+                  "escrow": "0x19dd7a2f5f3f1a34a7b0dafc8e5e4459b8510e81",
+                  "payee": "0xc0ee1716f06344ad192b962c6ceacf155ff0528f"
+                },
+                "deadlines": {
+                  "delivery_due_at": "2026-12-10T00:00:00Z",
+                  "review_due_at": "2026-12-13T00:00:00Z"
+                },
+                "split": [
+                  {
+                    "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+                    "share_bps": 10000
+                  }
+                ],
+                "dispute_policy_id": "named-reviewer-v1"
+              },
+              "signer": {
+                "algo": "ed25519",
+                "pubkey": "EicLmgdSWnJ5G0jtggwK4jxHd2nXCYs4YKDy928npw0=",
+                "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+                "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+                "mandate_hash": "sha256:10c1b8ef6791c95d6abdee97666b85f10b56175a6d8ca08d5efb1c3716ea9336"
+              },
+              "signature": "kN3X0IzGtyjl6lLip5z+1Hi2Cd6J4yGpOuf+6PbTCt6w06RxvGRFCCQeyaEPC7KgK9ibqFDzwU21Qrquz0qTAQ=="
+            }
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 5,
+            "prev_hash": "sha256:f5c40ae342a8d75197c5bfecee46081a226caef5996c4317418f421268b6835e",
+            "recorded_at": "2026-12-12T11:59:00Z",
+            "event": "receipt_refused",
+            "object_hash": null,
+            "object_type": null,
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": null,
+            "deployment_id": null,
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": "payment_mismatch",
+            "detail": "the payment checker does not confirm tx_ref",
+            "event_hash": "sha256:8f078a032ba8c5ca617bbd04fef377783554351a3027497f477244ed8e6b8225"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 6,
+            "prev_hash": "sha256:8f078a032ba8c5ca617bbd04fef377783554351a3027497f477244ed8e6b8225",
+            "recorded_at": "2026-12-12T12:00:00Z",
+            "event": "receipt_issued",
+            "object_hash": "sha256:1a15fa68661cbfe44e3e0f6a969f02dbeef8dc26bb600188c2bd80fb793117f4",
+            "object_type": "receipt",
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c",
+            "deployment_id": null,
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:9c1b62dab8263e94024fbbfeca58e3004c1e918bb474775684c18b9de6d69388"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 7,
+            "prev_hash": "sha256:9c1b62dab8263e94024fbbfeca58e3004c1e918bb474775684c18b9de6d69388",
+            "recorded_at": "2026-12-12T12:00:00Z",
+            "event": "budget_committed",
+            "object_hash": null,
+            "object_type": null,
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff",
+            "amount_base_units": "250000000",
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:036cededae8f74a26d9240a98efd9c2d60e9ccb17c2a0f96d14cc74937fd6407"
+          }
+        ],
+        "head": {
+          "network_id": "net:alpha",
+          "seq": 7,
+          "event_hash": "sha256:036cededae8f74a26d9240a98efd9c2d60e9ccb17c2a0f96d14cc74937fd6407",
+          "signed_at": "2026-12-12T12:00:05Z",
+          "gateway_pubkey": "iNYZCAEPMuhNRnP56f/b+VlVidid/3RIDEIn26CHzrI=",
+          "signature": "qbv/3sk8RfE7DHk6UFjHk6AkGypzyFzgk/hT2gNgqx6UhiMSKS+jp1f7jHpyqWY+wTA6U+OWDufuK7pCmGCwAw=="
+        }
+      },
+      {
+        "name": "swapped_evidence",
+        "description": "The refused envelope replaced by another one.",
+        "expect": "audit_mismatch",
+        "events": [
+          {
+            "network_id": "net:alpha",
+            "seq": 1,
+            "prev_hash": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+            "recorded_at": "2026-12-01T00:00:00Z",
+            "event": "object_admitted",
+            "object_hash": "sha256:7ca61ca97736a82e79601ebb41b3800adf98a3244d814acb49ef094d43a7edce",
+            "object_type": "network",
+            "contract_hash": null,
+            "principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd",
+            "deployment_id": null,
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:f5ec6f0a4818e5e216d6149fcb6e706e4d9f60738b936a64245333a40819b5c4"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 2,
+            "prev_hash": "sha256:f5ec6f0a4818e5e216d6149fcb6e706e4d9f60738b936a64245333a40819b5c4",
+            "recorded_at": "2026-12-03T00:00:00Z",
+            "event": "object_admitted",
+            "object_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "object_type": "contract",
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:9ca04b90bc49a0935b9034485ebf4b53b97c04a82448dd471e57de5c9bdae953"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 3,
+            "prev_hash": "sha256:9ca04b90bc49a0935b9034485ebf4b53b97c04a82448dd471e57de5c9bdae953",
+            "recorded_at": "2026-12-03T00:00:00Z",
+            "event": "budget_reserved",
+            "object_hash": null,
+            "object_type": null,
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff",
+            "amount_base_units": "250000000",
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:b194384c482391a6c90b9d146ddddd5ac6203ec67ee85f1dded8d7403606f00f"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 4,
+            "prev_hash": "sha256:b194384c482391a6c90b9d146ddddd5ac6203ec67ee85f1dded8d7403606f00f",
+            "recorded_at": "2026-12-03T00:05:00Z",
+            "event": "object_refused",
+            "object_hash": "sha256:1704717423d1a80f9088fd6a69cd4301770cdb83d08011f76a0d0232a8e87027",
+            "object_type": "contract",
+            "contract_hash": "sha256:1704717423d1a80f9088fd6a69cd4301770cdb83d08011f76a0d0232a8e87027",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": "unauthorized",
+            "detail": "contract amount is above the mandate's amount_per_action",
+            "event_hash": "sha256:f5c40ae342a8d75197c5bfecee46081a226caef5996c4317418f421268b6835e",
+            "evidence": {
+              "protocol": "agentmesh-net",
+              "protocol_version": "2.0-draft",
+              "network_id": "net:alpha",
+              "object_type": "contract",
+              "object_id": "ct-0001",
+              "created_at": "2026-12-03T00:00:00Z",
+              "payload": {
+                "contract_id": "ct-0001",
+                "buyer_principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+                "provider_principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+                "verifier_principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff",
+                "terms": {
+                  "title": "Fix failing CI tests in example/repo",
+                  "scope": "Make the test suite on branch main pass without disabling tests.",
+                  "deliverables": [
+                    "pull request",
+                    "CI run link"
+                  ],
+                  "acceptance_criteria": "All CI jobs green on the merged commit; no test removed or skipped."
+                },
+                "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+                "payment": {
+                  "chain_id": "8453",
+                  "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                  "amount_base_units": "250000000",
+                  "fee_bps": 20,
+                  "fee_recipient": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd",
+                  "escrow": "0x19dd7a2f5f3f1a34a7b0dafc8e5e4459b8510e81",
+                  "payee": "0xc0ee1716f06344ad192b962c6ceacf155ff0528f"
+                },
+                "deadlines": {
+                  "delivery_due_at": "2026-12-10T00:00:00Z",
+                  "review_due_at": "2026-12-13T00:00:00Z"
+                },
+                "split": [
+                  {
+                    "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+                    "share_bps": 10000
+                  }
+                ],
+                "dispute_policy_id": "named-reviewer-v1"
+              },
+              "signer": {
+                "algo": "ed25519",
+                "pubkey": "EicLmgdSWnJ5G0jtggwK4jxHd2nXCYs4YKDy928npw0=",
+                "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+                "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+                "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff"
+              },
+              "signature": "arOE/khBtCF8NXRyHA3rsfks8GHP/IXtBPQl5i5dRIKpTamgVZXTvsykihNiZbHo5BL/qlqYPDTFbbk04p3RAQ=="
+            }
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 5,
+            "prev_hash": "sha256:f5c40ae342a8d75197c5bfecee46081a226caef5996c4317418f421268b6835e",
+            "recorded_at": "2026-12-12T11:59:00Z",
+            "event": "receipt_refused",
+            "object_hash": null,
+            "object_type": null,
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": null,
+            "deployment_id": null,
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": "payment_mismatch",
+            "detail": "the payment checker does not confirm tx_ref",
+            "event_hash": "sha256:8f078a032ba8c5ca617bbd04fef377783554351a3027497f477244ed8e6b8225"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 6,
+            "prev_hash": "sha256:8f078a032ba8c5ca617bbd04fef377783554351a3027497f477244ed8e6b8225",
+            "recorded_at": "2026-12-12T12:00:00Z",
+            "event": "receipt_issued",
+            "object_hash": "sha256:1a15fa68661cbfe44e3e0f6a969f02dbeef8dc26bb600188c2bd80fb793117f4",
+            "object_type": "receipt",
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c",
+            "deployment_id": null,
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:9c1b62dab8263e94024fbbfeca58e3004c1e918bb474775684c18b9de6d69388"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 7,
+            "prev_hash": "sha256:9c1b62dab8263e94024fbbfeca58e3004c1e918bb474775684c18b9de6d69388",
+            "recorded_at": "2026-12-12T12:00:00Z",
+            "event": "budget_committed",
+            "object_hash": null,
+            "object_type": null,
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff",
+            "amount_base_units": "250000000",
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:036cededae8f74a26d9240a98efd9c2d60e9ccb17c2a0f96d14cc74937fd6407"
+          }
+        ],
+        "head": {
+          "network_id": "net:alpha",
+          "seq": 7,
+          "event_hash": "sha256:036cededae8f74a26d9240a98efd9c2d60e9ccb17c2a0f96d14cc74937fd6407",
+          "signed_at": "2026-12-12T12:00:05Z",
+          "gateway_pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
+          "signature": "T4mQi89AJIOnb2DikQeSns5g0rVOfD8nzCvd/8peTTR4hNHtTiC8HYwYwQiVYq3gPLIF4XyxPubV5yL5Ml18CQ=="
+        }
+      },
+      {
+        "name": "rewritten_history",
+        "description": "A refusal edited and the log re-chained; a previously signed head exposes it.",
+        "expect": "audit_mismatch",
+        "events": [
+          {
+            "network_id": "net:alpha",
+            "seq": 1,
+            "prev_hash": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+            "recorded_at": "2026-12-01T00:00:00Z",
+            "event": "object_admitted",
+            "object_hash": "sha256:7ca61ca97736a82e79601ebb41b3800adf98a3244d814acb49ef094d43a7edce",
+            "object_type": "network",
+            "contract_hash": null,
+            "principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd",
+            "deployment_id": null,
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:f5ec6f0a4818e5e216d6149fcb6e706e4d9f60738b936a64245333a40819b5c4"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 2,
+            "prev_hash": "sha256:f5ec6f0a4818e5e216d6149fcb6e706e4d9f60738b936a64245333a40819b5c4",
+            "recorded_at": "2026-12-03T00:00:00Z",
+            "event": "object_admitted",
+            "object_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "object_type": "contract",
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:9ca04b90bc49a0935b9034485ebf4b53b97c04a82448dd471e57de5c9bdae953"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 3,
+            "prev_hash": "sha256:9ca04b90bc49a0935b9034485ebf4b53b97c04a82448dd471e57de5c9bdae953",
+            "recorded_at": "2026-12-03T00:00:00Z",
+            "event": "budget_reserved",
+            "object_hash": null,
+            "object_type": null,
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff",
+            "amount_base_units": "250000000",
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:b194384c482391a6c90b9d146ddddd5ac6203ec67ee85f1dded8d7403606f00f"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 4,
+            "prev_hash": "sha256:b194384c482391a6c90b9d146ddddd5ac6203ec67ee85f1dded8d7403606f00f",
+            "recorded_at": "2026-12-03T00:05:00Z",
+            "event": "object_refused",
+            "object_hash": "sha256:1704717423d1a80f9088fd6a69cd4301770cdb83d08011f76a0d0232a8e87027",
+            "object_type": "contract",
+            "contract_hash": "sha256:1704717423d1a80f9088fd6a69cd4301770cdb83d08011f76a0d0232a8e87027",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": "unauthorized",
+            "detail": "accepted",
+            "event_hash": "sha256:1a9e2eca53df9119d801a7645f237520cb605bd64ffd9c82ed1d6a190f8ff710",
+            "evidence": {
+              "protocol": "agentmesh-net",
+              "protocol_version": "2.0-draft",
+              "network_id": "net:alpha",
+              "object_type": "contract",
+              "object_id": "ct-0001",
+              "created_at": "2026-12-03T00:00:00Z",
+              "payload": {
+                "contract_id": "ct-0001",
+                "buyer_principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+                "provider_principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+                "verifier_principal_id": "amn:pr:d9021f5eb2334b84bee5bc0225a925c89f20d6ff",
+                "terms": {
+                  "title": "Fix failing CI tests in example/repo",
+                  "scope": "Make the test suite on branch main pass without disabling tests.",
+                  "deliverables": [
+                    "pull request",
+                    "CI run link"
+                  ],
+                  "acceptance_criteria": "All CI jobs green on the merged commit; no test removed or skipped."
+                },
+                "terms_hash": "sha256:889bd28881b1ee99c28cced0806dfd1fcf076de9c3998dab05b16e4d82111b36",
+                "payment": {
+                  "chain_id": "8453",
+                  "asset": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+                  "amount_base_units": "250000000",
+                  "fee_bps": 20,
+                  "fee_recipient": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd",
+                  "escrow": "0x19dd7a2f5f3f1a34a7b0dafc8e5e4459b8510e81",
+                  "payee": "0xc0ee1716f06344ad192b962c6ceacf155ff0528f"
+                },
+                "deadlines": {
+                  "delivery_due_at": "2026-12-10T00:00:00Z",
+                  "review_due_at": "2026-12-13T00:00:00Z"
+                },
+                "split": [
+                  {
+                    "principal_id": "amn:pr:1532195868d76a3309a765c1f2d0df58b518aabd",
+                    "share_bps": 10000
+                  }
+                ],
+                "dispute_policy_id": "named-reviewer-v1"
+              },
+              "signer": {
+                "algo": "ed25519",
+                "pubkey": "EicLmgdSWnJ5G0jtggwK4jxHd2nXCYs4YKDy928npw0=",
+                "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+                "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+                "mandate_hash": "sha256:10c1b8ef6791c95d6abdee97666b85f10b56175a6d8ca08d5efb1c3716ea9336"
+              },
+              "signature": "kN3X0IzGtyjl6lLip5z+1Hi2Cd6J4yGpOuf+6PbTCt6w06RxvGRFCCQeyaEPC7KgK9ibqFDzwU21Qrquz0qTAQ=="
+            }
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 5,
+            "prev_hash": "sha256:1a9e2eca53df9119d801a7645f237520cb605bd64ffd9c82ed1d6a190f8ff710",
+            "recorded_at": "2026-12-12T11:59:00Z",
+            "event": "receipt_refused",
+            "object_hash": null,
+            "object_type": null,
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": null,
+            "deployment_id": null,
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": "payment_mismatch",
+            "detail": "the payment checker does not confirm tx_ref",
+            "event_hash": "sha256:187702b295b0c19dbd5686a956989bebf355032d6df739facfc2493567929874"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 6,
+            "prev_hash": "sha256:187702b295b0c19dbd5686a956989bebf355032d6df739facfc2493567929874",
+            "recorded_at": "2026-12-12T12:00:00Z",
+            "event": "receipt_issued",
+            "object_hash": "sha256:1a15fa68661cbfe44e3e0f6a969f02dbeef8dc26bb600188c2bd80fb793117f4",
+            "object_type": "receipt",
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c",
+            "deployment_id": null,
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:a4838d144710ec91e8845f46313fc591a98a0488fd2bf072943dc4b45831618c"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 7,
+            "prev_hash": "sha256:a4838d144710ec91e8845f46313fc591a98a0488fd2bf072943dc4b45831618c",
+            "recorded_at": "2026-12-12T12:00:00Z",
+            "event": "budget_committed",
+            "object_hash": null,
+            "object_type": null,
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff",
+            "amount_base_units": "250000000",
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:3ae397fe30729621f682b2177f09517f0e43a7f69e7d6010f3d9ffd8dd029cb3"
+          }
+        ],
+        "head": {
+          "network_id": "net:alpha",
+          "seq": 7,
+          "event_hash": "sha256:036cededae8f74a26d9240a98efd9c2d60e9ccb17c2a0f96d14cc74937fd6407",
+          "signed_at": "2026-12-12T12:00:05Z",
+          "gateway_pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
+          "signature": "T4mQi89AJIOnb2DikQeSns5g0rVOfD8nzCvd/8peTTR4hNHtTiC8HYwYwQiVYq3gPLIF4XyxPubV5yL5Ml18CQ=="
+        }
+      },
+      {
+        "name": "beyond_head",
+        "description": "One more event than the head covers.",
+        "expect": "audit_mismatch",
+        "events": [
+          {
+            "network_id": "net:alpha",
+            "seq": 1,
+            "prev_hash": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+            "recorded_at": "2026-12-01T00:00:00Z",
+            "event": "object_admitted",
+            "object_hash": "sha256:7ca61ca97736a82e79601ebb41b3800adf98a3244d814acb49ef094d43a7edce",
+            "object_type": "network",
+            "contract_hash": null,
+            "principal_id": "amn:pr:67f4ad46744dec4f52f724b94395ccbc7101dafd",
+            "deployment_id": null,
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:f5ec6f0a4818e5e216d6149fcb6e706e4d9f60738b936a64245333a40819b5c4"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 2,
+            "prev_hash": "sha256:f5ec6f0a4818e5e216d6149fcb6e706e4d9f60738b936a64245333a40819b5c4",
+            "recorded_at": "2026-12-03T00:00:00Z",
+            "event": "object_admitted",
+            "object_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "object_type": "contract",
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:9ca04b90bc49a0935b9034485ebf4b53b97c04a82448dd471e57de5c9bdae953"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 3,
+            "prev_hash": "sha256:9ca04b90bc49a0935b9034485ebf4b53b97c04a82448dd471e57de5c9bdae953",
+            "recorded_at": "2026-12-03T00:00:00Z",
+            "event": "budget_reserved",
+            "object_hash": null,
+            "object_type": null,
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff",
+            "amount_base_units": "250000000",
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:b194384c482391a6c90b9d146ddddd5ac6203ec67ee85f1dded8d7403606f00f"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 4,
+            "prev_hash": "sha256:b194384c482391a6c90b9d146ddddd5ac6203ec67ee85f1dded8d7403606f00f",
+            "recorded_at": "2026-12-03T00:05:00Z",
+            "event": "object_refused",
+            "object_hash": "sha256:1704717423d1a80f9088fd6a69cd4301770cdb83d08011f76a0d0232a8e87027",
+            "object_type": "contract",
+            "contract_hash": "sha256:1704717423d1a80f9088fd6a69cd4301770cdb83d08011f76a0d0232a8e87027",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": "unauthorized",
+            "detail": "contract amount is above the mandate's amount_per_action",
+            "event_hash": "sha256:f5c40ae342a8d75197c5bfecee46081a226caef5996c4317418f421268b6835e"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 5,
+            "prev_hash": "sha256:f5c40ae342a8d75197c5bfecee46081a226caef5996c4317418f421268b6835e",
+            "recorded_at": "2026-12-12T11:59:00Z",
+            "event": "receipt_refused",
+            "object_hash": null,
+            "object_type": null,
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": null,
+            "deployment_id": null,
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": "payment_mismatch",
+            "detail": "the payment checker does not confirm tx_ref",
+            "event_hash": "sha256:8f078a032ba8c5ca617bbd04fef377783554351a3027497f477244ed8e6b8225"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 6,
+            "prev_hash": "sha256:8f078a032ba8c5ca617bbd04fef377783554351a3027497f477244ed8e6b8225",
+            "recorded_at": "2026-12-12T12:00:00Z",
+            "event": "receipt_issued",
+            "object_hash": "sha256:1a15fa68661cbfe44e3e0f6a969f02dbeef8dc26bb600188c2bd80fb793117f4",
+            "object_type": "receipt",
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:78d6d76e4cfd3e1e1785ee269a51568130b7921c",
+            "deployment_id": null,
+            "mandate_hash": null,
+            "amount_base_units": null,
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:9c1b62dab8263e94024fbbfeca58e3004c1e918bb474775684c18b9de6d69388"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 7,
+            "prev_hash": "sha256:9c1b62dab8263e94024fbbfeca58e3004c1e918bb474775684c18b9de6d69388",
+            "recorded_at": "2026-12-12T12:00:00Z",
+            "event": "budget_committed",
+            "object_hash": null,
+            "object_type": null,
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": "amn:pr:c858146a49669e200dcb6498fdb8faefad5fcca3",
+            "deployment_id": "amn:dep:6cc1f1dc3ae16d2750a1324599f584c1d3fb1a5e",
+            "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff",
+            "amount_base_units": "250000000",
+            "code": null,
+            "detail": "",
+            "event_hash": "sha256:036cededae8f74a26d9240a98efd9c2d60e9ccb17c2a0f96d14cc74937fd6407"
+          },
+          {
+            "network_id": "net:alpha",
+            "seq": 8,
+            "prev_hash": "sha256:036cededae8f74a26d9240a98efd9c2d60e9ccb17c2a0f96d14cc74937fd6407",
+            "recorded_at": "2026-12-12T12:01:00Z",
+            "event": "budget_released",
+            "object_hash": null,
+            "object_type": null,
+            "contract_hash": "sha256:bf4789b7302aa325f8f9a95ca32bab23db967a1458311952679bbbe5e2046d6a",
+            "principal_id": null,
+            "deployment_id": null,
+            "mandate_hash": "sha256:0d5caff12cadeaef3b0b7528049b53ca0553d694d8ba820895f0d346a3bdfaff",
+            "amount_base_units": "250000000",
+            "code": null,
+            "detail": "lapsed",
+            "event_hash": "sha256:e35ca4069c58741dfc0369f14798a39c54858b137a4a555ac3015ac0455969f0"
+          }
+        ],
+        "head": {
+          "network_id": "net:alpha",
+          "seq": 7,
+          "event_hash": "sha256:036cededae8f74a26d9240a98efd9c2d60e9ccb17c2a0f96d14cc74937fd6407",
+          "signed_at": "2026-12-12T12:00:05Z",
+          "gateway_pubkey": "oU7+fmMU+elU9D9uSfKlCtBLaUBYgzOEpUNxQ11fIgw=",
+          "signature": "T4mQi89AJIOnb2DikQeSns5g0rVOfD8nzCvd/8peTTR4hNHtTiC8HYwYwQiVYq3gPLIF4XyxPubV5yL5Ml18CQ=="
+        }
+      }
+    ]
+  }
 }
